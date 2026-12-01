@@ -3,13 +3,15 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, death, death_month, dea
 from verso.ru.dsl.causes_of_death import ALCOHOL
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
+# ГАРО ф. 627 оп. 279 д. 56 — МК Сергиевской церкви с. Эммануиловка 1913, ч. 3, последняя запись части (кадр 34
+# альбома «Эммануиловка 1913»; номер листа на кадре не виден). Сверено владельцем по кропу 01.12.2026.
 emmanuilovka_deaths_1913 = death_records(
     "ГАРО",
-    "?",
-    "?",
-    "?",
+    "627",
+    "279",
+    "56",
     "Эммануиловка",
-    "?",
+    "Сергиевская",
     1913,
     *page(
         "?",
