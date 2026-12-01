@@ -38,12 +38,11 @@ kirillovo_deaths_1873 = death_records(
                        reviewed=False),
                  # Анна, дочь Семена Родионовича Янина («Алешинъ», Гоголев Бор), р. 28.01.1873 (рожд. ж. №3 штата Ремезова)
                  death(24, Gender.FEMALE, 25, 26,
-                       deceased=person("Анна", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age=0.5,
+                       deceased=person("Анна", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age="½",
                        relatives=[relative(person("Семенъ", "Родіоновъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Семен Родионович Янин"),
                                            Relationship.FATHER)],
                        cause_of_death=COLIC,
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
-                       comment="возраст в подлиннике «½»",
                        page="164об",
                        reviewed=False),
                  ),

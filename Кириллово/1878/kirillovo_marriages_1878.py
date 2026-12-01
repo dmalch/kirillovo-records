@@ -100,7 +100,7 @@ kirillovo_marriages_1878 = marriage_records(
                     # невеста — Мария, дочь Михаила Андреяновича Янина («Сырцевъ»)
                     marriage(23, 10,
                              groom=person("Георгій", "Никаноровъ", "Зосимовъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, comment="венчан «съ разрѣшенія Епархіальнаго Начальства»; в 1879 (рожд. м. №80) с женой Марией Михайловной — «Георгій Аникѣевъ Зосимовъ»"),
-                             groom_marriage_num=1, groom_age="17 л 6 мес",
+                             groom_marriage_num=1, groom_age="17½",
                              bride=person("Марія", "Михайлова", "Сырцева", status=GOSUDARSTVENNYJ_PEASANT_FEMALE, comment="она же: Мария Михайловна Янина"), bride_marriage_num=1, bride_age=20,
                              witness1=person("Иванъ", "Григорьевъ", "Широковъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, side=Side.GROOM),
                              witness2=person("Никита", "Ивановъ", "Щипковъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, side=Side.GROOM, comment="фамилия читается неуверенно"),
@@ -108,7 +108,6 @@ kirillovo_marriages_1878 = marriage_records(
                              witness4=person("Антонъ", "Ермолаевъ", "Машковъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, side=Side.BRIDE),
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
-                             comment="возраст жениха «17½»",
                              page="66об",
                              reviewed=False),
                     # поручитель по жениху — Яков Андреевич «Алешинъ» (= Янин?), Гоголев Бор

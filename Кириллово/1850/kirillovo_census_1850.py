@@ -136,7 +136,7 @@ census = census_records(
               member(29, person("Пелагея", "Михайлова", comment="жена 1-го Казьмы Андрианова"), CensusRole.WIFE, ref_member=9, age=30),
               member(30, person("Дарья", comment="дочь Казьмы Андрианова"), CensusRole.DAUGHTER, ref_member=9, age=3),
               member(31, person("Анисья", "Петрова", comment="жена 2-го Казьмы Андрианова"), CensusRole.WIFE, ref_member=12, age=25),
-              member(32, person("Прасковья"), CensusRole.DAUGHTER, ref_member=12, age="1"),
+              member(32, person("Прасковья"), CensusRole.DAUGHTER, ref_member=12, age=1),
               member(33, person("Аксинья", "Васильева"), CensusRole.WIFE, ref_member=16, age=41),
               member(34, person("Февронья", comment="дочь Петра Григорьева"), CensusRole.DAUGHTER, ref_member=16, age=15),
               member(35, person("Елена", comment="дочь Петра Григорьева"), CensusRole.DAUGHTER, ref_member=16, age=13),

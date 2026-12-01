@@ -20,10 +20,10 @@ kirillovo_deaths_1905 = death_records(
     *death_month(Month.FEBRUARY,
                  # Матфей, сын Степана Васильевича Мальчикова («Юлинъ»), р. 4.08.1903 (рожд. 1903 м. №38)
                  death(9, Gender.MALE, 28, 1, b_month=Month.MARCH,
-                       deceased=person("Матѳей", status=PEASANT_SON), age="1 лет 6 мес",
+                       deceased=person("Матѳей", status=PEASANT_SON), age="1½",
                        relatives=[relative(person("Стефанъ", "Васильевъ", "Юлинъ", comment="он же: Степан Васильевич Мальчиков"), Relationship.FATHER)],
                        cause_of_death=COLIC,
-                       comment="в подлиннике «1½ г.»; умер 28 февраля, погребён 1 марта",
+                       comment="умер 28 февраля, погребён 1 марта",
                        page="194об",
                        reviewed=False),
                  ),

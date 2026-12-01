@@ -21,13 +21,12 @@ kirillovo_marriages_1898 = marriage_records(
                     # невеста — Татьяна Федоровна Мальчикова (восприемница 1897 рожд. ж. №19 и №22 штата Кутина); чья дочь —
                     # не установлено
                     marriage(1, 11,
-                             groom=person("Ѳеодоръ", "Денисовъ", "Паршинъ"), groom_marriage_num=1, groom_age="18 лет 6 мес",
+                             groom=person("Ѳеодоръ", "Денисовъ", "Паршинъ"), groom_marriage_num=1, groom_age="18½",
                              bride=person("Татіана", "Ѳеодорова", "Мальчикова"), bride_marriage_num=1, bride_age=16,
                              witness1=person("Ѳеодоръ", "Семеновъ", "Онтиковъ", side=Side.GROOM, comment="фамилия читается неуверенно"),
                              witness2=person("Михаилъ", "Яковлевъ", "Паршинъ", side=Side.GROOM),
                              witness3=person("Аѳанасій", "Степановъ", "Сигачевъ", side=Side.BRIDE),
                              witness4=person("Трифонъ", None, "Калининъ", side=Side.BRIDE),
-                             comment="возраст жениха «18½»",
                              page="104об",
                              reviewed=False),
                     ),

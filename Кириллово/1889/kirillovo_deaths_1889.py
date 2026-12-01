@@ -83,11 +83,10 @@ kirillovo_deaths_1889 = death_records(
                        page="255об"),
                  # Симеон, сын Якова Логиновича Строева и Анны Николаевны Мальчиковой, р. 1.02.1889 (рожд. м. №11)
                  death(42, Gender.MALE, 26, 27,
-                       deceased=person("Симеонъ", status=PEASANT_SON), age="6 мес",
+                       deceased=person("Симеонъ", status=PEASANT_SON), age="½",
                        relatives=[relative(person("Яковъ", None, "Строевъ", status=UNTER_OFFICER, comment="«запасный унтеръ-офицеръ»"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA,
                        priest=person("Александръ", "Васильевъ", "Писаревъ", status=HIEREUS),
-                       comment="возраст в подлиннике «½»",
                        page="258об",
                        reviewed=False),
                  ),

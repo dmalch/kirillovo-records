@@ -161,7 +161,7 @@ kirillovo_deaths_1925 = death_records(
                        reviewed=False),
                  death(55, Gender.FEMALE, 21, None,
                        deceased=person("Анна", None, "Зенина"),
-                       age="1 г 6 мес", cause_of_death=WHOOPING_COUGH,
+                       age="1½", cause_of_death=WHOOPING_COUGH,
                        comment="Гражданская регистрация (ЗАГС); запись 22 января; младенец; заявитель: бабушкой умершей Аксиньей Зениной, подп. негр.; По возрасту «1 1/2 лет» (цифры тесно, может показаться «12», но статус «младенец»).",
                        page="8об",
                        reviewed=False),

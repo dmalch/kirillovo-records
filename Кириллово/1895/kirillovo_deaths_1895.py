@@ -66,20 +66,18 @@ kirillovo_deaths_1895 = death_records(
                  # Иван, сын Ивана Степановича Широкова, р. 19.09.1893 (рожд. 1893 м. №54 — восприемник Михаил
                  # Константинович Мальчиков)
                  death(25, Gender.MALE, 12, 13,
-                       deceased=person("Іоаннъ", status=PEASANT_SON), age="1 лет 6 мес",
+                       deceased=person("Іоаннъ", status=PEASANT_SON), age="1½",
                        relatives=[relative(person("Иванъ", "Степановъ", "Широковъ"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA,
-                       comment="в подлиннике «1½»",
                        page="142об",
                        reviewed=False),
                  ),
     *death_month(Month.AUGUST,
                  # Гликерия, дочь Семена Васильевича Мальчикова («Юлинъ»), р. 15.05.1895 (рожд. ж. №24)
                  death(49, Gender.FEMALE, 4, 5,
-                       deceased=person("Гликерія", status=PEASANT_DAUGHTER), age="2 мес",
+                       deceased=person("Гликерія", status=PEASANT_DAUGHTER), age="2½ мес",
                        relatives=[relative(person("Семенъ", "Васильевъ", "Юлинъ", status=SOLDIER, comment="«находящійся на дѣйствительной службѣ рядовой»"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA,
-                       comment="в подлиннике «2½ мѣс.»",
                        page="143об",
                        reviewed=False),
                  # Алексей Герасимович «Поздняковъ», запасный унтер-офицер — Алексей Герасимович Мальчиков? (Яковлевичи —

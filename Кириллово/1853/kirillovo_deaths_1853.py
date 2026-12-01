@@ -76,17 +76,17 @@ kirillovo_deaths_1853 = death_records(
           *death_month(Month.JUNE,
                        # мать — Евдокия Семеновна Мальчикова (брак 1850 №30); Афанасий род. 28.04.1853 (рожд. м. №34)
                        death(26, Gender.MALE, 1, 3,
-                             deceased=person("Аѳанасій", status=PEASANT_SON), age="10 нед",
+                             deceased=person("Аѳанасій", status=PEASANT_SON), age="10½ нед",
                              relatives=[relative(person("Николай", "Дементьевъ", "Мироновъ"), Relationship.FATHER)],
                              cause_of_death=COLIC,
-                             comment="скан 689 (Яндекс.Архив 22c876be-…); возрастъ «10½ недѣль»; погребалъ іерей Іоаннъ Реморовъ",
+                             comment="скан 689 (Яндекс.Архив 22c876be-…); погребалъ іерей Іоаннъ Реморовъ",
                              reviewed=False),
                        # мать — Ирина Несторовна Мальчикова (брак 1844 №10); Федор род. 22.05.1853 (рожд. м. №43)
                        death(29, Gender.MALE, 11, 13,
-                             deceased=person("Ѳеодоръ", status=PEASANT_SON), age="2 мес",
+                             deceased=person("Ѳеодоръ", status=PEASANT_SON), age="2½ мес",
                              relatives=[relative(person("Григорій", "Тимоѳеевъ", "Разореновъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
-                             comment="скан 690; возрастъ «2½ мѣсяцевъ»; погребалъ іерей Василій Бѣльскій",
+                             comment="скан 690; погребалъ іерей Василій Бѣльскій",
                              reviewed=False),
                        # мать — Екатерина Васильевна Мальчикова (брак 1844 №30, ум. 2.08.1853 холерой)
                        death(42, Gender.MALE, 27, 29,

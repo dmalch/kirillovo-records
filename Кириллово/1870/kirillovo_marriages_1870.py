@@ -34,7 +34,7 @@ kirillovo_marriages_1870 = marriage_records(
     *marriage_month(Month.MAY,
                     # поручитель по жениху — Василий Григорьевич «Юлинъ» (= Мальчиков)
                     marriage(16, 15,
-                             groom=person("Иванъ", "Васильевъ", "Чекмуринъ"), groom_marriage_num=1, groom_age="17 л 6 мес",
+                             groom=person("Иванъ", "Васильевъ", "Чекмуринъ"), groom_marriage_num=1, groom_age="17½",
                              bride=person("Евфросинія", "Ѳеодорова", "Онтикова"), bride_marriage_num=1, bride_age=21,
                              witness1=person("Василій", "Григорьевъ", "Юлинъ", side=Side.GROOM, comment="он же: Василий Григорьевич Мальчиков"),
                              witness2=person("Іосифъ", "Ѳоминъ", "Чекмуринъ", side=Side.GROOM, comment="отчество читается «Ѳомичевъ»(?)"),
@@ -42,7 +42,7 @@ kirillovo_marriages_1870 = marriage_records(
                              witness4=person("Андрей", "Ивановъ", "Романовъ", side=Side.BRIDE),
                              priest=person("Павелъ", "Ѳеофановъ", "Кротковъ", status=HIEREUS),
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
-                             comment="возраст жениха «17½»; в графе «кто совершалъ» зачёркнут священник Василий Ремезов",
+                             comment="в графе «кто совершалъ» зачёркнут священник Василий Ремезов",
                              page="34об",
                              reviewed=False),
                     ),

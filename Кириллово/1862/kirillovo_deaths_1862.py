@@ -41,7 +41,7 @@ kirillovo_deaths_1862 = death_records(
           *death_month(Month.AUGUST,
                        # Ольга — дочь Романа Павловича Сенаторова и Марии Васильевны Мальчиковой, близнец, род. 11.06.1860
                        death(54, Gender.FEMALE, 28, 30,
-                             deceased=person("Ольга", status=PEASANT_DAUGHTER), age="1 год 6 мес",
+                             deceased=person("Ольга", status=PEASANT_DAUGHTER), age="1½",
                              relatives=[relative(person("Романъ", "Павловъ", "Сенаторовъ"), Relationship.FATHER)],
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              comment="кадр 75 альбома; в графе лѣтъ «1½» (по рождению ей 2 г. 2½ мес); причина обрезана краем кадра («отъ гор…»)",

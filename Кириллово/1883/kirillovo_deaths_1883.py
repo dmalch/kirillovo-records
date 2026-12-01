@@ -23,7 +23,7 @@ kirillovo_deaths_1883 = death_records(
                  # Михаил, сын Ивана Семеновича Мальчикова, р. 20.11.1882 (рожд. 1882 м. №89): ему семь недель, а в графе
                  # лет — «½»
                  death(4, Gender.MALE, 10, 11,
-                       deceased=person("Михаилъ", status=PEASANT_SON), age=0.5,
+                       deceased=person("Михаилъ", status=PEASANT_SON), age="½",
                        relatives=[relative(person("Иванъ", "Семеновъ", "Мальчиковъ"), Relationship.FATHER)],
                        cause_of_death=COLIC,
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),

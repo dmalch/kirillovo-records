@@ -37,10 +37,9 @@ kirillovo_deaths_1896 = death_records(
     *death_month(Month.JUNE,
                  # Гликерия, дочь Михаила Васильевича Мальчикова («Юлинъ»), р. 8.05.1896 (рожд. ж. №26)
                  death(17, Gender.FEMALE, 26, 27,
-                       deceased=person("Гликерія", status=PEASANT_DAUGHTER), age="1 мес",
+                       deceased=person("Гликерія", status=PEASANT_DAUGHTER), age="1½ мес",
                        relatives=[relative(person("Михаилъ", "Васильевъ", "Юлинъ"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA,
-                       comment="в подлиннике «1½ мѣс.»",
                        page="207об",
                        reviewed=False),
                  ),
@@ -54,10 +53,9 @@ kirillovo_deaths_1896 = death_records(
                  # Трофим, сын Ивана Михайловича Богачева и Марии Андреевны Мальчиковой («Юлина»), р. 9.04.1895 (рожд. 1895
                  # м. №21)
                  death(30, Gender.MALE, 9, 10,
-                       deceased=person("Трофимъ", status=PEASANT_SON), age="1 лет 6 мес",
+                       deceased=person("Трофимъ", status=PEASANT_SON), age="1½",
                        relatives=[relative(person("Иванъ", "Михайловъ", "Богачевъ"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA,
-                       comment="в подлиннике «1½ г.»",
                        page="211об",
                        reviewed=False),
                  # Акилина, дочь Андрея Матвеевича Мальчикова, р. 17.06.1896 (рожд. ж. №37)

@@ -34,10 +34,9 @@ kirillovo_deaths_1899 = death_records(
     *death_month(Month.APRIL,
                  # Филипп, сын Ивана Герасимовича Мальчикова, р. 5.10.1898 (рожд. 1898 м. №64)
                  death(17, Gender.MALE, 3, 3,
-                       deceased=person("Филиппъ", status=PEASANT_SON), age="6 мес",
+                       deceased=person("Филиппъ", status=PEASANT_SON), age="½",
                        relatives=[relative(person("Иванъ", "Герасимовъ", "Мальчиковъ"), Relationship.FATHER)],
                        cause_of_death=COLIC,
-                       comment="в подлиннике «½»",
                        page="201об",
                        reviewed=False),
                  ),

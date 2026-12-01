@@ -21,11 +21,11 @@ kirillovo_deaths_1861 = death_records(
                              reviewed=False),
                        # Иоанн — сын Андрея Ивлиевича Романова и Татианы Несторовны Мальчиковой, род. 4.05.1861 (рожд. м. №42)
                        death(53, Gender.MALE, 28, 30,
-                             deceased=person("Іоаннъ", status=PEASANT_SON), age="3 мес 2 нед",
+                             deceased=person("Іоаннъ", status=PEASANT_SON), age="3½ мес",
                              relatives=[relative(person("Андрей", "Ивліевъ", "Романовъ"), Relationship.FATHER)],
                              cause_of_death=COLIC,
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
-                             comment="скан 786; возраст в подлиннике «3½ мцевъ»",
+                             comment="скан 786",
                              reviewed=False),
                        ),
           *death_month(Month.NOVEMBER,

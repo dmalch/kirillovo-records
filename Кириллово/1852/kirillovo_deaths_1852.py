@@ -37,11 +37,11 @@ kirillovo_deaths_1852 = death_records(
           *death_month(Month.AUGUST,
                        # Петр — сын Гавриила Ивановича Романова и Мелании Романовны Яниной, род. 21.11.1851
                        death(37, Gender.MALE, 12, 14,
-                             deceased=person("Петръ", status=PEASANT_SON, residence="Гоголев Бор"), age="6 мес",
+                             deceased=person("Петръ", status=PEASANT_SON, residence="Гоголев Бор"), age="½",
                              relatives=[relative(person("Гавріилъ", "Ивановъ", "Романовъ"), Relationship.FATHER)],
                              cause_of_death=THROAT,
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
-                             comment="скан 662 (Яндекс.Архив d625e949-…); возрастъ «½ года»; «отъ гортани»",
+                             comment="скан 662 (Яндекс.Архив d625e949-…); «отъ гортани»",
                              reviewed=False),
                        ),
           ),

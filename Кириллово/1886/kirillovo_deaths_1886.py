@@ -32,11 +32,10 @@ kirillovo_deaths_1886 = death_records(
     *death_month(Month.JUNE,
                  # Анна, дочь Егора Аникеевича Зосимова и Марии Михайловны (Яниной?), р. 3.02.1886 (рожд. ж. №7)
                  death(25, Gender.FEMALE, 22, 23,
-                       deceased=person("Анна", status=PEASANT_DAUGHTER), age="6 мес",
+                       deceased=person("Анна", status=PEASANT_DAUGHTER), age="½",
                        relatives=[relative(person("Егоръ", "Аникѣевъ", "Зосимовъ"), Relationship.FATHER)],
                        cause_of_death=COLIC,
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
-                       comment="возраст в подлиннике «½»",
                        page="257об",
                        reviewed=False),
                  ),

@@ -19,9 +19,8 @@ kirillovo_deaths_1904 = death_records(
     *death_month(Month.JUNE,
                  # Агафия, дочь Семена Васильевича Мальчикова («Юлинъ»), р. 5.02.1904 (рожд. ж. №12)
                  death(27, Gender.FEMALE, 8, 9,
-                       deceased=person("Агафія", status=PEASANT_DAUGHTER), age="6 мес",
+                       deceased=person("Агафія", status=PEASANT_DAUGHTER), age="½",
                        relatives=[relative(person("Семенъ", "Васильевъ", "Юлинъ", status=SOLDIER, comment="«запасный рядовой»; он же: Семен Васильевич Мальчиков"), Relationship.FATHER)],
-                       comment="в подлиннике «½ г.»",
                        page="135об",
                        reviewed=False),
                  ),
@@ -57,10 +56,10 @@ kirillovo_deaths_1904 = death_records(
     *death_month(Month.NOVEMBER,
                  # Феодосия, дочь Дмитрия Андреевича «Стрекалина» (= «Малахаевъ», «Кистеневъ»), р. 29.05.1904 (рожд. ж. №41)
                  death(52, Gender.FEMALE, 16, 17,
-                       deceased=person("Ѳеодосія", status=PEASANT_DAUGHTER), age="6 мес",
+                       deceased=person("Ѳеодосія", status=PEASANT_DAUGHTER), age="½",
                        relatives=[relative(person("Димитрій", "Андреевъ", "Стрекалинъ", comment="он же: Дмитрий Андреевич Малахаев"), Relationship.FATHER)],
                        cause_of_death=COUGH,
-                       comment="в подлиннике «½ г.»; причина читается неуверенно («…кашли»)",
+                       comment="причина читается неуверенно («…кашли»)",
                        page="143об",
                        reviewed=False),
                  ),

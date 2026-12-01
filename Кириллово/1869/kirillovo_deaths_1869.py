@@ -40,7 +40,7 @@ kirillovo_deaths_1869 = death_records(
                        # Пелагия, дочь Петра Акимовича Мальчикова, род. 24.04.1868 (рожд. 1868 ж. №22) — ей 1 г. 3 мес.,
                        # в записи «½ году»; другой Пелагии у него быть не могло: жена умерла 12.10.1868
                        death(41, Gender.FEMALE, 6, None,
-                             deceased=person("Пелагія", status=PEASANT_DAUGHTER), age="6 мес",
+                             deceased=person("Пелагія", status=PEASANT_DAUGHTER), age="½",
                              relatives=[relative(person("Петръ", "Акимовъ", "Мальчиковъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
@@ -48,11 +48,11 @@ kirillovo_deaths_1869 = death_records(
                              reviewed=False),
                        # Стефан — сын Алексея Данииловича Янина (Гоголев Бор), крещ. 1.08.1869 (рожд. м. №50)
                        death(47, Gender.MALE, 11, None,
-                             deceased=person("Стефанъ", status=PEASANT_SON, residence="Гоголев Бор"), age="2 нед",
+                             deceased=person("Стефанъ", status=PEASANT_SON, residence="Гоголев Бор"), age="½ мес",
                              relatives=[relative(person("Алексѣй", "Даниловъ", comment="фамилии нет; он же: Алексей Даниилович Янин"), Relationship.FATHER)],
                              cause_of_death=TYPHUS,
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
-                             comment="л. 137об; возраст «½ мѣсяца»; причина читается «отъ тифа»",
+                             comment="л. 137об; причина читается «отъ тифа»",
                              reviewed=False),
                        # Василий — сын Климента Антоновича Мальчикова, род. 6.04.1869 (рожд. м. №27)
                        death(52, Gender.MALE, 18, None,
@@ -67,11 +67,11 @@ kirillovo_deaths_1869 = death_records(
           *death_month(Month.SEPTEMBER,
                        # Василий — сын Стефана Емельяновича Мальчикова, род. 22.03.1869 (рожд. м. №25)
                        death(68, Gender.MALE, 18, None,
-                             deceased=person("Василій", status=PEASANT_SON), age="6 мес",
+                             deceased=person("Василій", status=PEASANT_SON), age="½",
                              relatives=[relative(person("Стефанъ", "Емельяновъ", comment="в подлиннике «Амельяновъ»; фамилии нет — Мальчиков"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
-                             comment="л. 143об; возраст «½ году»",
+                             comment="л. 143об",
                              reviewed=False),
                        ),
           *death_month(Month.DECEMBER,

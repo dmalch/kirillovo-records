@@ -90,7 +90,6 @@ sex	name	bases	canonical	source	note
 	Чяда			ignore	
 	Чядай			ignore	
 	Шиндяпа			ignore	
-	Шумила			ignore	
 	Яким		Яким	legacy	
 	Ямка			ignore	
 F	Агарь			ignore	
@@ -647,6 +646,7 @@ M	Харламий	Харлампий		legacy
 M	Харламп	Харлампий		legacy	
 M	Харлампий			legacy	
 M	Христафор	Христофор		legacy	
+M	Шумила			editor	некалендарное имя, не прозвище (решение владельца 01.12.2026)
 M	Эллий			legacy	
 M	Эммануил			legacy	
 M	Эпиктет			legacy	

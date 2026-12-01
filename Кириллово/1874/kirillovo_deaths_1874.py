@@ -31,11 +31,10 @@ kirillovo_deaths_1874 = death_records(
                  # Акилина, дочь Матвея Михайловича Лощинина и Евдокии Козьминичны Мальчиковой, р. 11.06.1873 (рожд. 1873
                  # ж. №19 штата Ремезова)
                  death(7, Gender.FEMALE, 11, 12,
-                       deceased=person("Акилина", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age=0.5,
+                       deceased=person("Акилина", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age="½",
                        relatives=[relative(person("Матвѣй", "Михайловъ", "Лощининъ"), Relationship.FATHER)],
                        cause_of_death=COLIC,
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
-                       comment="возраст в подлиннике «½»",
                        page="230об",
                        reviewed=False),
                  ),
