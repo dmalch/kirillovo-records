@@ -13,6 +13,7 @@
 
 - [История](Кириллово/docs/history.md)
 - [Места](Кириллово/docs/places.md)
+- [Карты](Кириллово/docs/maps.md)
 - [Владельцы и сословия](Кириллово/docs/landowners.md)
 - [Фамилии и имена](Кириллово/docs/naming.md)
 - [Причт](Кириллово/docs/clergy.md)
@@ -21,7 +22,6 @@
 - [Справочники Familio](Кириллово/docs/familio.md)
 - [Хронология](Кириллово/docs/timeline.md)
 - [Словарь](Кириллово/docs/glossary.md)
-- [Карты](Кириллово/docs/maps.md)
 
 ## Источники
 
