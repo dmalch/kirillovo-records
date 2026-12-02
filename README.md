@@ -21,6 +21,7 @@
 - [Справочники Familio](Кириллово/docs/familio.md)
 - [Хронология](Кириллово/docs/timeline.md)
 - [Словарь](Кириллово/docs/glossary.md)
+- [Карты](Кириллово/docs/maps.md)
 
 ## Источники
 
@@ -47,7 +48,7 @@
 Нужны Python 3.14 и, лучше, [uv](https://docs.astral.sh/uv/).
 
 ```bash
-make bootstrap   # .venv и verso v0.1.60
+make bootstrap   # .venv и verso v0.1.61
 make check       # линтер DSL и выгрузка записей в JSON (records/)
 ```
 

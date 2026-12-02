@@ -35,10 +35,10 @@ kirillovo_deaths_1850 = death_records(
           *death_month(Month.MARCH,
                        # Григорий — сын Дмитрия Михайловича Янина, род. 2.02.1850 (рожд. м. №11)
                        death(5, Gender.MALE, 7, 9,
-                             deceased=person("Григорій", status=PEASANT_SON),
+                             deceased=person("Григорій", status=PEASANT_SON), age="½",
                              relatives=[relative(person("Димитрій", "Михайловъ", "Янинъ"), Relationship.FATHER)],
                              cause_of_death=COLIC,
-                             comment="в графе возраста «1/2» (полтора месяца?); по рождению 2.02.1850 — пять недель; скан 651",
+                             comment="в графе возраста «½», без единицы; по рождению 2.02.1850 — пять недель; скан 651 (кадр 78 альбома Photos)",
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,

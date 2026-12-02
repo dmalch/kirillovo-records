@@ -5,8 +5,8 @@ type: dataset
 title: "Метрические книги и ревизии села Кириллово"
 authors:
   - name: "dmalch"
-version: "43b8c3086"
-date-released: "2026-12-01"
+version: "287a8f02e"
+date-released: "2026-12-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/dmalch/kirillovo-records"
 url: "https://dmalch.github.io/kirillovo-records/"
