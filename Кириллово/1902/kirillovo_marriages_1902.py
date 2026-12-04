@@ -109,4 +109,13 @@ kirillovo_marriages_1902 = marriage_records(
                     ),
     defaults=RecordDefaults(residence="Кириллово", status_male=GOSUDARSTVENNYJ_PEASANT_MALE,
                             status_female=GOSUDARSTVENNYJ_PEASANT_FEMALE),
+    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
+    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
+    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
+    *marriage_month(Month.NOVEMBER,
+                    marriage(None, 10,
+                             groom=person("Василий", "Иванович", "Дыркин"), groom_marriage_num=1,
+                             bride=person("Анна", None, "Мокеева"), bride_marriage_num=1,
+                             case="д.14", page="л.44", reviewed=False),
+                 ),
 )

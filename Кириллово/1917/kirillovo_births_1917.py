@@ -154,4 +154,14 @@ kirillovo_births_1917 = birth_records(
                        reviewed=False),
                  ),
     defaults=RecordDefaults(residence="Кириллово", status_male=PEASANT_MALE, status_female=PEASANT_FEMALE),
+    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
+    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
+    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
+    *birth_month(Month.JUNE,
+                 birth(None, Gender.FEMALE, 16, 16,
+                       child=person("Пелагея", None, "Тростникова"),
+                       father=person("Василий", None, "Тростников"),
+                       mother=person("Евдокия", None, "Тростникова"),
+                       case="д.10", page="л.221", reviewed=False),
+                 ),
 )

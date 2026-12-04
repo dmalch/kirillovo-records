@@ -1805,4 +1805,14 @@ kirillovo_births_1926 = birth_records(
         residence="Кириллово",
     ),
     civil=True,
+    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
+    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
+    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
+    *birth_month(Month.DECEMBER,
+                 birth(None, Gender.MALE, 25, 25,
+                       child=person("Иван"),
+                       father=person("Сергей", "Кириллович"),
+                       mother=person("Фекла", "Степановна"),
+                       case="д.40", page="л.51", reviewed=False),
+                 ),
 )

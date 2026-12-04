@@ -112,4 +112,21 @@ kirillovo_births_1919 = birth_records(
                  ),
     defaults=RecordDefaults(residence="Кириллово"),
     civil=True,
+    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
+    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
+    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
+    *birth_month(Month.JULY,
+                 birth(None, Gender.FEMALE, 18, 18,
+                       child=person("Мария"),
+                       father=person("Иван", None, "Проньков"),
+                       mother=person("Василиса"),
+                       case="д.10", page="л.230", reviewed=False),
+                 ),
+    *birth_month(Month.SEPTEMBER,
+                 birth(None, Gender.FEMALE, 27, 27,
+                       child=person("Пелагея", None, "Брончукова"),
+                       father=person("Михаил", None, "Брончуков"),
+                       mother=person("Татьяна", "Евдокимовна", "Брончукова"),
+                       case="д.10", page="л.274", reviewed=False),
+                 ),
 )
