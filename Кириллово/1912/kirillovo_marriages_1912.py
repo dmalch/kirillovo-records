@@ -2,9 +2,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-302, альбом
-# Photos «1912 (ГАПО 182-5-302)» (pk 1281), ч. 2 — л. 279 шмуцтитул, лл. 279об–285об, 25 браков, прочитана целиком
-# 26.10.2026; импорта не было.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-302, альбом
+# ai: Photos «1912 (ГАПО 182-5-302)» (pk 1281), ч. 2 — л. 279 шмуцтитул, лл. 279об–285об, 25 браков, прочитана целиком
+# ai: 26.10.2026; импорта не было.
 kirillovo_marriages_1912 = marriage_records(
     "ГАПО",
     "182",
@@ -14,7 +14,7 @@ kirillovo_marriages_1912 = marriage_records(
     "Казанская церковь",
     1912,
     *marriage_month(Month.OCTOBER,
-                    # поручитель по жениху — Василий Андреевич Ладыгин («Серковъ»)
+                    # ai: поручитель по жениху — Василий Андреевич Ладыгин («Серковъ»)
                     marriage(6, 31,
                              groom=person("Михаилъ", "Ѳеодоровъ", "Вавилкинъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Татіана", "Стефанова", "Онтикова"), bride_marriage_num=1,
@@ -26,7 +26,7 @@ kirillovo_marriages_1912 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # невеста — Анастасия Михайловна «Юлина»
+                    # ai: невеста — Анастасия Михайловна «Юлина»
                     marriage(10, 2,
                              groom=person("Кипріанъ", "Акимовъ", "Ѳоминъ", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=18,
@@ -37,7 +37,7 @@ kirillovo_marriages_1912 = marriage_records(
                              witness4=person("Іона", "Игнатовъ", "Мироновъ", side=Side.BRIDE),
                              page="281об",
                              reviewed=False),
-                    # жених — Иван Васильевич Ладыгин («Серковъ»); поручитель по невесте — Матвей Матвеевич Янин («Сырцовъ»)
+                    # ai: жених — Иван Васильевич Ладыгин («Серковъ»); поручитель по невесте — Матвей Матвеевич Янин («Сырцовъ»)
                     marriage(11, 2,
                              groom=person("Иванъ", "Васильевъ", "Серковъ", comment="он же: Иван Васильевич Ладыгин"),
                              groom_marriage_num=1, groom_age=18,
@@ -48,7 +48,7 @@ kirillovo_marriages_1912 = marriage_records(
                              witness4=person("Василій", None, "Жариковъ", side=Side.BRIDE),
                              page="282об",
                              reviewed=False),
-                    # поручители по невесте — Илья Андреевич «Кистенев» и Федор Мальчиков
+                    # ai: поручители по невесте — Илья Андреевич «Кистенев» и Федор Мальчиков
                     marriage(12, 2,
                              groom=person("Михаилъ", "Николаевъ", "Ковалевъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Акилина", "Филиппова", "Щетинина"), bride_marriage_num=1, bride_age=18,
@@ -58,7 +58,7 @@ kirillovo_marriages_1912 = marriage_records(
                              witness4=person("Ѳеодоръ", None, "Мальчиковъ", side=Side.BRIDE, comment="отчество не записано"),
                              page="282об",
                              reviewed=False),
-                    # поручитель по жениху — Василий Степанович Мальчиков
+                    # ai: поручитель по жениху — Василий Степанович Мальчиков
                     marriage(16, 5,
                              groom=person("Иванъ", "Ивановъ", "Егоровъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Татіана", "Кириллова", "Седова"), bride_marriage_num=1, bride_age=19,
@@ -68,7 +68,7 @@ kirillovo_marriages_1912 = marriage_records(
                              witness4=person("Матѳей", "Косминъ", "Сушинъ", side=Side.BRIDE, comment="отчество читается неуверенно"),
                              page="283об",
                              reviewed=False),
-                    # жених — Петр Герасимович Мальчиков; поручитель по невесте — его брат Иван Герасимович
+                    # ai: жених — Петр Герасимович Мальчиков; поручитель по невесте — его брат Иван Герасимович
                     marriage(23, 9,
                              groom=person("Петръ", "Герасимовъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Марѳа", "Михайлова", "Пялкина"), bride_marriage_num=1, bride_age=18,
@@ -78,7 +78,7 @@ kirillovo_marriages_1912 = marriage_records(
                              witness4=person("Михаилъ", None, "Ковалевъ", side=Side.BRIDE),
                              page="285об",
                              reviewed=False),
-                    # жених — Владимир Матвеевич Мальчиков
+                    # ai: жених — Владимир Матвеевич Мальчиков
                     marriage(24, 9,
                              groom=person("Владиміръ", "Матѳеевъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Елена", "Маркова", "Бурдаева"), bride_marriage_num=1, bride_age=20,

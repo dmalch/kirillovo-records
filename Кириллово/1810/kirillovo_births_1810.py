@@ -730,11 +730,11 @@ kirillovo_births_1810 = birth_records(
                              child=person("Анна"),
                              father=person("Игнатъ", "Карповъ"),
                              god_parent1=person("Авдотья", "Никифорова")),
-                       birth(93, Gender.MALE, 1, 3,  # близнецы (twins): Потап
+                       birth(93, Gender.MALE, 1, 3,  # ai: близнецы (twins): Потап
                              child=person("Патапъ"),
                              father=person("Савелій", "Григорьевъ"),
                              god_parent1=person("Тимофей", "Федоровъ")),
-                       birth(60, Gender.FEMALE, 1, 3,  # близнецы (twins): Анна
+                       birth(60, Gender.FEMALE, 1, 3,  # ai: близнецы (twins): Анна
                              child=person("Анна"),
                              father=person("Савелій", "Григорьевъ"),
                              god_parent1=person("Евдокія", "Егорова")),

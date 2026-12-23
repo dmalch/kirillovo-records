@@ -13,7 +13,7 @@ kirillovo_deaths_1843 = death_records(
     1843,
     *page(
         "?",
-        *death_month(Month.JANUARY, death(1, Gender.MALE, 31, None, deceased=person("Иван", "Иванов", last_name_orig="Мальчиков"), age=60, cause_of_death=NATURAL)),
+        *death_month(Month.JANUARY, death(1, Gender.MALE, 31, None, deceased=person("Иван", "Иванов", last_name_orig="Мальчиков"), age=60, cause_of_death=NATURAL, reviewed=False)),
         *death_month(
             Month.JUNE,
             death(

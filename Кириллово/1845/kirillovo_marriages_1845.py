@@ -25,7 +25,7 @@ kirillovo_marriages_1845 = marriage_records(
                 witness1=person("Спиридон", "Филиппов", last_name_orig="Бачков"),
                 witness2=person("Илья", "Павлов", last_name_orig="Мальчиков"),
                 witness3=person("Исак", "Феодоров", last_name_orig="Чиликин"),
-                witness4=person("Стефан", "Филиппов", last_name_orig="Бачков", comment="Стефан? Филиппов Бачков"),
+                witness4=person("Стефан", "Филиппов", last_name_orig="Бачков", comment="Стефан? Филиппов Бачков"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -40,7 +40,7 @@ kirillovo_marriages_1845 = marriage_records(
                 witness1=person("Семен", "Васильев", last_name_orig="Моргунов"),
                 witness2=person("Прокопий", "Парфенов", last_name_orig="Гришаев"),
                 witness3=person("Феодор", "Григорьев", last_name_orig="Мальчиков"),
-                witness4=person("Петр", "Сазонов", last_name_orig="Дремучев"),
+                witness4=person("Петр", "Сазонов", last_name_orig="Дремучев"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -78,12 +78,12 @@ kirillovo_marriages_1845 = marriage_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1845 (ЦГАРМ 57-1-415)», pk 1329; ч. 2 — кадры 46–58,
-    # поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1845 (ЦГАРМ 57-1-415)», pk 1329; ч. 2 — кадры 46–58,
+    # ai: поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
     *page("418",
           *marriage_month(Month.FEBRUARY,
-                          # невеста — Ульяна (Юлиана) Антоновна Янина; в 1842 «Хрипунова», здесь «Сырцова»
-                          # (families/Янины.md: Антоновичи = Сырцовы)
+                          # ai: невеста — Ульяна (Юлиана) Антоновна Янина; в 1842 «Хрипунова», здесь «Сырцова»
+                          # ai: (families/Янины.md: Антоновичи = Сырцовы)
                           marriage(10, 7,
                                    groom=person("Ефремъ", "Ивановъ", "Ковальковъ"), groom_marriage_num=1, groom_age=22,
                                    bride=person("Ульяна", "Антонова", "Сырцова"), bride_marriage_num=1, bride_age=20,

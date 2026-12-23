@@ -24,7 +24,7 @@ kirillovo_marriages_1851 = marriage_records(
                 witness1=person("Андрей", "Григорьев", last_name_orig="Мальчиков"),
                 witness2=person("Иосиф", "Сидоров", last_name_orig="Верхов"),
                 witness3=person("Петр", "Григорьев", last_name_orig="Мальчиков"),
-                witness4=person("Дмитрий", "Митрофанов", last_name_orig="Верхов"),
+                witness4=person("Дмитрий", "Митрофанов", last_name_orig="Верхов"), reviewed=False,
             ),
         ),
     ),

@@ -23,13 +23,13 @@ kirillovo_deaths_1853 = death_records(
                 deceased=person("Татьяна", "Петрова", last_name_orig="Мальчикова"),
                 age=5 / 12,
                 relatives=[relative(person("Петр", "Акимов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=DIARRHEA,
+                cause_of_death=DIARRHEA, reviewed=False,
             ),
             death(
                 25,
                 Gender.FEMALE,
                 18,
-                20,
+                20, reviewed=False,
                 deceased=person("Мария", "Климентьева", last_name_orig="Мальчикова"),
                 age=1,
                 relatives=[relative(person("Климент", "Антонов", last_name_orig="Мальчиков"), Relationship.FATHER)],
@@ -46,22 +46,22 @@ kirillovo_deaths_1853 = death_records(
                 deceased=person("Иван", "Дмитриев", last_name_orig="Мальчиков"),
                 age="1 нед",
                 relatives=[relative(person("Дмитрий", "Емельянов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
         ),
-        *death_month(Month.AUGUST, death(48, Gender.MALE, 5, 7, deceased=person("Василий", comment="Василий — фамилия не указана"), age=75, cause_of_death=NATURAL)),
+        *death_month(Month.AUGUST, death(48, Gender.MALE, 5, 7, reviewed=False, deceased=person("Василий", comment="Василий — фамилия не указана"), age=75, cause_of_death=NATURAL)),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом pk 1314) — летом 1853 холера
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом pk 1314) — летом 1853 холера
     *page("?",
           *death_month(Month.AUGUST,
-                       # Екатерина Васильевна Мальчикова, жена Семена Степановича Карасева
+                       # ai: Екатерина Васильевна Мальчикова, жена Семена Степановича Карасева
                        death(39, Gender.FEMALE, 2, 4,
                              deceased=person("Екатерина", "Васильева"), age=30,
                              relatives=[relative(person("Семенъ", "Стефановъ", "Карасевъ"), Relationship.HUSBAND)],
                              cause_of_death="эпидемическая холера",
                              comment="кадр 80 альбома",
                              reviewed=False),
-                       # Михаил — сын Федора Антоновича Янина («Хрипуновъ»), род. 22.09.1848 (рожд. м. №82)
+                       # ai: Михаил — сын Федора Антоновича Янина («Хрипуновъ»), род. 22.09.1848 (рожд. м. №82)
                        death(52, Gender.MALE, 7, 9,
                              deceased=person("Михаилъ", status=PEASANT_SON), age=5,
                              relatives=[relative(person("Ѳеодоръ", "Антоновъ", "Хрипуновъ", comment="так в подлиннике; Федор Антонович Янин"), Relationship.FATHER)],
@@ -70,25 +70,25 @@ kirillovo_deaths_1853 = death_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *death_month(Month.JUNE,
-                       # мать — Евдокия Семеновна Мальчикова (брак 1850 №30); Афанасий род. 28.04.1853 (рожд. м. №34)
+                       # ai: мать — Евдокия Семеновна Мальчикова (брак 1850 №30); Афанасий род. 28.04.1853 (рожд. м. №34)
                        death(26, Gender.MALE, 1, 3,
                              deceased=person("Аѳанасій", status=PEASANT_SON), age="10½ нед",
                              relatives=[relative(person("Николай", "Дементьевъ", "Мироновъ"), Relationship.FATHER)],
                              cause_of_death=COLIC,
                              comment="скан 689 (Яндекс.Архив 22c876be-…); погребалъ іерей Іоаннъ Реморовъ",
                              reviewed=False),
-                       # мать — Ирина Несторовна Мальчикова (брак 1844 №10); Федор род. 22.05.1853 (рожд. м. №43)
+                       # ai: мать — Ирина Несторовна Мальчикова (брак 1844 №10); Федор род. 22.05.1853 (рожд. м. №43)
                        death(29, Gender.MALE, 11, 13,
                              deceased=person("Ѳеодоръ", status=PEASANT_SON), age="2½ мес",
                              relatives=[relative(person("Григорій", "Тимоѳеевъ", "Разореновъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              comment="скан 690; погребалъ іерей Василій Бѣльскій",
                              reviewed=False),
-                       # мать — Екатерина Васильевна Мальчикова (брак 1844 №30, ум. 2.08.1853 холерой)
+                       # ai: мать — Екатерина Васильевна Мальчикова (брак 1844 №30, ум. 2.08.1853 холерой)
                        death(42, Gender.MALE, 27, 29,
                              deceased=person("Иванъ", status=PEASANT_SON), age=1,
                              relatives=[relative(person("Семенъ", "Стефановъ", "Карасевъ"), Relationship.FATHER)],
@@ -97,8 +97,8 @@ kirillovo_deaths_1853 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.AUGUST,
-                       # Елена — дочь Алексея Емельяновича «Пимкина» и Февронии Герасимовны Мальчиковой, род. 17.05.1851
-                       # (рожд. ж. №40)
+                       # ai: Елена — дочь Алексея Емельяновича «Пимкина» и Февронии Герасимовны Мальчиковой, род. 17.05.1851
+                       # ai: (рожд. ж. №40)
                        death(56, Gender.FEMALE, 15, 17,
                              deceased=person("Елена", status=PEASANT_DAUGHTER), age=2,
                              relatives=[relative(person("Алексѣй", "Емельяновъ", "Пимкинъ"), Relationship.FATHER)],

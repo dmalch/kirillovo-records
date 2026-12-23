@@ -18,7 +18,7 @@ kirillovo_births_1844 = birth_records(
                 4,
                 Gender.FEMALE,
                 23,
-                25,
+                25, reviewed=False,
                 child=person("Ксения"),
                 father=person("Федор", "Герасимов", last_name_orig="Маслов"),
                 mother=person("Ирина", "Герасимова"),
@@ -29,7 +29,7 @@ kirillovo_births_1844 = birth_records(
                 7,
                 Gender.FEMALE,
                 10,
-                12,
+                12, reviewed=False,
                 child=person("Агафья"),
                 father=person("Григорий", "Феодоров", last_name_orig="Чекин"),
                 mother=person("Марфа", "Петрова"),
@@ -48,7 +48,7 @@ kirillovo_births_1844 = birth_records(
                 father=person("Казма", "Андрианов", last_name_orig="Мальчиков"),
                 mother=person("Пелагея", "Михайлова"),
                 god_parent1=person("Конон", "Михайлов", last_name_orig="Куранов"),
-                god_parent2=person("Устиния", "Андрианова", last_name_orig="Мальчикова"),
+                god_parent2=person("Устиния", "Андрианова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -62,13 +62,13 @@ kirillovo_births_1844 = birth_records(
                 father=person("Константин", "Казьмин", last_name_orig="Мальчиков"),
                 mother=person("Настасья", "Андрианова", comment="[Андреева Мальчикова]"),
                 god_parent1=person("Пимон", "Панферов", last_name_orig="Бубенчиков"),
-                god_parent2=person("Александра", "Андреева", last_name_orig="Мальчикова", status=MAIDEN),
+                god_parent2=person("Александра", "Андреева", last_name_orig="Мальчикова", status=MAIDEN), reviewed=False,
             ),
             birth(
                 37,
                 Gender.MALE,
                 26,
-                28,
+                28, reviewed=False,
                 child=person("Кирилл"),
                 father=person("Зот", "Дементьев", last_name_orig="Галишников"),
                 mother=person("Марфа", "Киреева"),
@@ -82,7 +82,7 @@ kirillovo_births_1844 = birth_records(
                 24,
                 Gender.FEMALE,
                 5,
-                8,
+                8, reviewed=False,
                 child=person("Акилина"),
                 father=person("Иван", "Иванов", last_name_orig="Маслов"),
                 mother=person("Мавра", "Маркова"),
@@ -93,7 +93,7 @@ kirillovo_births_1844 = birth_records(
                 28,
                 Gender.FEMALE,
                 10,
-                11,
+                11, reviewed=False,
                 child=person("Акилина"),
                 father=person("Филипп", "Андреев", last_name_orig="Калинин"),
                 mother=person("Агрипина", "Семенова", comment="Агрипина Семенова [Мальчикова?]"),
@@ -112,13 +112,13 @@ kirillovo_births_1844 = birth_records(
                 father=person("Дмитрий", "Иванов", last_name_orig="Щиплинов"),
                 mother=person("Праскева", "Маркова"),
                 god_parent1=person("Дмитрий", "Емельянов", last_name_orig="Мальчиков"),
-                god_parent2=person("Праскева", "Ануфриева", last_name_orig="Самойлова", comment="Анофриева — нормализовано в Ануфриева"),
+                god_parent2=person("Праскева", "Ануфриева", last_name_orig="Самойлова", comment="Анофриева — нормализовано в Ануфриева"), reviewed=False,
             ),
             birth(
                 50,
                 Gender.MALE,
                 19,
-                20,
+                20, reviewed=False,
                 child=person("Илья", "Петров", last_name_orig="Стрекалин"),
                 father=person("Петр", "Лаврентьев", last_name_orig="Стрекалин"),
                 mother=person("Варвара", "Нестерова", comment="[Мальчикова]"),
@@ -129,7 +129,7 @@ kirillovo_births_1844 = birth_records(
                 52,
                 Gender.MALE,
                 20,
-                23,
+                23, reviewed=False,
                 child=person("Илья"),
                 father=person("Никифор", "Иванов", last_name_orig="Исайков"),
                 mother=person("Феодосья", "Павлова"),
@@ -148,7 +148,7 @@ kirillovo_births_1844 = birth_records(
                 father=person("Семен", "Агапов", last_name_orig="Крепивников"),
                 mother=person("Акилина", "Павлова", comment="[Мальчикова?]"),
                 god_parent1=person("Илья", "Павлов", last_name_orig="Мальчиков"),
-                god_parent2=person("Настасья", "Андреева", last_name_orig="Мальчикова"),
+                god_parent2=person("Настасья", "Андреева", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 35,
@@ -159,16 +159,16 @@ kirillovo_births_1844 = birth_records(
                 father=person("Карп", "Антонов", last_name_orig="Янин"),
                 mother=person("Феврония", "Андреева"),
                 god_parent1=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
-                god_parent2=person("Ксения", "Антонова", last_name_orig="Храпунова"),
+                god_parent2=person("Ксения", "Антонова", last_name_orig="Храпунова"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1844 (ЦГАРМ 57-6-261)», pk 1353; кадр N = книжн.
-    # л. N = архивн. л. 552+N, имена на обороте) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1844 (ЦГАРМ 57-6-261)», pk 1353; кадр N = книжн.
+    # ai: л. N = архивн. л. 552+N, имена на обороте) — записи первой волны, которых не было в импорте из таблицы
     *page("562об",
           *birth_month(Month.APRIL,
-                       # мать — Ксения Антоновна Янина (брак 1841 №23, жених там «Иван Фомин Мекинин»);
-                       # восприемник «Карпъ Антоновъ Денисовъ» — её брат Карп Антонович Янин (в 1842 «Хрипуновъ»)
+                       # ai: мать — Ксения Антоновна Янина (брак 1841 №23, жених там «Иван Фомин Мекинин»);
+                       # ai: восприемник «Карпъ Антоновъ Денисовъ» — её брат Карп Антонович Янин (в 1842 «Хрипуновъ»)
                        birth(17, Gender.FEMALE, 3, 4,
                              child=person("Матрона"),
                              father=person("Иванъ", "Ѳоминъ", "Ивлюковъ"),
@@ -181,7 +181,7 @@ kirillovo_births_1844 = birth_records(
           ),
     *page("582об",
           *birth_month(Month.OCTOBER,
-                       # отец — Яков Максимович, сын рекрута Максима Ивановича Мальчикова, в книгах «Позняковъ»
+                       # ai: отец — Яков Максимович, сын рекрута Максима Ивановича Мальчикова, в книгах «Позняковъ»
                        birth(49, Gender.FEMALE, 1, 3,
                              child=person("Анна"),
                              father=person("Яковъ", "Максимовъ", "Позняковъ"),

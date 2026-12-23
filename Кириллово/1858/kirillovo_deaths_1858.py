@@ -23,7 +23,7 @@ kirillovo_deaths_1858 = death_records(
                 deceased=person("Варвара", "Яковлева", last_name_orig="Мальчикова"),
                 age=85,
                 relatives=[relative(person("Андриян", "Григорьев", last_name_orig="Мальчиков"), Relationship.HUSBAND)],
-                cause_of_death=NATURAL,
+                cause_of_death=NATURAL, reviewed=False,
             ),
         ),
         *death_month(
@@ -36,16 +36,16 @@ kirillovo_deaths_1858 = death_records(
                 deceased=person("Пелагея", "Михайлова", last_name_orig="Мальчикова", comment="В МК: [Куранова]"),
                 age=40,
                 relatives=[relative(person("Казьма", "Андриянов", last_name_orig="Мальчиков"), Relationship.HUSBAND)],
-                cause_of_death=FEVER,
+                cause_of_death=FEVER, reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *death_month(Month.APRIL,
-                       # Варвара Несторовна Мальчикова МЕНЬШАЯ (~1825, РС8), жена Феофилакта Агаповича Пухова: старшая
-                       # (р. 1818), жена Петра Лаврентьевича Стрекалина, рожает ещё в 1859 (рожд. ж. №78)
+                       # ai: Варвара Несторовна Мальчикова МЕНЬШАЯ (~1825, РС8), жена Феофилакта Агаповича Пухова: старшая
+                       # ai: (р. 1818), жена Петра Лаврентьевича Стрекалина, рожает ещё в 1859 (рожд. ж. №78)
                        death(13, Gender.FEMALE, 18, 20,
                              deceased=person("Варвара", "Нестерова"), age=33,
                              relatives=[relative(person("Ѳеофилактъ", "Агаповъ", "Пуховъ"), Relationship.HUSBAND)],
@@ -55,7 +55,7 @@ kirillovo_deaths_1858 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.AUGUST,
-                       # Ѳеодор — сын Артемия Максимовича Романова из Гоголева Бора, род. 1.06.1858 (рожд. м. №51)
+                       # ai: Ѳеодор — сын Артемия Максимовича Романова из Гоголева Бора, род. 1.06.1858 (рожд. м. №51)
                        death(32, Gender.MALE, 5, 7,
                              deceased=person("Ѳеодоръ", status=PEASANT_SON, residence="Гоголев Бор", comment="читается и «Ѳеодотъ»"),
                              age="2 мес",

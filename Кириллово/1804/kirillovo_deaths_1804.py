@@ -43,7 +43,7 @@ kirillovo_deaths_1804 = death_records(
                              witness1=person("Василий", "Ивановъ")),
                        ),
           ),
-    # From 10.md
+    # ai: From 10.md
     *page("154об",
           *death_month(Month.JANUARY,
                        death(5, Gender.FEMALE, 9, 10,

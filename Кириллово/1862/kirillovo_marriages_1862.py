@@ -3,10 +3,10 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE,
                                    HIEREUS, SOLDIER, SOLDIER_WIFE)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1862 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1862 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
 
 kirillovo_marriages_1862 = marriage_records(
     "ЦГАРМ",
@@ -29,11 +29,11 @@ kirillovo_marriages_1862 = marriage_records(
             witness1=person("Лукьян", "Михайлов", last_name_orig="Янин"),
             witness2=person("Андрей", "Моисеев", last_name_orig="Позняков"),
             witness3=person("Иван", "Степанов", last_name_orig="Бачков"),
-            witness4=person("Ефрем", "Григорьев", last_name_orig="Царев"),
+            witness4=person("Ефрем", "Григорьев", last_name_orig="Царев"), reviewed=False,
         ),
         marriage(
             7,
-            28,
+            28, reviewed=False,
             groom=person("Ко?тей?", "Григорьев", last_name_orig="Митюшин", comment="имя жениха неразб"),
             groom_marriage_num=1,
             bride=person("Татьяна", "Савастьянова", residence="с. Кириллово"),
@@ -58,13 +58,13 @@ kirillovo_marriages_1862 = marriage_records(
             witness2=person("Прокопий", "Иванов", last_name_orig="Маршев"),
             witness3=person("Никифор", "Парфенов", last_name_orig="Калинкин"),
             witness4=person("Алексей", "Захаров", comment="Фамилия не указана"),
-            comment="Фамилия жениха неточно (Калинин?); место жительства невесты — с. Кириллово; фамилия 2-го поручителя неточно (Маршев?)",
+            comment="Фамилия жениха неточно (Калинин?); место жительства невесты — с. Кириллово; фамилия 2-го поручителя неточно (Маршев?)", reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1862 (ЦГАРМ 57-6-457)», pk 1338)
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1862 (ЦГАРМ 57-6-457)», pk 1338)
     *page("?",
           *marriage_month(Month.SEPTEMBER,
-                          # поручитель по невесте — Самсон Наумович Янин
+                          # ai: поручитель по невесте — Самсон Наумович Янин
                           marriage(29, 9,
                                    groom=person("Антонъ", "Михайловъ", "Булановъ", status=SOLDIER, comment="«отставной рядовый»"),
                                    groom_marriage_num=1, groom_age=35,

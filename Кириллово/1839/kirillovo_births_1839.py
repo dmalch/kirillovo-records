@@ -23,7 +23,7 @@ kirillovo_births_1839 = birth_records(
                 father=person("Пимон", "Антонов", last_name_orig="Калинин"),
                 mother=person("Мария", "Артемова"),
                 god_parent1=person("Михаил", "Павлов", last_name_orig="Мальчиков"),
-                god_parent2=person("Евдокия", "Артемова", last_name_orig="Калинина"),
+                god_parent2=person("Евдокия", "Артемова", last_name_orig="Калинина"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -32,7 +32,7 @@ kirillovo_births_1839 = birth_records(
                 30,
                 Gender.FEMALE,
                 7,
-                8,
+                8, reviewed=False,
                 child=person("Пелагея", "Константинова", last_name_orig="Мальчикова"),
                 father=person("Константин", "Андреев", last_name_orig="Мальчиков"),
                 mother=person("Настасья", "Андреева"),
@@ -43,7 +43,7 @@ kirillovo_births_1839 = birth_records(
                 31,
                 Gender.MALE,
                 18,
-                21,
+                21, reviewed=False,
                 child=person("Семен", "Яковлев", last_name_orig="Позняков"),
                 father=person("Яков", "Максимов", last_name_orig="Позняков"),
                 mother=person("Елена", "Кириллова"),
@@ -57,7 +57,7 @@ kirillovo_births_1839 = birth_records(
                 50,
                 Gender.FEMALE,
                 10,
-                16,
+                16, reviewed=False,
                 child=person("Марина"),
                 father=person("Игнат", "Семенов", last_name_orig="Барадин"),
                 mother=person("Ирина", "Михайлова"),
@@ -76,7 +76,7 @@ kirillovo_births_1839 = birth_records(
                 father=person("Панфил", "Фомин", last_name_orig="Оскин"),
                 mother=person("Варвара", "Васильева"),
                 god_parent1=person("Василий", "Герасимов", last_name_orig="Мальчиков"),
-                god_parent2=person("Варвара", "Лаврентьева", last_name_orig="Пигарева"),
+                god_parent2=person("Варвара", "Лаврентьева", last_name_orig="Пигарева"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -90,14 +90,14 @@ kirillovo_births_1839 = birth_records(
                 father=person("Стефан", "Митрофанов", last_name_orig="Фокин"),
                 mother=person("Татьяна", "Вавилова"),
                 god_parent1=person("Лукьян", "Михайлов", last_name_orig="Янин"),
-                god_parent2=person("Екатерина", "Вавилова", last_name_orig="Кузина"),
+                god_parent2=person("Екатерина", "Вавилова", last_name_orig="Кузина"), reviewed=False,
             ),
 
             birth(
                 75,
                 Gender.FEMALE,
                 17,
-                18,
+                18, reviewed=False,
                 child=person("Екатерина"),
                 father=person("Кирилл", "Тихонов", last_name_orig="Панин"),
                 mother=person("Евдокия", "Зиновьева"),
@@ -111,7 +111,7 @@ kirillovo_births_1839 = birth_records(
                 82,
                 Gender.FEMALE,
                 7,
-                10,
+                10, reviewed=False,
                 child=person("Варвара"),
                 father=person("Василий", "Макаров", last_name_orig="Чекмурин"),
                 mother=person("Акилина", "Александрова"),
@@ -120,13 +120,13 @@ kirillovo_births_1839 = birth_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1839 (ЦГАРМ 57-6-192)», pk 1301; листы — по
-    # кадру от проверенных л. 413 и 444) — записи первой волны (Мальчиковы/Янины), которых не было
-    # в импорте из таблицы. В Гоголевом Бору писец (иерей Александр Халев) пишет «Юнинъ»: Янины ли
-    # это — не установлено; в 1845 тот же писец пишет «Юлинъ» (Ефимъ Ерасимовъ, Анна Трофимова) — вероятно, Юлины, не Янины (Ефремовичи, Дмитриевичи, Трофим в families/Янины.md не известны)
+    # ai: Дописано при сплошном проходе по скану (альбом «1839 (ЦГАРМ 57-6-192)», pk 1301; листы — по
+    # ai: кадру от проверенных л. 413 и 444) — записи первой волны (Мальчиковы/Янины), которых не было
+    # ai: в импорте из таблицы. В Гоголевом Бору писец (иерей Александр Халев) пишет «Юнинъ»: Янины ли
+    # ai: это — не установлено; в 1845 тот же писец пишет «Юлинъ» (Ефимъ Ерасимовъ, Анна Трофимова) — вероятно, Юлины, не Янины (Ефремовичи, Дмитриевичи, Трофим в families/Янины.md не известны)
     *page("412об",
           *birth_month(Month.AUGUST,
-                       # восприемник — Яков Максимович «Позняковъ», сын рекрута Максима Ивановича Мальчикова
+                       # ai: восприемник — Яков Максимович «Позняковъ», сын рекрута Максима Ивановича Мальчикова
                        birth(55, Gender.FEMALE, 1, 2,
                              child=person("Ирина"),
                              father=person("Гурій", "Нестеровъ", "Щетининъ"),
@@ -139,7 +139,7 @@ kirillovo_births_1839 = birth_records(
           ),
     *page("425об",
           *birth_month(Month.NOVEMBER,
-                       # восприемница — девица Наталья Федоровна Янина из Гоголева Бора
+                       # ai: восприемница — девица Наталья Федоровна Янина из Гоголева Бора
                        birth(78, Gender.FEMALE, 27, 27,
                              child=person("Варвара"),
                              father=person("Прохоръ", "Петровъ", "Трофимовъ", residence="Гоголев Бор"),

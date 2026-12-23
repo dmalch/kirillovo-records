@@ -39,7 +39,7 @@ kirillovo_births_1858 = birth_records(
                 mother=person("Ирина", "Нестерова", comment="[Мальчикова]"),
                 god_parent1=person("Иван", "Григорьев", last_name_orig="Разоренов"),
                 god_parent2=person("Пелагея", status=MAIDEN),
-                relatives=[relative(person("Константин", "Казьмин", last_name_orig="Мальчиков"), Relationship.FATHER, "восприемника №2")],
+                relatives=[relative(person("Константин", "Казьмин", last_name_orig="Мальчиков"), Relationship.FATHER, "восприемника №2")], reviewed=False,
             ),
         ),
         *birth_month(
@@ -48,7 +48,7 @@ kirillovo_births_1858 = birth_records(
                 58,
                 Gender.MALE,
                 20,
-                22,
+                22, reviewed=False,
                 child=person("Иван"),
                 father=person("Иван", "Емельянов", last_name_orig="Рыбкин"),
                 mother=person("Ксения", "Тимофеева"),
@@ -67,7 +67,7 @@ kirillovo_births_1858 = birth_records(
                 father=person("Ион", "Яковлев", last_name_orig="Ушаков"),
                 mother=person("Марфа", "Трафимова"),
                 god_parent1=person("Андрей", "Григорьев", last_name_orig="Мальчиков"),
-                god_parent2=person("Ксения", "Евсигнеева"),
+                god_parent2=person("Ксения", "Евсигнеева"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -82,15 +82,15 @@ kirillovo_births_1858 = birth_records(
                 mother=person("Александра", "Петрова"),
                 god_parent1=person("Марк", "Алексеев", last_name_orig="Абашев"),
                 god_parent2=person("Васса", status=MAIDEN),
-                relatives=[relative(person("Иона", "Герасимов", last_name_orig="Мальчиков"), Relationship.FATHER, "восприемника №2")],
+                relatives=[relative(person("Иона", "Герасимов", last_name_orig="Мальчиков"), Relationship.FATHER, "восприемника №2")], reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *birth_month(Month.JANUARY,
-                       # мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова из Гоголева Бора
+                       # ai: мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова из Гоголева Бора
                        birth(5, Gender.FEMALE, 10, 11,
                              child=person("Татіана"),
                              father=person("Михаилъ", "Григорьевъ", "Тихоновъ", residence="Гоголев Бор"),
@@ -100,7 +100,7 @@ kirillovo_births_1858 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 3 альбома",
                              reviewed=False),
-                       # мать — Елена Несторовна Мальчикова, жена Александра Трофимовича Калягина (брак 1843)
+                       # ai: мать — Елена Несторовна Мальчикова, жена Александра Трофимовича Калягина (брак 1843)
                        birth(13, Gender.FEMALE, 20, 21,
                              child=person("Ксенія"),
                              father=person("Александръ", "Трофимовъ", "Калягинъ"),
@@ -112,7 +112,7 @@ kirillovo_births_1858 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.MAY,
-                       # мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина (брак 1854)
+                       # ai: мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина (брак 1854)
                        birth(42, Gender.MALE, 4, 5,
                              child=person("Іоаннъ"),
                              father=person("Игнатъ", "Ивановъ", "Ладыгинъ"),
@@ -122,7 +122,7 @@ kirillovo_births_1858 = birth_records(
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              comment="кадр 16 альбома",
                              reviewed=False),
-                       # восприемница — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова
+                       # ai: восприемница — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова
                        birth(48, Gender.MALE, 21, 22,
                              child=person("Георгій"),
                              father=person("Михаилъ", "Петровъ", "Козловъ", residence="Гоголев Бор", comment="в подлиннике «Казловъ»"),
@@ -134,8 +134,8 @@ kirillovo_births_1858 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JUNE,
-                       # восприемница — «Родиона … Янина жена Пелагія Ѳедорова» (в 1857 — «женка Пелагія Ѳеодорова Янина»);
-                       # мать — Параскева Родионовна, дочь Родиона Алексеевича Янина? Ѳеодор умер 5.08.1858 (смерть м. №32)
+                       # ai: восприемница — «Родиона … Янина жена Пелагія Ѳедорова» (в 1857 — «женка Пелагія Ѳеодорова Янина»);
+                       # ai: мать — Параскева Родионовна, дочь Родиона Алексеевича Янина? Ѳеодор умер 5.08.1858 (смерть м. №32)
                        birth(51, Gender.MALE, 1, 2,
                              child=person("Ѳеодоръ"),
                              father=person("Артемій", "Максимовъ", "Романовъ", residence="Гоголев Бор"),
@@ -145,7 +145,7 @@ kirillovo_births_1858 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 20 альбома",
                              reviewed=False),
-                       # восприемник — Семен Емельянович Мальчиков (фамилия у корешка)
+                       # ai: восприемник — Семен Емельянович Мальчиков (фамилия у корешка)
                        birth(52, Gender.MALE, 6, 8,
                              child=person("Ѳеодоръ"),
                              father=person("Савелій", "Ермолаевъ", "Камневъ", comment="фамилия читается неуверенно"),
@@ -157,7 +157,7 @@ kirillovo_births_1858 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.AUGUST,
-                       # восприемница — Васса Ионовна Мальчикова (фамилия у корешка, в 1857 — «Васса Іонова Мальчикова»)
+                       # ai: восприемница — Васса Ионовна Мальчикова (фамилия у корешка, в 1857 — «Васса Іонова Мальчикова»)
                        birth(67, Gender.MALE, 1, 9,
                              child=person("Стефанъ"),
                              father=person("Сергѣй", "Дементьевъ", "Ладыгинъ"),
@@ -167,7 +167,7 @@ kirillovo_births_1858 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 27 альбома",
                              reviewed=False),
-                       # восприемница — солдатка Параскева Яковлевна Мальчикова
+                       # ai: восприемница — солдатка Параскева Яковлевна Мальчикова
                        birth(72, Gender.MALE, 9, 10,
                              child=person("Никита"),
                              father=person("Стефанъ", "Михайловъ", "Егоровъ"),
@@ -177,7 +177,7 @@ kirillovo_births_1858 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 28 альбома",
                              reviewed=False),
-                       # восприемник — Илья Павлович Мальчиков (фамилия у корешка)
+                       # ai: восприемник — Илья Павлович Мальчиков (фамилия у корешка)
                        birth(75, Gender.MALE, 14, 15,
                              child=person("Андрей"),
                              father=person("Иванъ", "Захаровъ", "Богдановъ", comment="звание не разобрано («Золотой поляны …»)"),
@@ -189,8 +189,8 @@ kirillovo_births_1858 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # восприемница — Матрена Андреяновна Мальчикова, жена Ермолая Афанасьевича «Тавастина» (в браке
-                       # 1857 №33 он «Егоровъ»)
+                       # ai: восприемница — Матрена Андреяновна Мальчикова, жена Ермолая Афанасьевича «Тавастина» (в браке
+                       # ai: 1857 №33 он «Егоровъ»)
                        birth(90, Gender.MALE, 12, 13,
                              child=person("Іаковъ"),
                              father=person("Антонъ", "Аѳанасьевъ", "Тавостинъ"),
@@ -202,8 +202,8 @@ kirillovo_births_1858 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.NOVEMBER,
-                       # мать — Татиана Несторовна Мальчикова; отец записан «Андрей Ивлиевъ Сапроновъ» (в 1857 — Андрей
-                       # Ивлиевич Романов, кум тот же — Аврам Петров О…)
+                       # ai: мать — Татиана Несторовна Мальчикова; отец записан «Андрей Ивлиевъ Сапроновъ» (в 1857 — Андрей
+                       # ai: Ивлиевич Романов, кум тот же — Аврам Петров О…)
                        birth(99, Gender.FEMALE, 1, 2,
                              child=person("Настасія"),
                              father=person("Андрей", "Ивліевъ", "Сапроновъ", comment="так в подлиннике; «Ивліевъ» исправлено по «Ивановъ»"),

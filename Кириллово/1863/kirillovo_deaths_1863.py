@@ -4,8 +4,8 @@ from verso.ru.dsl.causes_of_death import COLIC, NATURAL
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS,
                                    PEASANT_DAUGHTER, PEASANT_SON, PRIVATE_SOLDIER)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. Альбом «1863 (ЦГАРМ 57-6-468а)», pk 1276,
-# ч. 3 — кадры 62–90, прочитаны целиком 02.10.2026; импорта смертей не было. Архивный шифр — как в импорте рождений.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Альбом «1863 (ЦГАРМ 57-6-468а)», pk 1276,
+# ai: ч. 3 — кадры 62–90, прочитаны целиком 02.10.2026; импорта смертей не было. Архивный шифр — как в импорте рождений.
 kirillovo_deaths_1863 = death_records(
     "ГАПО",
     "182",
@@ -16,7 +16,7 @@ kirillovo_deaths_1863 = death_records(
     1863,
     *page("?",
           *death_month(Month.MAY,
-                       # Петр — сын Сергея Карповича Янина («Сырцовъ»), род. 18.05.1863 (рожд. м. №57)
+                       # ai: Петр — сын Сергея Карповича Янина («Сырцовъ»), род. 18.05.1863 (рожд. м. №57)
                        death(40, Gender.MALE, 20, 25,
                              deceased=person("Петръ", status=PEASANT_SON), age="3 нед",
                              relatives=[relative(person("Сергѣй", "Карповъ", "Сырцовъ"), Relationship.FATHER)],
@@ -26,7 +26,7 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # дочь Михаила Андреяновича Янина («Сырцовъ»), род. 28.05.1863 (рожд. ж. №54, там «Ѳеодора»)
+                       # ai: дочь Михаила Андреяновича Янина («Сырцовъ»), род. 28.05.1863 (рожд. ж. №54, там «Ѳеодора»)
                        death(44, Gender.FEMALE, 21, 23,
                              deceased=person("Ѳеодосія", status=PEASANT_DAUGHTER, comment="при крещении — «Ѳеодора»"), age="3 нед",
                              relatives=[relative(person("Михаилъ", "Андреяновъ", "Сырцовъ"), Relationship.FATHER)],
@@ -35,17 +35,17 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1276)
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1276)
     *page("?",
           *death_month(Month.FEBRUARY,
-                       # Петр — сын Андрея Никитича Белова и Ксении Карповны Яниной, род. 22.01.1863 (рожд. м. №16)
+                       # ai: Петр — сын Андрея Никитича Белова и Ксении Карповны Яниной, род. 22.01.1863 (рожд. м. №16)
                        death(13, Gender.MALE, 2, 4,
                              deceased=person("Петръ", status=PEASANT_SON), age="2 нед",
                              relatives=[relative(person("Андрей", "Никитинъ", "Бѣловъ"), Relationship.FATHER)],
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 65 альбома",
                              reviewed=False),
-                       # мать — Феодора Федоровна Янина (брак 1861 №3); рождения Вассы в книге не нашёл
+                       # ai: мать — Феодора Федоровна Янина (брак 1861 №3); рождения Вассы в книге не нашёл
                        death(10, Gender.FEMALE, 23, 25,
                              deceased=person("Васса", status=PEASANT_DAUGHTER), age="5 нед",
                              relatives=[relative(person("Михаилъ", "Ивановъ", "Каверкинъ"), Relationship.FATHER)],
@@ -54,7 +54,7 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.MARCH,
-                       # Филипп — сын Матвея Степановича Фетисова и Евдокии Емельяновны Мальчиковой, род. 14.01.1863
+                       # ai: Филипп — сын Матвея Степановича Фетисова и Евдокии Емельяновны Мальчиковой, род. 14.01.1863
                        death(27, Gender.MALE, 25, 27,
                              deceased=person("Ѳилиппъ", status=PEASANT_SON), age="10 нед",
                              relatives=[relative(person("Матвѣй", "Стефановъ", "Ѳетисовъ"), Relationship.FATHER)],
@@ -63,7 +63,7 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # мать — Васса Ионовна Мальчикова (брак 1859 №29)
+                       # ai: мать — Васса Ионовна Мальчикова (брак 1859 №29)
                        death(45, Gender.FEMALE, 23, 25,
                              deceased=person("Ѳеодосія", status=PEASANT_DAUGHTER), age=1,
                              relatives=[relative(person("Григорій", "Меркурьевъ", "Чекмуринъ"), Relationship.FATHER)],
@@ -72,7 +72,7 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JULY,
-                       # Семен — сын Андрея Григорьевича Мальчикова («Юлинъ») и Акилины Ивановны, род. 12.07.1863
+                       # ai: Семен — сын Андрея Григорьевича Мальчикова («Юлинъ») и Акилины Ивановны, род. 12.07.1863
                        death(58, Gender.MALE, 28, 30,
                              deceased=person("Симеонъ", status=PEASANT_SON), age="3 нед",
                              relatives=[relative(person("Андрей", "Григорьевъ", "Юлинъ"), Relationship.FATHER)],
@@ -81,7 +81,7 @@ kirillovo_deaths_1863 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.AUGUST,
-                       # Петр — сын Михаила Денисовича Стюхина и Александры Андреевны Мальчиковой, род. 17.07.1862
+                       # ai: Петр — сын Михаила Денисовича Стюхина и Александры Андреевны Мальчиковой, род. 17.07.1862
                        death(69, Gender.MALE, 21, 23,
                              deceased=person("Петръ", status=PEASANT_SON), age=1,
                              relatives=[relative(person("Михаилъ", "Денисовъ", "Стюхинъ", status=PRIVATE_SOLDIER, comment="«уволенный по билету Стародубовскаго полка рядовой»"), Relationship.FATHER)],

@@ -44,11 +44,11 @@ kirillovo_marriages_1846 = marriage_records(
                 witness3=person("Виктор", "Титов", last_name_orig="Александрин"),
                 witness4=person("Иван", "Иванов", last_name_orig="Лошкашин", comment="Лошкашин?"),
                 bride_age=20,
-                comment="Иван Емельянов Рыбкин и Ксения",
+                comment="Иван Емельянов Рыбкин и Ксения", reviewed=False,
             ),
             marriage(
                 10,
-                3,
+                3, reviewed=False,
                 groom=person("Гавриил", "Иванов", last_name_orig="Романов"),
                 groom_marriage_num=1,
                 bride=person("Мелания", "Романова", last_name_orig="Янина", residence="д. Гоголев Бор"),
@@ -65,7 +65,7 @@ kirillovo_marriages_1846 = marriage_records(
             Month.NOVEMBER,
             marriage(
                 23,
-                3,
+                3, reviewed=False,
                 groom=person("Трифон", "Сергеев", last_name_orig="Позняков"),
                 groom_marriage_num=1,
                 bride=person("Домна", "Фомина", last_name_orig="Мехинина"),
@@ -79,12 +79,12 @@ kirillovo_marriages_1846 = marriage_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1846 (ЦГАРМ 57-1-418)», pk 1291; ч. 2 — кадры 42–52,
-    # поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1846 (ЦГАРМ 57-1-418)», pk 1291; ч. 2 — кадры 42–52,
+    # ai: поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
     *page("443об",
           *marriage_month(Month.JANUARY,
-                          # поручитель «Егоръ Денисовъ Сырцовъ» — Егор Денисович Янин (Денисовичей книга зовёт и
-                          # «Хрипуновы», и «Сырцовы»)
+                          # ai: поручитель «Егоръ Денисовъ Сырцовъ» — Егор Денисович Янин (Денисовичей книга зовёт и
+                          # ai: «Хрипуновы», и «Сырцовы»)
                           marriage(3, 30,
                                    groom=person("Никифоръ", "Васильевъ", "Паршинъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Ирина", "Емельянова", "Пишкина", comment="фамилия читается неуверенно"), bride_marriage_num=1, bride_age=19,

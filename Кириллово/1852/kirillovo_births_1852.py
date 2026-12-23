@@ -24,7 +24,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Михаил", "Макаров", last_name_orig="Чекмурин"),
                 mother=person("Евдокия", "Васильева"),
                 god_parent1=person("Наум", "Давыдов", last_name_orig="Гужев"),
-                god_parent2=person("Акилина", "Стефанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Стефанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -33,7 +33,7 @@ kirillovo_births_1852 = birth_records(
                 38,
                 Gender.FEMALE,
                 6,
-                8,
+                8, reviewed=False,
                 child=person("Мария", "Климентова", last_name_orig="Мальчикова"),
                 father=person("Климент", "Антонов", last_name_orig="Мальчиков"),
                 mother=person("Вера", "Давыдова"),
@@ -49,7 +49,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Матвей", "Захаров", last_name_orig="Романов"),
                 mother=person("Гликерия", "Васильева"),
                 god_parent1=person("Карп", "Васильев", last_name_orig="Мальчиков"),
-                god_parent2=person("Праскева", "Захарова", last_name_orig="Гришаева", status=MAIDEN),
+                god_parent2=person("Праскева", "Захарова", last_name_orig="Гришаева", status=MAIDEN), reviewed=False,
             ),
         ),
         *birth_month(
@@ -63,7 +63,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Степан", "Иосифов", last_name_orig="Фетисов"),
                 mother=person("Степанида", "Дементьева"),
                 god_parent1=person("Иван", "Матвеев", last_name_orig="Бурлин"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -77,7 +77,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
                 mother=person("Анисья", "Петрова", comment="[Спаряева]"),
                 god_parent1=person("Тимофей", "Петров", last_name_orig="Тупов", comment="Тупов?"),
-                god_parent2=person("Феодосия", "Андреянова", last_name_orig="Мальчикова", status=MAIDEN),
+                god_parent2=person("Феодосия", "Андреянова", last_name_orig="Мальчикова", status=MAIDEN), reviewed=False,
             ),
         ),
         *birth_month(
@@ -91,7 +91,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Василий", "Макаров", last_name_orig="Чекмурин"),
                 mother=person("Акилина", "Александрова"),
                 god_parent1=person("Иосиф", "Фокин", last_name_orig="Чекмурин"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -105,7 +105,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
                 mother=person("Марфа", "Лаврентьева"),
                 god_parent2=person("Ирина", "Моисеева"),
-                comment="восприемник 1: Михаил Егоров При?",
+                comment="восприемник 1: Михаил Егоров При?", reviewed=False,
             ),
         ),
         *birth_month(
@@ -119,7 +119,7 @@ kirillovo_births_1852 = birth_records(
                 father=person("Стефан", "Михайлов", last_name_orig="Мальчиков"),
                 mother=person("Анна", "Яковлева"),
                 god_parent1=person("Феодор", "П?", last_name_orig="Оньтиков", comment="Феодор П? Оньтиков — имя отчески неполное"),
-                god_parent2=person("Параскева", "Яковлева", last_name_orig="Юлина", status=SOLDIER_WIFE),
+                god_parent2=person("Параскева", "Яковлева", last_name_orig="Юлина", status=SOLDIER_WIFE), reviewed=False,
             ),
         ),
         *birth_month(
@@ -133,16 +133,16 @@ kirillovo_births_1852 = birth_records(
                 father=person("Григорий", "Евстафьев", last_name_orig="Кашелев"),
                 mother=person("Ирина", "Платонова"),
                 god_parent1=person("Иван", "Павлов", last_name_orig="Куранов"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по сканам Яндекс.Архива (сводное дело 57-1-427а,
-    # каталог d625e949-…, Кириллово = сканы 575–672) — записи первой волны, которых не было в импорте
+    # ai: Дописано при сплошном проходе (02.10.2026) по сканам Яндекс.Архива (сводное дело 57-1-427а,
+    # ai: каталог d625e949-…, Кириллово = сканы 575–672) — записи первой волны, которых не было в импорте
     *page("?",
           *birth_month(Month.JANUARY,
-                       # близнецы; восприемница — Евдокия Фоминична (Фокина), жена Константина Козьмича Мальчикова
-                       # (брак 1848 №25). Четыре восприемника записаны вместе — разнесены по детям по парам
+                       # ai: близнецы; восприемница — Евдокия Фоминична (Фокина), жена Константина Козьмича Мальчикова
+                       # ai: (брак 1848 №25). Четыре восприемника записаны вместе — разнесены по детям по парам
                        birth(1, Gender.MALE, 1, 3,
                              child=person("Василій"),
                              father=person("Трофимъ", "Макѣевъ", "Пасевкинъ", comment="фамилия читается неуверенно"),
@@ -164,7 +164,7 @@ kirillovo_births_1852 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JUNE,
-                       # Родион Алексеевич Янин из Гоголева Бора, здесь «Романовъ»; Петр умер 24.08.1852 (смерть м. №40)
+                       # ai: Родион Алексеевич Янин из Гоголева Бора, здесь «Романовъ»; Петр умер 24.08.1852 (смерть м. №40)
                        birth(52, Gender.MALE, 6, 7,
                              child=person("Петръ"),
                              father=person("Родіонъ", "Алексѣевъ", "Романовъ", residence="Гоголев Бор", comment="так в подлиннике; Родион Алексеевич Янин"),
@@ -176,7 +176,7 @@ kirillovo_births_1852 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # мать — Ульяна Антоновна Янина (брак 1845 №10)
+                       # ai: мать — Ульяна Антоновна Янина (брак 1845 №10)
                        birth(104, Gender.MALE, 11, 14,
                              child=person("Ѳилиппъ"),
                              father=person("Ефремъ", "Ивановъ", "Ковальковъ"),

@@ -3,7 +3,7 @@ from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marri
 from verso.ru.dsl.statuses import (ECON_PEASANT_GIRL, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE,
                                    ECON_PEASANT_WIDOW, HIEREUS, MESHCHANIN)
 
-# Archive: ЦГАРМ 57-1-396
+# ai: Archive: ЦГАРМ 57-1-396
 kirillovo_marriages_1819 = marriage_records(
     "ЦГАРМ", "57", "1", "396", "Кириллово", "Успенская",
     1819,

@@ -3,11 +3,11 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (GOSUDARSTVENNYJ_PEASANT_FEMALE, GOSUDARSTVENNYJ_PEASANT_MALE,
                                    HIEREUS, SOLDIER, SOLDIER_WIFE)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. ГАПО 182-5-296, альбом Photos
-# «1884 (ГАПО 182-5-296)» (pk 1286), ч. 2 — лл. 48об–58об, 33 брака (январь 10, февраль 1, апрель 2, май, июль по
-# одному, октябрь 2, ноябрь 16); прочитана целиком 12.10.2026. Жених и невеста — на левой странице, поручители — на
-# правой. Л. 59об — пустой бланк, лл. 60–65 вырезаны. Венчал настоятель, священник Василий Иоаннов Ремезов (диакон
-# Матфей Рождественский умер 11.01.1884; при браках — и.д. псаломщиков Николай Леонтов и Герасим Богословский).
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. ГАПО 182-5-296, альбом Photos
+# ai: «1884 (ГАПО 182-5-296)» (pk 1286), ч. 2 — лл. 48об–58об, 33 брака (январь 10, февраль 1, апрель 2, май, июль по
+# ai: одному, октябрь 2, ноябрь 16); прочитана целиком 12.10.2026. Жених и невеста — на левой странице, поручители — на
+# ai: правой. Л. 59об — пустой бланк, лл. 60–65 вырезаны. Венчал настоятель, священник Василий Иоаннов Ремезов (диакон
+# ai: Матфей Рождественский умер 11.01.1884; при браках — и.д. псаломщиков Николай Леонтов и Герасим Богословский).
 kirillovo_marriages_1884 = marriage_records(
     "ГАПО",
     "182",
@@ -17,7 +17,7 @@ kirillovo_marriages_1884 = marriage_records(
     "Казанская церковь",
     1884,
     *marriage_month(Month.JANUARY,
-                    # поручитель по невесте — Михаил Петрович Мальчиков
+                    # ai: поручитель по невесте — Михаил Петрович Мальчиков
                     marriage(1, 9,
                              groom=person("Иванъ", "Матвѣевъ", "Ѳоминъ", comment="«Ѳоминъ, Тарасовъ? тожъ» — второе прозвание читается неуверенно"),
                              groom_marriage_num=1, groom_age=18,
@@ -29,8 +29,8 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="48об",
                              reviewed=False),
-                    # поручитель по жениху — Герасим Яковлевич Мальчиков; жениху 17½, венчан по разрешению епархиального
-                    # начальства (20.12.1883, № 3418)
+                    # ai: поручитель по жениху — Герасим Яковлевич Мальчиков; жениху 17½, венчан по разрешению епархиального
+                    # ai: начальства (20.12.1883, № 3418)
                     marriage(8, 25,
                              groom=person("Михаилъ", "Васильевъ", "Сигуновъ", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age="17 л 6 мес",
@@ -42,7 +42,7 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="49об",
                              reviewed=False),
-                    # Василий Семенович Мальчиков, рядовой 3-го Нарвского полка
+                    # ai: Василий Семенович Мальчиков, рядовой 3-го Нарвского полка
                     marriage(10, 30,
                              groom=person("Василій", "Семеновъ", "Мальчиковъ", status=SOLDIER, comment="«рядовой 3-го Нарвскаго полка»"),
                              groom_marriage_num=1, groom_age=23,
@@ -56,7 +56,7 @@ kirillovo_marriages_1884 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.FEBRUARY,
-                    # поручитель по жениху — Михаил Васильевич «Юлинъ» (= Мальчиков)
+                    # ai: поручитель по жениху — Михаил Васильевич «Юлинъ» (= Мальчиков)
                     marriage(11, 3,
                              groom=person("Андрей", "Ивановъ", "Крысановъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Анна", "Павлова", "Жарикова"), bride_marriage_num=1, bride_age=20,
@@ -69,7 +69,7 @@ kirillovo_marriages_1884 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.APRIL,
-                    # поручитель по жениху — Илья Павлович Мальчиков
+                    # ai: поручитель по жениху — Илья Павлович Мальчиков
                     marriage(12, 15,
                              groom=person("Иванъ", "Яковлевъ", "Мироновъ"), groom_marriage_num=1, groom_age=20,
                              bride=person("Ксенія", "Леонтьева", "Ѳеодулова"), bride_marriage_num=1, bride_age=25,
@@ -82,7 +82,7 @@ kirillovo_marriages_1884 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # поручитель по жениху — Семен Родионович «Алешинъ» (Гоголев Бор)
+                    # ai: поручитель по жениху — Семен Родионович «Алешинъ» (Гоголев Бор)
                     marriage(21, 2,
                              groom=person("Иванъ", "Ѳеодоровъ", "Лошкаминъ", status=SOLDIER, comment="«уволенный въ запасъ арміи рядовой»; фамилия читается неуверенно"),
                              groom_marriage_num=2, groom_age=27,
@@ -95,7 +95,7 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="54об",
                              reviewed=False),
-                    # поручитель по невесте — Михаил Родионович «Алешинъ» (Гоголев Бор)
+                    # ai: поручитель по невесте — Михаил Родионович «Алешинъ» (Гоголев Бор)
                     marriage(23, 4,
                              groom=person("Ѳеодоръ", "Акимовъ", "Ларкинъ", residence="Гоголев Бор"), groom_marriage_num=1, groom_age=22,
                              bride=person("Елена", "Ѳеодорова", "Ширшина", residence="Гоголев Бор"), bride_marriage_num=1, bride_age=19,
@@ -106,7 +106,7 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="55об",
                              reviewed=False),
-                    # поручитель по жениху — Константин Яковлевич «Поздняковъ» (= Мальчиков)
+                    # ai: поручитель по жениху — Константин Яковлевич «Поздняковъ» (= Мальчиков)
                     marriage(27, 9,
                              groom=person("Леонтій", "Григорьевъ", "Мишанинъ", comment="фамилия читается неуверенно"), groom_marriage_num=1, groom_age=19,
                              bride=person("Варвара", "Андреева", "Спирина"), bride_marriage_num=1, bride_age=20,
@@ -117,7 +117,7 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="56об",
                              reviewed=False),
-                    # поручитель по жениху — Андрей Григорьевич «Юлинъ» (= Мальчиков)
+                    # ai: поручитель по жениху — Андрей Григорьевич «Юлинъ» (= Мальчиков)
                     marriage(28, 9,
                              groom=person("Николай", "Ильинъ", "Косволиковъ", comment="фамилия читается неуверенно"), groom_marriage_num=1, groom_age=19,
                              bride=person("Устина", "Егорова", "Рыбкина"), bride_marriage_num=1, bride_age=25,
@@ -128,7 +128,7 @@ kirillovo_marriages_1884 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="57об",
                              reviewed=False),
-                    # поручитель по невесте — Герасим Яковлевич «Поздняковъ» (= Мальчиков)
+                    # ai: поручитель по невесте — Герасим Яковлевич «Поздняковъ» (= Мальчиков)
                     marriage(31, 11,
                              groom=person("Павелъ", "Егоровъ", "Костеневъ"), groom_marriage_num=1, groom_age=49,
                              bride=person("Елена", "Архипова", "Парамонова"), bride_marriage_num=1, bride_age=19,

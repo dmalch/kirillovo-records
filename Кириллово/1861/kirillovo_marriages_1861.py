@@ -2,14 +2,14 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           page, person)
 from verso.ru.dsl.statuses import HIEREUS, KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE, WIDOW
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. ЦГАРМ 57-6-449, Яндекс.Архив 292645c8-…,
-# ч. 2 Кириллова — сканы 751–766 (поручители — на правой странице разворота).
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. ЦГАРМ 57-6-449, Яндекс.Архив 292645c8-…,
+# ai: ч. 2 Кириллова — сканы 751–766 (поручители — на правой странице разворота).
 kirillovo_marriages_1861 = marriage_records(
     "ЦГАРМ", "57", "6", "449", "Кириллово", "Казанская",
     1861,
     *page("?",
           *marriage_month(Month.JANUARY,
-                          # невеста — Ѳедора, дочь Ѳедора Антоновича Янина («Хрипуновъ»)
+                          # ai: невеста — Ѳедора, дочь Ѳедора Антоновича Янина («Хрипуновъ»)
                           marriage(3, 11,
                                    groom=person("Михаилъ", "Ивановъ", "Каверинъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Ѳеодора", "Ѳеодорова", "Хрипунова", comment="«Ѳеодора Антонова Хрипунова дочь»; она же: Ѳедора Ѳедоровна Янина"),
@@ -23,8 +23,8 @@ kirillovo_marriages_1861 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.FEBRUARY,
-                          # невеста — Татиана, дочь Якова Максимовича («Позняковъ» в 1860); поручители — её брат Константин и
-                          # Ѳедор Антонович Янин
+                          # ai: невеста — Татиана, дочь Якова Максимовича («Позняковъ» в 1860); поручители — её брат Константин и
+                          # ai: Ѳедор Антонович Янин
                           marriage(19, 22,
                                    groom=person("Іоаннъ", "Сидоровъ", "Исайковъ"), groom_marriage_num=2, groom_age=27,
                                    bride=person("Татіана", "Яковлева", "Мальчикова"), bride_marriage_num=1, bride_age=19,
@@ -37,7 +37,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.MAY,
-                          # поручитель по жениху — Семен Емельянович Мальчиков; невеста — старообрядка
+                          # ai: поручитель по жениху — Семен Емельянович Мальчиков; невеста — старообрядка
                           marriage(24, 29,
                                    groom=person("Никита", "Ивановъ", "Спиряевъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Зиновія", "Тимоѳеева", "Евсикова", comment="«вѣроисповѣданія старообрядческаго только поповщины»"),
@@ -51,7 +51,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.JULY,
-                          # поручитель по жениху — Ѳедор Антонович Янин («Хрипуновъ»)
+                          # ai: поручитель по жениху — Ѳедор Антонович Янин («Хрипуновъ»)
                           marriage(31, 17,
                                    groom=person("Ефимій", "Семеновъ", "Чекуровъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=2, groom_age=35,
@@ -66,8 +66,8 @@ kirillovo_marriages_1861 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.NOVEMBER,
-                          # жених — Сергей, сын Карпа Антоновича Янина («Сырцевъ»); поручители — Матвей Егорович и Ѳедор Антонович
-                          # Янины («Сырцевы») и Яков Максимович Мальчиков
+                          # ai: жених — Сергей, сын Карпа Антоновича Янина («Сырцевъ»); поручители — Матвей Егорович и Ѳедор Антонович
+                          # ai: Янины («Сырцевы») и Яков Максимович Мальчиков
                           marriage(38, 3,
                                    groom=person("Сергѣй", "Карповъ", "Сырцевъ", comment="он же: Сергей Карпович Янин"),
                                    groom_marriage_num=1, groom_age=20,
@@ -79,7 +79,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                                    comment="скан 762",
                                    reviewed=False),
-                          # Евдоким Емельянович Мальчиков, вторым браком (Ксения Ивановна ум. 26.03.1860)
+                          # ai: Евдоким Емельянович Мальчиков, вторым браком (Ксения Ивановна ум. 26.03.1860)
                           marriage(39, 3,
                                    groom=person("Евдокимъ", "Емельяновъ", "Мальчиковъ"), groom_marriage_num=2, groom_age=26,
                                    bride=person("Ксенія", "Андреева", "Рыбкина", comment="отчество читается неуверенно"),
@@ -91,7 +91,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                                    comment="скан 762",
                                    reviewed=False),
-                          # поручитель по невесте — Иван Петрович Мальчиков
+                          # ai: поручитель по невесте — Иван Петрович Мальчиков
                           marriage(43, 6,
                                    groom=person("Иванъ", "Сильвановъ", "Богачевъ", comment="отчество читается неуверенно"),
                                    groom_marriage_num=1, groom_age=22,
@@ -103,7 +103,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                                    comment="скан 763",
                                    reviewed=False),
-                          # жених — Матвей, сын Егора Денисовича Янина («Хрипуновъ»); поручитель — Михаил Андреянович Янин
+                          # ai: жених — Матвей, сын Егора Денисовича Янина («Хрипуновъ»); поручитель — Михаил Андреянович Янин
                           marriage(54, 10,
                                    groom=person("Матѳей", "Егоровъ", "Хрипуновъ", comment="он же: Матвей Егорович Янин"),
                                    groom_marriage_num=1, groom_age=19,
@@ -115,7 +115,7 @@ kirillovo_marriages_1861 = marriage_records(
                                    priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                                    comment="скан 765",
                                    reviewed=False),
-                          # поручитель по жениху — Семен Емельянович Мальчиков
+                          # ai: поручитель по жениху — Семен Емельянович Мальчиков
                           marriage(57, 10,
                                    groom=person("Григорій", "Максимовъ", "Мишанинъ"), groom_marriage_num=2, groom_age=27,
                                    bride=person("Ѳекла", "Зотова", "Кондрашова"), bride_marriage_num=1, bride_age=19,

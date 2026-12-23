@@ -5,11 +5,11 @@ from verso.ru.dsl.statuses import (DEACON, GOSUDARSTVENNYJ_PEASANT_FEMALE,
                                    GOSUDARSTVENNYJ_PEASANT_MALE, HIEREUS, PEASANT_DAUGHTER,
                                    PEASANT_SON, WIDOW)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-734,
-# альбом Photos «1877 (ГАПО 182-5-734)» (pk 1352), ч. 3 — лл. 9об–21а об.; прочитана целиком 05.10.2026. После
-# августа сразу декабрь: сентября–ноября (муж. №~29–51, жен. №~46–57) в наборе нет. Погребал настоятель, священник
-# Василий Иоаннов Ремезов, с причтом (см. браки). «Алешины» Гоголева Бора — Янины-Алексеевичи (потомки Алексея:
-# Родион и Андрей Алексеевичи), так их называет только эта книга.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-734,
+# ai: альбом Photos «1877 (ГАПО 182-5-734)» (pk 1352), ч. 3 — лл. 9об–21а об.; прочитана целиком 05.10.2026. После
+# ai: августа сразу декабрь: сентября–ноября (муж. №~29–51, жен. №~46–57) в наборе нет. Погребал настоятель, священник
+# ai: Василий Иоаннов Ремезов, с причтом (см. браки). «Алешины» Гоголева Бора — Янины-Алексеевичи (потомки Алексея:
+# ai: Родион и Андрей Алексеевичи), так их называет только эта книга.
 kirillovo_deaths_1877 = death_records(
     "ГАПО",
     "182",
@@ -19,7 +19,7 @@ kirillovo_deaths_1877 = death_records(
     "Казанская церковь",
     1877,
     *death_month(Month.FEBRUARY,
-                 # = Яков Максимович «Позняков/Мальчиков» (~1811–1813), отец Константина, Семена, Матфея, Герасима
+                 # ai: = Яков Максимович «Позняков/Мальчиков» (~1811–1813), отец Константина, Семена, Матфея, Герасима
                  death(5, Gender.MALE, 18, 20,
                        deceased=person("Яковъ", "Максимовъ", "Поздняковъ", comment="он же: Яков Максимович Мальчиков"), age=65,
                        cause_of_death=PARALYSIS,
@@ -29,7 +29,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.MARCH,
-                 # вдова Евдокия Ивановна Сырцева — жена Андреяна Денисовича Янина («Сырцевъ»), мать Михаила Андреяновича?
+                 # ai: вдова Евдокия Ивановна Сырцева — жена Андреяна Денисовича Янина («Сырцевъ»), мать Михаила Андреяновича?
                  death(15, Gender.FEMALE, 26, 28,
                        deceased=person("Евдокія", "Иванова", "Сырцева", status=WIDOW, comment="она же: вдова Андреяна Денисовича Янина?"), age=70,
                        cause_of_death=NATURAL,
@@ -39,7 +39,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.APRIL,
-                 # Иван, сын Степана Емельяновича Мальчикова (рождения в DSL нет — ч. 1 1876–77 не отснята)
+                 # ai: Иван, сын Степана Емельяновича Мальчикова (рождения в DSL нет — ч. 1 1876–77 не отснята)
                  death(12, Gender.MALE, 6, 7,
                        deceased=person("Иванъ", status=PEASANT_SON), age="4 мес",
                        relatives=[relative(person("Стефанъ", "Емельяновъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -48,7 +48,7 @@ kirillovo_deaths_1877 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="13об",
                        reviewed=False),
-                 # Василий, сын Никиты Козьмича Мальчикова
+                 # ai: Василий, сын Никиты Козьмича Мальчикова
                  death(16, Gender.MALE, 27, 28,
                        deceased=person("Василій", status=PEASANT_SON), age="1 нед",
                        relatives=[relative(person("Никита", "Козьминъ", "Мальчиковъ", comment="в подлиннике «Козмина»"), Relationship.FATHER)],
@@ -59,7 +59,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.MAY,
-                 # Александра, дочь Матвея Степановича Фетисова и Евдокии Емельяновны Мальчиковой
+                 # ai: Александра, дочь Матвея Степановича Фетисова и Евдокии Емельяновны Мальчиковой
                  death(18, Gender.FEMALE, 3, 4,
                        deceased=person("Александра", status=PEASANT_DAUGHTER), age="1 нед",
                        relatives=[relative(person("Матвѣй", "Стефановъ", "Ѳетисовъ"), Relationship.FATHER)],
@@ -68,7 +68,7 @@ kirillovo_deaths_1877 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="14об",
                        reviewed=False),
-                 # «Якова Андреева Алешина дочь Ирина» — Яков Андреевич Янин (Гоголев Бор; брак 1863 №35, рожд. 1872 ж. №37)?
+                 # ai: «Якова Андреева Алешина дочь Ирина» — Яков Андреевич Янин (Гоголев Бор; брак 1863 №35, рожд. 1872 ж. №37)?
                  death(23, Gender.FEMALE, 14, 15,
                        deceased=person("Ирина", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age="1 мес",
                        relatives=[relative(person("Яковъ", "Андреевъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Яков Андреевич Янин?"), Relationship.FATHER)],
@@ -79,7 +79,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JUNE,
-                 # вдова Акилина Романовна Мальчикова — жена Ионы Герасимовича
+                 # ai: вдова Акилина Романовна Мальчикова — жена Ионы Герасимовича
                  death(26, Gender.FEMALE, 1, 3,
                        deceased=person("Акилина", "Романова", "Мальчикова", status=WIDOW), age=60,
                        cause_of_death=NATURAL,
@@ -89,7 +89,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JULY,
-                 # «Мирона Родионова Алешина сынъ Прокофій» — Мирон, сын Родиона Алексеевича Янина (Гоголев Бор)?
+                 # ai: «Мирона Родионова Алешина сынъ Прокофій» — Мирон, сын Родиона Алексеевича Янина (Гоголев Бор)?
                  death(21, Gender.MALE, 23, 24,
                        deceased=person("Прокофій", status=PEASANT_SON, residence="Гоголев Бор"), age="2 нед",
                        relatives=[relative(person("Миронъ", "Родіоновъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Янин (Алексеевичи Гоголева Бора)?"), Relationship.FATHER)],
@@ -100,7 +100,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.AUGUST,
-                 # Илья, сын Михаила Андреяновича Янина («Сырцевъ»)
+                 # ai: Илья, сын Михаила Андреяновича Янина («Сырцевъ»)
                  death(27, Gender.MALE, 11, 12,
                        deceased=person("Илія", status=PEASANT_SON, comment="в подлиннике «Илья»"), age="3 нед",
                        relatives=[relative(person("Михаилъ", "Андріановъ", "Сырцевъ", comment="он же: Михаил Андреянович Янин"), Relationship.FATHER)],
@@ -111,7 +111,7 @@ kirillovo_deaths_1877 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.DECEMBER,
-                 # Яков, сын Павла Матвеевича Морозова и Агафьи Андреевны Яниной (брак 1865; Гоголев Бор)
+                 # ai: Яков, сын Павла Матвеевича Морозова и Агафьи Андреевны Яниной (брак 1865; Гоголев Бор)
                  death(53, Gender.MALE, 8, 9,
                        deceased=person("Яковъ", status=PEASANT_SON, residence="Гоголев Бор"), age="1½ мес",
                        relatives=[relative(person("Павелъ", "Матвѣевъ", "Морозовъ"), Relationship.FATHER)],

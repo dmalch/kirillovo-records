@@ -29,7 +29,7 @@ kirillovo_births_1843 = birth_records(
                 8,
                 Gender.FEMALE,
                 14,
-                17,
+                17, reviewed=False,
                 child=person("Марья", "Ионова", last_name_orig="Мальчикова"),
                 father=person("Иона", "Герасимов", last_name_orig="Маслов", comment="Иона Герасимов Маслов [Мальчиков]"),
                 mother=person("Акилина", "Романова"),
@@ -40,7 +40,7 @@ kirillovo_births_1843 = birth_records(
                 12,
                 Gender.FEMALE,
                 17,
-                18,
+                18, reviewed=False,
                 child=person("Агафья"),
                 father=person("Тимофей", "Григорьев", last_name_orig="Рагожин"),
                 mother=person("Анна", "Алексеева"),
@@ -52,7 +52,7 @@ kirillovo_births_1843 = birth_records(
                 4,
                 Gender.FEMALE,
                 26,
-                28,
+                28, reviewed=False,
                 child=person("Евдокия"),
                 father=person("Казма", "Гаврилов", last_name_orig="Деянов"),
                 mother=person("Акилина", "Михайлова"),
@@ -66,7 +66,7 @@ kirillovo_births_1843 = birth_records(
                 17,
                 Gender.FEMALE,
                 19,
-                20,
+                20, reviewed=False,
                 child=person("Матрена"),
                 father=person("Яков", "Семенов", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Марья", "Григорьева"),
@@ -84,13 +84,13 @@ kirillovo_births_1843 = birth_records(
                 father=person("Иван", "Терентьев", last_name_orig="Александрин"),
                 mother=person("Елена", "Нестерова"),
                 god_parent1=person("Константин", "Казмин", last_name_orig="Мальчиков"),
-                god_parent2=person("Ирина", "Нестерова", last_name_orig="Мальчикова"),
+                god_parent2=person("Ирина", "Нестерова", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 35,
                 Gender.FEMALE,
                 9,
-                11,
+                11, reviewed=False,
                 child=person("Марфа"),
                 father=person("Михаил", "Ефимов", last_name_orig="Сапронов"),
                 mother=person("Домна", "Платонова", comment="Домна Платонова [Куранова]"),
@@ -102,7 +102,7 @@ kirillovo_births_1843 = birth_records(
                 32,
                 Gender.MALE,
                 16,
-                18,
+                18, reviewed=False,
                 child=person("Матвей"),
                 father=person("Карп", "Антонов", last_name_orig="Янин"),
                 mother=person("Феврония", "Андреева"),
@@ -114,7 +114,7 @@ kirillovo_births_1843 = birth_records(
                 33,
                 Gender.MALE,
                 23,
-                25,
+                25, reviewed=False,
                 child=person("Матвей"),
                 father=person("Егор", "Денисов", last_name_orig="Сырцов"),
                 mother=person("Праскева", "Васильева"),
@@ -133,7 +133,7 @@ kirillovo_births_1843 = birth_records(
                 father=person("Андрей", "Васильев", last_name_orig="Мальчиков"),
                 mother=person("Праскева", "Ермолаева"),
                 god_parent1=person("Андрей", "Ивлиев", last_name_orig="Сапронов"),
-                god_parent2=person("Гликерия", "Васильева", last_name_orig="Мальчикова"),
+                god_parent2=person("Гликерия", "Васильева", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -142,7 +142,7 @@ kirillovo_births_1843 = birth_records(
                 43,
                 Gender.MALE,
                 10,
-                12,
+                12, reviewed=False,
                 child=person("Аким"),
                 father=person("Никита", "Яковлев", last_name_orig="Рагожин"),
                 mother=person("Евгения", "Ермолаева"),
@@ -164,12 +164,12 @@ kirillovo_births_1843 = birth_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1843 (ЦГАРМ 57-1-411)», pk 1297; ч. 1 — кадр N =
-    # л. (432+N)об по штампу) — записи первой волны (Мальчиковы/Янины), которых не было в импорте из таблицы.
-    # В ж. №3 (Евдокия Емельяновна) восприемник на скане — «Козма Андреяновъ Мальчиковъ», а не отец ребенка
+    # ai: Дописано при сплошном проходе по скану (альбом «1843 (ЦГАРМ 57-1-411)», pk 1297; ч. 1 — кадр N =
+    # ai: л. (432+N)об по штампу) — записи первой волны (Мальчиковы/Янины), которых не было в импорте из таблицы.
+    # ai: В ж. №3 (Евдокия Емельяновна) восприемник на скане — «Козма Андреяновъ Мальчиковъ», а не отец ребенка
     *page("439об",
           *birth_month(Month.MARCH,
-                       # восприемница — Федора Емельяновна Мальчикова, жена Ефрема (Ефима) Алексеевича Киселева
+                       # ai: восприемница — Федора Емельяновна Мальчикова, жена Ефрема (Ефима) Алексеевича Киселева
                        birth(11, Gender.FEMALE, 25, 28,
                              child=person("Матрона"),
                              father=person("Климъ", "Ивановъ", "Сухинъ"),
@@ -182,7 +182,7 @@ kirillovo_births_1843 = birth_records(
           ),
     *page("454об",
           *birth_month(Month.AUGUST,
-                       # восприемница — та же Федора Емельяновна Киселева (урожд. Мальчикова)
+                       # ai: восприемница — та же Федора Емельяновна Киселева (урожд. Мальчикова)
                        birth(41, Gender.MALE, 13, 15,
                              child=person("Капитонъ", comment="имя читается неуверенно («Ка…ив…»); по святцам — Капитон, 12 августа"),
                              father=person("Василій", "Ермолаевъ", "Сушинъ"),
@@ -194,7 +194,7 @@ kirillovo_births_1843 = birth_records(
           ),
     *page("465об",
           *birth_month(Month.OCTOBER,
-                       # мать — Ирина Герасимовна Мальчикова (брак 1837 №30)
+                       # ai: мать — Ирина Герасимовна Мальчикова (брак 1837 №30)
                        birth(57, Gender.FEMALE, 15, 17,
                              child=person("Параскева"),
                              father=person("Павелъ", "Кузминъ", "Климовъ"),

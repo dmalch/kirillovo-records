@@ -265,7 +265,7 @@ kirillovo_deaths_1810 = death_records(
           ),
     *page("256об",
           *death_month(Month.JULY,
-                       # В книге ошибочно помещено в мужской столбец (№16), умершая — вдова-солдатка
+                       # ai: В книге ошибочно помещено в мужской столбец (№16), умершая — вдова-солдатка
                        death(16, Gender.MALE, 3, 5,
                              deceased=person("Леонтий", "Захаровъ", status=ECON_PEASANT_WIDOWER),
                              age=93,

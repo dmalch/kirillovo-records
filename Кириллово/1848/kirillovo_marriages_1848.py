@@ -2,15 +2,15 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           page, person)
 from verso.ru.dsl.statuses import HIEREUS, KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE, WIDOW
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. Альбом «1848 (ЦГАРМ 57-1-422)», pk 3619;
-# ч. 2 — сканы 546–562, разворот л. (N−8)об–(N−7) по штампу. Жених и невеста — на обороте, поручители —
-# на лицевой стороне листа.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Альбом «1848 (ЦГАРМ 57-1-422)», pk 3619;
+# ai: ч. 2 — сканы 546–562, разворот л. (N−8)об–(N−7) по штампу. Жених и невеста — на обороте, поручители —
+# ai: на лицевой стороне листа.
 kirillovo_marriages_1848 = marriage_records(
     "ЦГАРМ", "57", "1", "422", "Кириллово", "Казанская",
     1848,
     *page("540об",
           *marriage_month(Month.FEBRUARY,
-                          # невеста — Гликерия Васильевна Мальчикова; поручитель по невесте — Иона Герасимович
+                          # ai: невеста — Гликерия Васильевна Мальчикова; поручитель по невесте — Иона Герасимович
                           marriage(6, 4,
                                    groom=person("Димитрій", "Захаровъ", "Гришаевъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Гликерія", "Васильева", "Мальчикова"), bride_marriage_num=1, bride_age=19,
@@ -25,7 +25,7 @@ kirillovo_marriages_1848 = marriage_records(
           ),
     *page("541об",
           *marriage_month(Month.FEBRUARY,
-                          # поручитель по невесте — Андрей Васильевич Мальчиков
+                          # ai: поручитель по невесте — Андрей Васильевич Мальчиков
                           marriage(7, 4,
                                    groom=person("Тимоѳей", "Григорьевъ", "Ѳоминъ"), groom_marriage_num=2, groom_age=32,
                                    bride=person("Анисія", "Павлова"), bride_marriage_num=1, bride_age=26,
@@ -36,7 +36,7 @@ kirillovo_marriages_1848 = marriage_records(
                                    priest=person("Андрей", "Савельевъ", status=HIEREUS),
                                    comment="скан 549",
                                    reviewed=False),
-                          # поручитель по невесте — Петр Григорьевич Мальчиков
+                          # ai: поручитель по невесте — Петр Григорьевич Мальчиков
                           marriage(8, 4,
                                    groom=person("Григорій", "Павловъ", "Писаревъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Агриппина", "Григорьева", "Чекина"), bride_marriage_num=1, bride_age=19,
@@ -51,7 +51,7 @@ kirillovo_marriages_1848 = marriage_records(
           ),
     *page("547об",
           *marriage_month(Month.OCTOBER,
-                          # поручитель по жениху — Петр Григорьевич Мальчиков
+                          # ai: поручитель по жениху — Петр Григорьевич Мальчиков
                           marriage(24, 4,
                                    groom=person("Василій", "Григорьевъ", "Тепляковъ"), groom_marriage_num=2, groom_age=30,
                                    bride=person("Гликерія", "Григорьева", status=WIDOW, residence="Красная Дуброва", comment="«казенная крестьянка … вторымъ бракомъ»"),
@@ -63,8 +63,8 @@ kirillovo_marriages_1848 = marriage_records(
                                    priest=person("Александръ", "Григорьевъ", "Халевъ", status=HIEREUS),
                                    comment="скан 555 (в прежнем альбоме Photos его не было)",
                                    reviewed=False),
-                          # Константин Кузьмич — муж Настасьи Андреевны Мальчиковой (умерла 17.08.1848, смерть ж. №76);
-                          # в 1835–1836 «Мальчиковъ», «Малахеевъ», в родне Стрекалиных
+                          # ai: Константин Кузьмич — муж Настасьи Андреевны Мальчиковой (умерла 17.08.1848, смерть ж. №76);
+                          # ai: в 1835–1836 «Мальчиковъ», «Малахеевъ», в родне Стрекалиных
                           marriage(25, 6,
                                    groom=person("Константинъ", "Козьминъ", "Мальчиковъ", comment="в подлиннике «Казьминъ»"),
                                    groom_marriage_num=2, groom_age=35,
@@ -81,7 +81,7 @@ kirillovo_marriages_1848 = marriage_records(
           ),
     *page("549об",
           *marriage_month(Month.NOVEMBER,
-                          # Семен Емельянович Мальчиков (families/Мальчиковы.md: р. ~1826, жена «Акулина Семенова»)
+                          # ai: Семен Емельянович Мальчиков (families/Мальчиковы.md: р. ~1826, жена «Акулина Семенова»)
                           marriage(31, 3,
                                    groom=person("Семенъ", "Емельяновъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=21,
                                    bride=person("Акилина", "Стефанова", "Кашелева"), bride_marriage_num=1, bride_age=25,
@@ -92,7 +92,7 @@ kirillovo_marriages_1848 = marriage_records(
                                    priest=person("Александръ", "Григорьевъ", "Халевъ", status=HIEREUS),
                                    comment="скан 557",
                                    reviewed=False),
-                          # поручитель по невесте — Яков Максимович Мальчиков («Позняковъ»)
+                          # ai: поручитель по невесте — Яков Максимович Мальчиков («Позняковъ»)
                           marriage(33, 3,
                                    groom=person("Василій", "Козьминъ", "Зиминъ", comment="в подлиннике «Казьминъ»"),
                                    groom_marriage_num=2, groom_age=35,
@@ -109,7 +109,7 @@ kirillovo_marriages_1848 = marriage_records(
           ),
     *page("552об",
           *marriage_month(Month.NOVEMBER,
-                          # поручитель по жениху (один) — Дмитрий Михайлович Янин
+                          # ai: поручитель по жениху (один) — Дмитрий Михайлович Янин
                           marriage(45, 10,
                                    groom=person("Константинъ", "Герасимовъ", "Пискулинъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=1, groom_age=20,

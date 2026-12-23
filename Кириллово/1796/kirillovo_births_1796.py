@@ -6,7 +6,7 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_GIRL, ECON_
 kirillovo_births_1796 = birth_records(
     "ГАРО", "627", "298", "32", "Кириллово", "Успенская",
     1796,
-    # Книга 579 — Иван Никитин
+    # ai: Книга 579 — Иван Никитин
     *book("579", person("Иван", "Никитин"),
           *page("49",
                 *birth_month(Month.JANUARY,
@@ -159,7 +159,7 @@ kirillovo_births_1796 = birth_records(
                              ),
                 ),
     ),
-    # Книга 598 — Николай Стефанов
+    # ai: Книга 598 — Николай Стефанов
     *book("598", person("Николай", "Стефанов"),
           *page("53",
           *birth_month_year(Month.NOVEMBER, 1795,

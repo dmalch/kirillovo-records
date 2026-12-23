@@ -5,12 +5,12 @@ from verso.ru.dsl.statuses import (DEACON, GOSUDARSTVENNYJ_PEASANT_FEMALE,
                                    GOSUDARSTVENNYJ_PEASANT_MALE, HIEREUS, PEASANT_DAUGHTER,
                                    PEASANT_SON, PEASANT_WIFE, SOLDIER, SOLDIER_WIFE)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-734,
-# альбом Photos «1878 (ГАПО 182-5-734)» (pk 1261), ч. 3 — лл. 70об–102об (начинается с декабря 1877, свой счёт), до
-# 1–2 декабря 1878: остальных декабрьских записей и итога в наборе нет (л. 103 — уже титул книги на 1879 г.).
-# Прочитана целиком 05.10.2026. Погребал
-# настоятель, священник Василий Иоаннов Ремезов, с псаломщиком диаконом Матфеем Рождественским. Янины Гоголева Бора —
-# «Алешины»: Родион Яковлевич «Алешинъ» (60 л.) — тот же, что «Родион Яковлев Янин», поручитель 1863–64.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-734,
+# ai: альбом Photos «1878 (ГАПО 182-5-734)» (pk 1261), ч. 3 — лл. 70об–102об (начинается с декабря 1877, свой счёт), до
+# ai: 1–2 декабря 1878: остальных декабрьских записей и итога в наборе нет (л. 103 — уже титул книги на 1879 г.).
+# ai: Прочитана целиком 05.10.2026. Погребал
+# ai: настоятель, священник Василий Иоаннов Ремезов, с псаломщиком диаконом Матфеем Рождественским. Янины Гоголева Бора —
+# ai: «Алешины»: Родион Яковлевич «Алешинъ» (60 л.) — тот же, что «Родион Яковлев Янин», поручитель 1863–64.
 kirillovo_deaths_1878 = death_records(
     "ГАПО",
     "182",
@@ -20,7 +20,7 @@ kirillovo_deaths_1878 = death_records(
     "Казанская церковь",
     1878,
     *death_month(Month.JANUARY,
-                 # Никита, сын Алексея Данииловича Янина (Гоголев Бор)
+                 # ai: Никита, сын Алексея Данииловича Янина (Гоголев Бор)
                  death(16, Gender.MALE, 30, 31,
                        deceased=person("Никита", status=PEASANT_SON, residence="Гоголев Бор"), age=2,
                        relatives=[relative(person("Алексѣй", "Даниловъ", "Янинъ"), Relationship.FATHER)],
@@ -31,7 +31,7 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.MARCH,
-                 # Николай, сын Семена Родионовича «Алешина» (= Янина?)
+                 # ai: Николай, сын Семена Родионовича «Алешина» (= Янина?)
                  death(26, Gender.MALE, 16, 17,
                        deceased=person("Николай", status=PEASANT_SON, residence="Гоголев Бор"), age="6 мес",
                        relatives=[relative(person("Семенъ", "Родіоновъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Янин?"), Relationship.FATHER)],
@@ -42,7 +42,7 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.APRIL,
-                 # Иван, сын Якова Андреевича «Алешина» (= Янина?)
+                 # ai: Иван, сын Якова Андреевича «Алешина» (= Янина?)
                  death(36, Gender.MALE, 17, 18,
                        deceased=person("Иванъ", status=PEASANT_SON, residence="Гоголев Бор"), age="6 мес",
                        relatives=[relative(person("Яковъ", "Андреевъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Яков Андреевич Янин?"), Relationship.FATHER)],
@@ -53,7 +53,7 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.MAY,
-                 # Семен, сын Ефима Михайловича Стюхина и Марии Егоровны Яниной (брак 1867 №6), р. 14.04.1878 (рожд. м. №22)
+                 # ai: Семен, сын Ефима Михайловича Стюхина и Марии Егоровны Яниной (брак 1867 №6), р. 14.04.1878 (рожд. м. №22)
                  death(42, Gender.MALE, 3, 4,
                        deceased=person("Семенъ", status=PEASANT_SON), age="1 мес",
                        relatives=[relative(person("Ефимъ", "Михайловъ", "Стюхинъ"), Relationship.FATHER)],
@@ -62,7 +62,7 @@ kirillovo_deaths_1878 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="83об",
                        reviewed=False),
-                 # Анна, дочь Якова Андреевича «Алешина»
+                 # ai: Анна, дочь Якова Андреевича «Алешина»
                  death(37, Gender.FEMALE, 6, 7,
                        deceased=person("Анна", status=PEASANT_DAUGHTER, residence="Гоголев Бор"), age=3,
                        relatives=[relative(person("Яковъ", "Андреевъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Яков Андреевич Янин?"), Relationship.FATHER)],
@@ -73,8 +73,8 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JUNE,
-                 # Матрена Ивановна, жена Якова Андреевича «Алешина» (рожд. 1872 ж. №37 — жена Якова Андреевича Янина —
-                 # тоже Матрена Ивановна); вдовец женился вторично 1.10.1878 (брак №11)
+                 # ai: Матрена Ивановна, жена Якова Андреевича «Алешина» (рожд. 1872 ж. №37 — жена Якова Андреевича Янина —
+                 # ai: тоже Матрена Ивановна); вдовец женился вторично 1.10.1878 (брак №11)
                  death(41, Gender.FEMALE, 1, 2,
                        deceased=person("Матрена", "Иванова", status=PEASANT_WIFE, residence="Гоголев Бор"), age=30,
                        relatives=[relative(person("Яковъ", "Андреевъ", "Алешинъ", comment="«Алешинъ» — так в подлиннике; он же: Яков Андреевич Янин?"), Relationship.HUSBAND)],
@@ -90,7 +90,7 @@ kirillovo_deaths_1878 = death_records(
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                        page="86об",
                        reviewed=False),
-                 # Пелагия Андреевна, жена солдата Матфея Яковлевича «Позднякова» (= Мальчикова)
+                 # ai: Пелагия Андреевна, жена солдата Матфея Яковлевича «Позднякова» (= Мальчикова)
                  death(43, Gender.FEMALE, 2, 3,
                        deceased=person("Пелагія", "Андреева", status=SOLDIER_WIFE), age=28,
                        relatives=[relative(person("Матвѣй", "Яковлевъ", "Поздняковъ", status=SOLDIER, comment="он же: Матфей Яковлевич Мальчиков"), Relationship.HUSBAND)],
@@ -99,7 +99,7 @@ kirillovo_deaths_1878 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="86об",
                        reviewed=False),
-                 # Афанасий, сын Матвея Егоровича Янина («Сырдцевъ»), р. 1.05.1878 (близнец, рожд. м. №25)
+                 # ai: Афанасий, сын Матвея Егоровича Янина («Сырдцевъ»), р. 1.05.1878 (близнец, рожд. м. №25)
                  death(55, Gender.MALE, 6, 7,
                        deceased=person("Аѳанасій", status=PEASANT_SON), age="1 мес",
                        relatives=[relative(person("Матвѣй", "Егоровъ", "Сырцевъ", comment="в подлиннике «Сырдцевъ»; он же: Матвей Егорович Янин"), Relationship.FATHER)],
@@ -110,7 +110,7 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JULY,
-                 # Михаил, сын Петра Дмитриевича Янина (брак 1871 №10)
+                 # ai: Михаил, сын Петра Дмитриевича Янина (брак 1871 №10)
                  death(72, Gender.MALE, 15, 15,
                        deceased=person("Михаилъ", status=PEASANT_SON), age=2,
                        relatives=[relative(person("Петръ", "Димитріевъ", "Янинъ"), Relationship.FATHER)],
@@ -119,7 +119,7 @@ kirillovo_deaths_1878 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="92об",
                        reviewed=False),
-                 # Анна, дочь Петра Акимовича Мальчикова
+                 # ai: Анна, дочь Петра Акимовича Мальчикова
                  death(73, Gender.FEMALE, 21, 22,
                        deceased=person("Анна", status=PEASANT_DAUGHTER), age="6 мес",
                        relatives=[relative(person("Петръ", "Акимовъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -128,7 +128,7 @@ kirillovo_deaths_1878 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="93об",
                        reviewed=False),
-                 # Димитрий, сын Герасима Яковлевича «Позднякова» (= Мальчикова), р. 14.05.1878 (рожд. м. №30)
+                 # ai: Димитрий, сын Герасима Яковлевича «Позднякова» (= Мальчикова), р. 14.05.1878 (рожд. м. №30)
                  death(78, Gender.MALE, 26, 26,
                        deceased=person("Димитрій", status=PEASANT_SON), age="2 мес",
                        relatives=[relative(person("Герасимъ", "Яковлевъ", "Поздняковъ", comment="он же: Герасим Яковлевич Мальчиков"), Relationship.FATHER)],
@@ -137,7 +137,7 @@ kirillovo_deaths_1878 = death_records(
                        deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                        page="93об",
                        reviewed=False),
-                 # Параскева, дочь Николая Петровича Мальчикова
+                 # ai: Параскева, дочь Николая Петровича Мальчикова
                  death(76, Gender.FEMALE, 27, 27,
                        deceased=person("Параскева", status=PEASANT_DAUGHTER), age=2,
                        relatives=[relative(person("Николай", "Петровъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -148,7 +148,7 @@ kirillovo_deaths_1878 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.SEPTEMBER,
-                 # «Родіонъ Яковлевъ Алешинъ» (Гоголев Бор) = Родион Яковлевич Янин, поручитель 1863 и 1864
+                 # ai: «Родіонъ Яковлевъ Алешинъ» (Гоголев Бор) = Родион Яковлевич Янин, поручитель 1863 и 1864
                  death(98, Gender.MALE, 19, 21,
                        deceased=person("Родіонъ", "Яковлевъ", "Алешинъ", residence="Гоголев Бор", comment="«Алешинъ» — так в подлиннике; он же: Родион Яковлевич Янин"),
                        age=60,

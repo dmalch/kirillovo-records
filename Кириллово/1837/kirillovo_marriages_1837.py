@@ -16,7 +16,7 @@ kirillovo_marriages_1837 = marriage_records(
             Month.FEBRUARY,
             marriage(
                 19,
-                15,
+                15, reviewed=False,
                 groom=person("Иван", "Нестеров", last_name_orig="Щетинин"),
                 bride=person("Феодора", "Петрова", last_name_orig="Седова"),
                 relatives=[relative(person("Петр", "Максимов", last_name_orig="Седов"), Relationship.FATHER, "невеста")],
@@ -46,7 +46,7 @@ kirillovo_marriages_1837 = marriage_records(
             Month.MAY,
             marriage(
                 26,
-                16,
+                16, reviewed=False,
                 groom=person("Сидор", "Дарофеев", last_name_orig="Романов"),
                 bride=person("Екатерина", last_name_orig="Познякова"),
                 relatives=[relative(person("Мавра", "Федосеева", last_name_orig="Познякова", status=WIDOW), Relationship.MOTHER, "невеста")],
@@ -66,7 +66,7 @@ kirillovo_marriages_1837 = marriage_records(
                 witness2=person("Тимофей", "Анисимов", last_name_orig="Климов", comment="Тимофей Анисимов Климов и Василий Григорьев Аненков — два поручителя в одном поле"),
                 witness3=person("Петр", "Петров", last_name_orig="Горбатов"),
                 witness4=person("Егор", "Тихонов", last_name_orig="Баранов"),
-                comment="возраст жениха и невесты не указан",
+                comment="возраст жениха и невесты не указан", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -82,7 +82,7 @@ kirillovo_marriages_1837 = marriage_records(
                 witness2=person("Марк", "Семенов", last_name_orig="Широков"),
                 witness3=person("Лаврентий", "Михайлов", last_name_orig="Гераскин"),
                 witness4=person("Сапрон", "Егоров", last_name_orig="Деянов"),
-                comment="также поруч.: Евстафий Никитин Макушин, Павел Федоров Фомин, Никифор Григорьев Колдаев",
+                comment="также поруч.: Евстафий Никитин Макушин, Павел Федоров Фомин, Никифор Григорьев Колдаев", reviewed=False,
             ),
         ),
     ),

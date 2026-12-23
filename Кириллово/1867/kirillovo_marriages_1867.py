@@ -3,11 +3,11 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE,
                                    HIEREUS, MESHCHANIN, SOLDIER_WIDOW)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1867 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Record 47: Мальчиков appears as witness (Семен Емельянов Мальчиков).
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1867 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Record 47: Мальчиков appears as witness (Семен Емельянов Мальчиков).
 
 kirillovo_marriages_1867 = marriage_records(
     "ГАПО",
@@ -19,7 +19,7 @@ kirillovo_marriages_1867 = marriage_records(
     1867,
     *marriage_month(
         Month.NOVEMBER,
-        # сверено по скану 03.10.2026 (л. 308об): совпадает; в подлиннике жених «Кашелевъ», венчал иерей Василий Грандов
+        # ai: сверено по скану 03.10.2026 (л. 308об): совпадает; в подлиннике жених «Кашелевъ», венчал иерей Василий Грандов
         marriage(
             47,
             5,
@@ -32,16 +32,16 @@ kirillovo_marriages_1867 = marriage_records(
             witness3=person("Архип", "Иванов", last_name_orig="Щетинин"),
             witness4=person("Димитрий", "Иванов", last_name_orig="Спиряев"),
             groom_age=18,
-            bride_age=18,
+            bride_age=18, reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (03.10.2026) по скану (альбом «1867 (ГАПО 182-5-710)», pk 1322; лист в comment) —
-    # записи первой волны, которых не было в импорте. Ч. 2 — лл. 297об–310об (58 браков), прочитана целиком.
+    # ai: Дописано при сплошном проходе (03.10.2026) по скану (альбом «1867 (ГАПО 182-5-710)», pk 1322; лист в comment) —
+    # ai: записи первой волны, которых не было в импорте. Ч. 2 — лл. 297об–310об (58 браков), прочитана целиком.
     *page("?",
           *marriage_month(Month.JANUARY,
-                          # поручитель по невесте — Константин Козьмич Мальчиков; невеста — Мария Егоровна Янина («Сырцова»), дочь
-                          # Егора Денисовича (перечитано 05.10.2026: прежде «Ефимъ Максимовъ С… × Марія Егорова Сверчкова»);
-                          # их дети — рожд. 1870 м. №52, 1878 м. №22, 1879 м. №20
+                          # ai: поручитель по невесте — Константин Козьмич Мальчиков; невеста — Мария Егоровна Янина («Сырцова»), дочь
+                          # ai: Егора Денисовича (перечитано 05.10.2026: прежде «Ефимъ Максимовъ С… × Марія Егорова Сверчкова»);
+                          # ai: их дети — рожд. 1870 м. №52, 1878 м. №22, 1879 м. №20
                           marriage(6, 29,
                                    groom=person("Ефимъ", "Михайловъ", "Стюхинъ", comment="в подлиннике «Михаиловъ»"),
                                    groom_marriage_num=1, groom_age=19,
@@ -54,7 +54,7 @@ kirillovo_marriages_1867 = marriage_records(
                                    priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                                    comment="л. 298об",
                                    reviewed=False),
-                          # поручитель по невесте — Константин Козьмич Мальчиков
+                          # ai: поручитель по невесте — Константин Козьмич Мальчиков
                           marriage(11, 10,
                                    groom=person("Трофимъ", "Андреевъ", "Щетининъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=1, groom_age=21,
@@ -67,8 +67,8 @@ kirillovo_marriages_1867 = marriage_records(
                                    priest=person("Василій", last_name_orig="Грандовъ", status=HIEREUS),
                                    comment="л. 299об",
                                    reviewed=False),
-                          # Михаил Петрович Мальчиков; невеста из Пензенской губ. Керенского уезда с. Дуракова — её брат?
-                          # Иван Власович Червяков, 1 г., умер 27.04.1867 в Кириллове (смерть м. №33, «изъ казенныхъ»)
+                          # ai: Михаил Петрович Мальчиков; невеста из Пензенской губ. Керенского уезда с. Дуракова — её брат?
+                          # ai: Иван Власович Червяков, 1 г., умер 27.04.1867 в Кириллове (смерть м. №33, «изъ казенныхъ»)
                           marriage(14, 10,
                                    groom=person("Михаилъ", "Петровъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Анастасія", "Власова", "Червякова", residence="Дураково"),
@@ -82,9 +82,9 @@ kirillovo_marriages_1867 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.FEBRUARY,
-                          # поручители по невесте — Влас Логинович и Логин «Ма…чковы»: при первом чтении приняты за Мальчиковых,
-                          # но в 1868 г. (рожд. ж. №35) Власий Логинович — «Малышкинъ»; скорее всего НЕ Мальчиковы. Запись
-                          # оставлена, чтобы не перечитывать её при следующих проходах
+                          # ai: поручители по невесте — Влас Логинович и Логин «Ма…чковы»: при первом чтении приняты за Мальчиковых,
+                          # ai: но в 1868 г. (рожд. ж. №35) Власий Логинович — «Малышкинъ»; скорее всего НЕ Мальчиковы. Запись
+                          # ai: оставлена, чтобы не перечитывать её при следующих проходах
                           marriage(21, 15,
                                    groom=person("Семенъ", "Зотовъ", "Галишниковъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Акилина", "Иванова", "Щипилова", comment="фамилия читается неуверенно"),
@@ -96,7 +96,7 @@ kirillovo_marriages_1867 = marriage_records(
                                    priest=person("Андрей", last_name_orig="Тихомировъ", status=HIEREUS),
                                    comment="л. 301об",
                                    reviewed=False),
-                          # поручитель по жениху — Самсон Наумович Янин
+                          # ai: поручитель по жениху — Самсон Наумович Янин
                           marriage(22, 15,
                                    groom=person("Захаръ", "Ѳедоровъ", "Волковъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Марія", "Родіонова"), bride_marriage_num=1, bride_age=19,
@@ -109,8 +109,8 @@ kirillovo_marriages_1867 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.APRIL,
-                          # поручитель по невесте — «Константинъ Яковлевъ» без фамилии: Константин Яковлевич
-                          # Поздняков (= Мальчиков)? — не установлено; невеста из с. Богдановки
+                          # ai: поручитель по невесте — «Константинъ Яковлевъ» без фамилии: Константин Яковлевич
+                          # ai: Поздняков (= Мальчиков)? — не установлено; невеста из с. Богдановки
                           marriage(25, 23,
                                    groom=person("Василій", "Іоилевъ", "Поздняковъ", comment="отчество читается неуверенно"),
                                    groom_marriage_num=1, groom_age=20,
@@ -125,7 +125,7 @@ kirillovo_marriages_1867 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.MAY,
-                          # поручитель по жениху — Константин Яковлевич Поздняков (= Мальчиков, 1859)
+                          # ai: поручитель по жениху — Константин Яковлевич Поздняков (= Мальчиков, 1859)
                           marriage(31, 19,
                                    groom=person("Ермилъ", "Ильинъ", "Зоткинъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Параскева", "Петрова", "Дуркина"), bride_marriage_num=1, bride_age=18,
@@ -138,7 +138,7 @@ kirillovo_marriages_1867 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.JUNE,
-                          # поручитель по невесте — Василий Яковлевич Янин
+                          # ai: поручитель по невесте — Василий Яковлевич Янин
                           marriage(34, 9,
                                    groom=person("Василій", "Петровъ", "Гордуновъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=2, groom_age=52,

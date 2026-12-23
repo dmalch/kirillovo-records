@@ -26,7 +26,7 @@ kirillovo_marriages_1838 = marriage_records(
                 witness2=person("Лаврентий", "Михайлов", last_name_orig="Гераскин"),
                 witness3=person("Алексей", "Киреев", last_name_orig="Спиряев"),
                 witness4=person("Роман", "Артемов", last_name_orig="Федулов"),
-                comment="также поруч.: Егор Андреев Пресняков, Семен Стефанов Деянов",
+                comment="также поруч.: Егор Андреев Пресняков, Семен Стефанов Деянов", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -42,7 +42,7 @@ kirillovo_marriages_1838 = marriage_records(
                 witness2=person("Петр", "Никифоров", last_name_orig="Александрин"),
                 witness3=person("Никита", "Григорьев", last_name_orig="Рагожин"),
                 witness4=person("Василий", "Дмитриев", last_name_orig="Мальчиков"),
-                comment="возраст жениха и невесты не указан",
+                comment="возраст жениха и невесты не указан", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -58,7 +58,7 @@ kirillovo_marriages_1838 = marriage_records(
                 witness2=person("Матвей", "Нестеров", last_name_orig="Лукьянов"),
                 witness3=person("Андрей", "Иванов", last_name_orig="Мальчиков"),
                 witness4=person("Михаил", last_name_orig="Шамаев"),
-                comment="возраст жениха и невесты не указан",
+                comment="возраст жениха и невесты не указан", reviewed=False,
             ),
             marriage(
                 52,
@@ -70,12 +70,12 @@ kirillovo_marriages_1838 = marriage_records(
                 witness2=person("Егор", "Андреев", last_name_orig="Пресняков"),
                 witness3=person("Василий", "Дмитриев", last_name_orig="Мальчиков"),
                 witness4=person("Савостьян", "Терентьев", last_name_orig="Александрин"),
-                comment="возраст жениха и невесты не указан",
+                comment="возраст жениха и невесты не указан", reviewed=False,
             ),
 
             marriage(
                 47,
-                6,
+                6, reviewed=False,
                 groom=person("Родион", "Алексеев", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 groom_marriage_num=1,
                 bride=person("Пелагея", "Федорова"),

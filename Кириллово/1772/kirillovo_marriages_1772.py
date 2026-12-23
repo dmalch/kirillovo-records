@@ -6,7 +6,7 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_GIRL, ECON_
 kirillovo_marriages_1772 = marriage_records(
     "ГАРО", "627", "255", "13", "Кириллово", "Успенская",
     1772,
-    # Книга 31 — Дімитрій Артеміевъ
+    # ai: Книга 31 — Дімитрій Артеміевъ
     *book("31", person("Дімитрій", "Артеміевъ"),
     *page("14",
           *marriage_month(Month.JANUARY,
@@ -27,7 +27,7 @@ kirillovo_marriages_1772 = marriage_records(
                           ),
           ),
     ),
-    # Книга 86 — Иванъ Петровъ
+    # ai: Книга 86 — Иванъ Петровъ
     *book("86", person("Иванъ", "Петровъ"),
     *page("52",
           *marriage_month(Month.FEBRUARY,

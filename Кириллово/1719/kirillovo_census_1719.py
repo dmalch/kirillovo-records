@@ -9,7 +9,7 @@ census_kirillovo = census_records(
                     member(1, person("Трафим", "Тарасов"), CensusRole.HEAD, age=43),
                     member(2, person("Михайла"), CensusRole.SON, age=10),
                     member(3, person("Евдоким"), CensusRole.SON, age=6),
-                    member(4, person("Федор", "Ипатов"), CensusRole.SON_IN_LAW, age=20)),
+                    member(4, person("Федор", "Ипатов"), CensusRole.SON_IN_LAW, age=20), reviewed=False),
 
           household("2",
                     member(1, person("Сергей", "Тимофеев"), CensusRole.HEAD, age=59),
@@ -17,7 +17,7 @@ census_kirillovo = census_records(
                     member(3, person("Аверкий"), CensusRole.SON, age=12),
                     member(4, person("Симон"), CensusRole.SON, age=18),
                     member(5, person("Дмитрей"), CensusRole.SON, ref_member=2, age=8),
-                    member(6, person("Яков"), CensusRole.SON, ref_member=2, age="полгода")),
+                    member(6, person("Яков"), CensusRole.SON, ref_member=2, age="полгода"), reviewed=False),
           ),
 
     *page("723об",
@@ -25,14 +25,14 @@ census_kirillovo = census_records(
                     member(1, person("Петр", "Миронов"), CensusRole.HEAD, age=23),
                     member(2, person("Лаврентей"), CensusRole.SON, age=5),
                     member(3, person("Иван"), CensusRole.SON, age=3),
-                    member(4, person("Зеновей"), CensusRole.SON, age="полгода")),
+                    member(4, person("Зеновей"), CensusRole.SON, age="полгода"), reviewed=False),
 
           household("4",
                     member(1, person("Алексей", "Евдакимов"), CensusRole.HEAD, age=50),
                     member(2, person("Федор"), CensusRole.SON, age=12),
                     member(3, person("Афонасей"), CensusRole.SON, age=10),
                     member(4, person("Прокофей"), CensusRole.SON, age=2),
-                    member(5, person("Петр", "Игнатьев"), CensusRole.SON_IN_LAW, age=25)),
+                    member(5, person("Петр", "Игнатьев"), CensusRole.SON_IN_LAW, age=25), reviewed=False),
 
           household("5",
                     member(1, person("Никита", "Иванов"), CensusRole.HEAD, age=30),
@@ -40,11 +40,11 @@ census_kirillovo = census_records(
                     member(3, person("Макар", "Ворфоломеев"), CensusRole.UNCLE, age=45),
                     member(4, person("Филип"), CensusRole.SON, ref_member=3, age=10),
                     member(5, person("Федот"), CensusRole.SON, ref_member=3, age=7),
-                    member(6, person("Никифор"), CensusRole.SON, ref_member=3, age=3)),
+                    member(6, person("Никифор"), CensusRole.SON, ref_member=3, age=3), reviewed=False),
 
           household("6",
                     member(1, person("Терентей", "Александров"), CensusRole.HEAD, age=60),
-                    member(2, person("Лукьян"), CensusRole.SON, age=15)),
+                    member(2, person("Лукьян"), CensusRole.SON, age=15), reviewed=False),
 
           household("7",
                     member(1, person("Трафим", "Ларионов"), CensusRole.HEAD, age=58),
@@ -52,12 +52,12 @@ census_kirillovo = census_records(
                     member(3, person("Степан"), CensusRole.SON, age=23),
                     member(4, person("Иван"), CensusRole.SON, age=13),
                     member(5, person("Василей"), CensusRole.SON, ref_member=2, age=13),
-                    member(6, person("Михайла"), CensusRole.SON, ref_member=2, age=8)),
+                    member(6, person("Михайла"), CensusRole.SON, ref_member=2, age=8), reviewed=False),
 
           household("8",
                     member(1, person("Поликарп", "Максимов"), CensusRole.HEAD, age=29),
                     member(2, person("Иван"), CensusRole.BROTHER, age=20),
-                    member(3, person("Никифор"), CensusRole.SON, age=13)),
+                    member(3, person("Никифор"), CensusRole.SON, age=13), reviewed=False),
 
           household("9",
                     member(1, person("Петр", "Семенов"), CensusRole.HEAD, age=63),
@@ -68,28 +68,28 @@ census_kirillovo = census_records(
                     member(6, person("Александр"), CensusRole.SON, ref_member=5, age=3),
                     member(7, person("Иван"), CensusRole.SON, ref_member=5, age="полгода"),
                     member(8, person("Афонасей"), CensusRole.SON, ref_member=3, age=3),
-                    member(9, person("Степан"), CensusRole.SON, ref_member=3, age=3)),
+                    member(9, person("Степан"), CensusRole.SON, ref_member=3, age=3), reviewed=False),
 
           household("10",
                     member(1, person("Лаврентей", "Клементьев"), CensusRole.HEAD, age=38),
                     member(2, person("Григорей"), CensusRole.SON, age=8),
-                    member(3, person("Афонасей"), CensusRole.SON, age="полгода")),
+                    member(3, person("Афонасей"), CensusRole.SON, age="полгода"), reviewed=False),
 
           household("11",
                     member(1, person("Прокофей"), CensusRole.HEAD, age=20),
-                    member(2, person("Агафон", "Борисов"), CensusRole.STEPSON, age=4)),
+                    member(2, person("Агафон", "Борисов"), CensusRole.STEPSON, age=4), reviewed=False),
 
           household("12",
                     member(1, person("Александр", "Григорьев"), CensusRole.HEAD, age=28),
                     member(2, person("Тимофей", "Григорьев"), CensusRole.BROTHER, age=20),
                     member(3, person("Степан", "Козмин"), CensusRole.COUSIN, age=10),
                     member(4, person("Зиновей", "Абросимов"), CensusRole.SON_IN_LAW, age=38),
-                    member(5, person("Михайла"), CensusRole.SON, ref_member=4, age=12)),
+                    member(5, person("Михайла"), CensusRole.SON, ref_member=4, age=12), reviewed=False),
 
           household("13",
                     member(1, person("Алим", "Кондратьев"), CensusRole.HEAD, age=38),
                     member(2, person("Яков"), CensusRole.SON, age=15),
-                    member(3, person("Ефтифей"), CensusRole.SON, age=10)),
+                    member(3, person("Ефтифей"), CensusRole.SON, age=10), reviewed=False),
 
           household("14",
                     member(1, person("Федор", "Федоров"), CensusRole.HEAD, age=83),
@@ -97,7 +97,7 @@ census_kirillovo = census_records(
                     member(3, person("Тимофей"), CensusRole.SON, ref_member=2, age=15),
                     member(4, person("Игнат", "Максимов"), CensusRole.BROTHER, age=53),
                     member(5, person("Иван"), CensusRole.SON, ref_member=4, age=20),
-                    member(6, person("Федор"), CensusRole.SON, ref_member=4, age=13)),
+                    member(6, person("Федор"), CensusRole.SON, ref_member=4, age=13), reviewed=False),
           ),
 
     *page("724",
@@ -106,7 +106,7 @@ census_kirillovo = census_records(
                     member(2, person("Петр"), CensusRole.SON, age=22),
                     member(3, person("Афанасий"), CensusRole.SON, age=13),
                     member(4, person("Тимофей"), CensusRole.SON, age=20),
-                    member(5, person("Андрей"), CensusRole.SON, age=10)),
+                    member(5, person("Андрей"), CensusRole.SON, age=10), reviewed=False),
 
           household("16",
                     member(1, person("Антон", "Максимов"), CensusRole.HEAD, age=83),
@@ -120,7 +120,7 @@ census_kirillovo = census_records(
                     member(9, person("Ульян"), CensusRole.SON, ref_member=7, age="полгода"),
                     member(10, person("Илья", "Максимов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 6/7, восстановлен по их "
-                                   "отчеству «Ильинъ»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Ильинъ»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("17",
                     member(1, person("Савелий", "Федосеев"), CensusRole.HEAD, age=30),
@@ -139,7 +139,7 @@ census_kirillovo = census_records(
                                    "отчеству «Семенов»; отчество дано по главе двора (племянники ⇒ брат главы)"),
                     member(13, person("Кирилло", "Федосеев"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 7/8/9, восстановлен по их "
-                                   "отчеству «Кириллов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Кириллов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("18",
                     member(1, person("Аверкий", "Семенов"), CensusRole.HEAD, age=60),
@@ -156,14 +156,14 @@ census_kirillovo = census_records(
                     member(12, person("Савелий"), CensusRole.SON, ref_member=9, age=14),
                     member(13, person("Захар"), CensusRole.SON, ref_member=9, age=8),
                     member(14, person("Прокофей"), CensusRole.SON, ref_member=9, age=5),
-                    member(15, person("Никифор"), CensusRole.SON, ref_member=10, age=12)),
+                    member(15, person("Никифор"), CensusRole.SON, ref_member=10, age=12), reviewed=False),
 
           household("19",
                     member(1, person("Яким", "Ульянов"), CensusRole.HEAD, age=33),
                     member(2, person("Максим"), CensusRole.SON, age=5),
                     member(3, person("Прокофей"), CensusRole.SON, age=3),
                     member(4, person("Иван", "Никитинъ"), CensusRole.COUSIN, age=35),
-                    member(5, person("Никифор", "Никитинъ"), CensusRole.COUSIN, age=28)),
+                    member(5, person("Никифор", "Никитинъ"), CensusRole.COUSIN, age=28), reviewed=False),
           ),
 
     *page("724об",
@@ -171,19 +171,19 @@ census_kirillovo = census_records(
                     member(1, person("Фёдор", "Романов"), CensusRole.HEAD, age=90),
                     member(2, person("Ефим", "Евтифеев"), CensusRole.NEPHEW, age=25),
                     member(3, person("Иван"), CensusRole.SON, ref_member=2, age=5),
-                    member(4, person("Дмитрей"), CensusRole.SON, ref_member=2, age="полугоду")),
+                    member(4, person("Дмитрей"), CensusRole.SON, ref_member=2, age="полугоду"), reviewed=False),
 
           household("21",
                     member(1, person("Никита", "Михайлов"), CensusRole.HEAD, age=60),
                     member(2, person("Михайло"), CensusRole.SON, age=5),
-                    member(3, person("Иван"), CensusRole.SON, age=20)),
+                    member(3, person("Иван"), CensusRole.SON, age=20), reviewed=False),
 
           household("22",
                     member(1, person("Михайло", "Лазарев"), CensusRole.HEAD, age=7, comment="Возраст 7 лет — по тексту"),
                     member(2, person("Илья"), CensusRole.STEPSON, age=20),
                     member(3, person("Агап"), CensusRole.STEPSON, age=17, comment="Агап и Илья — Ивановы дети"),
                     member(4, person("Купреян"), CensusRole.SON, ref_member=1, age=7),
-                    member(5, person("Федул"), CensusRole.SON, ref_member=2, age=2)),
+                    member(5, person("Федул"), CensusRole.SON, ref_member=2, age=2), reviewed=False),
 
           household("23",
                     member(1, person("Семён", "Павлов"), CensusRole.HEAD, age=43),
@@ -194,18 +194,18 @@ census_kirillovo = census_records(
                     member(6, person("Фёдор", "Иванов"), CensusRole.NEPHEW, age=58),
                     member(7, person("Степан"), CensusRole.SON, ref_member=6, age="с годом", comment="20 с годом"),
                     member(8, person("Федот"), CensusRole.SON, ref_member=6, age=16),
-                    member(9, person("Матвей"), CensusRole.SON, ref_member=6, age=14)),
+                    member(9, person("Матвей"), CensusRole.SON, ref_member=6, age=14), reviewed=False),
 
           household("24",
                     member(1, person("Степан"), CensusRole.HEAD, age=30),
-                    member(2, person("Трофим"), CensusRole.SON, age=13)),
+                    member(2, person("Трофим"), CensusRole.SON, age=13), reviewed=False),
 
           household("25",
                     member(1, person("Фектист", "Васильев"), CensusRole.HEAD, age=47),
                     member(2, person("Андрей"), CensusRole.SON, age=30),
                     member(3, person("Гаврило"), CensusRole.SON, age=20),
                     member(4, person("Козьма"), CensusRole.SON, age=7),
-                    member(5, person("Назар", "Сергеев"), CensusRole.SON_IN_LAW, age=23)),
+                    member(5, person("Назар", "Сергеев"), CensusRole.SON_IN_LAW, age=23), reviewed=False),
 
           household("26",
                     member(1, person("Иван", "Тарасов"), CensusRole.HEAD, age=40),
@@ -213,14 +213,14 @@ census_kirillovo = census_records(
                     member(3, person("Матвей", "Петров"), CensusRole.SON_IN_LAW, age=50),
                     member(4, person("Володимер"), CensusRole.SON, ref_member=3, age=5),
                     member(5, person("Тимофей"), CensusRole.SON, ref_member=3, age=4),
-                    member(6, person("Гаврило"), CensusRole.SON, ref_member=3, age="полугоду")),
+                    member(6, person("Гаврило"), CensusRole.SON, ref_member=3, age="полугоду"), reviewed=False),
 
           household("27",
                     member(1, person("Мирон", "Васильев"), CensusRole.HEAD, age=57),
                     member(2, person("Иван"), CensusRole.SON, age=33),
                     member(3, person("Меркул", "Степанов"), CensusRole.SON_IN_LAW, age=23),
                     member(4, person("Антон"), CensusRole.SON, ref_member=2, age=3),
-                    member(5, person("Леонтей"), CensusRole.SON, ref_member=3, age="году")),
+                    member(5, person("Леонтей"), CensusRole.SON, ref_member=3, age="году"), reviewed=False),
 
           household("28",
                     member(1, person("Меркул", "Максимов"), CensusRole.HEAD, age=63),
@@ -233,7 +233,7 @@ census_kirillovo = census_records(
                     member(8, person("Яков"), CensusRole.SON, ref_member=7, age=27),
                     member(9, person("Василей"), CensusRole.SON, ref_member=7, age=25),
                     member(10, person("Иван"), CensusRole.SON, ref_member=7, age=20),
-                    member(11, person("Филип"), CensusRole.SON, ref_member=8, age=10)),
+                    member(11, person("Филип"), CensusRole.SON, ref_member=8, age=10), reviewed=False),
 
           household("29",
                     member(1, person("Гаврило", "Васильев"), CensusRole.HEAD, age=45),
@@ -244,7 +244,7 @@ census_kirillovo = census_records(
                     member(6, person("Зот"), CensusRole.SON, ref_member=5, age="году"),
                     member(7, person("Данило", "Ипатов"), CensusRole.BROTHER_IN_LAW, age=30),
                     member(8, person("Денис"), CensusRole.SON, ref_member=7, age=6),
-                    member(9, person("Фёдор"), CensusRole.SON, ref_member=7, age=4)),
+                    member(9, person("Фёдор"), CensusRole.SON, ref_member=7, age=4), reviewed=False),
           ),
 
     *page("725",
@@ -252,13 +252,13 @@ census_kirillovo = census_records(
                     member(1, person("Кондретей", "Евтифеев"), CensusRole.HEAD, age=37),
                     member(2, person("Дей", "Кузмин"), CensusRole.SON_IN_LAW, age=20),
                     member(3, person("Иван", "Евтифеев"), CensusRole.BROTHER, age=53),
-                    member(4, person("Трофим", "Микитин", status=SOLDIER_SON), CensusRole.GRANDSON, ref_member=3, age=4)),
+                    member(4, person("Трофим", "Микитин", status=SOLDIER_SON), CensusRole.GRANDSON, ref_member=3, age=4), reviewed=False),
 
           household("31",
                     member(1, person("Володимер", "Гаврилов"), CensusRole.HEAD, age=45),
                     member(2, person("Архип"), CensusRole.SON, age=10),
                     member(3, person("Еким"), CensusRole.SON, age=6),
-                    member(4, person("Максим"), CensusRole.SON, age=2)),
+                    member(4, person("Максим"), CensusRole.SON, age=2), reviewed=False),
 
           household("32",
                     member(1, person("Логин", "Федотов"), CensusRole.HEAD, age=83),
@@ -270,7 +270,7 @@ census_kirillovo = census_records(
                     member(7, person("Артемей"), CensusRole.SON, ref_member=5, age=17),
                     member(8, person("Филат"), CensusRole.SON, ref_member=5, age=14),
                     member(9, person("Антон"), CensusRole.SON, ref_member=5, age="полугоду"),
-                    member(10, person("Микифор"), CensusRole.SON, ref_member=7, age="полугоду")),
+                    member(10, person("Микифор"), CensusRole.SON, ref_member=7, age="полугоду"), reviewed=False),
 
           household("33",
                     member(1, person("Леонтей", "Данилов"), CensusRole.HEAD, age=63),
@@ -279,7 +279,7 @@ census_kirillovo = census_records(
                     member(4, person("Микифор"), CensusRole.SON, ref_member=2, age="полугоду"),
                     member(5, person("Козьма", "Яковлев"), CensusRole.SON_IN_LAW, age=33),
                     member(6, person("Фома", "Микулин"), CensusRole.NEPHEW, age=30),
-                    member(7, person("Осип"), CensusRole.SON, ref_member=6, age=9)),
+                    member(7, person("Осип"), CensusRole.SON, ref_member=6, age=9), reviewed=False),
 
           household("34",
                     member(1, person("Василей", "Данилов"), CensusRole.HEAD, age=43),
@@ -291,7 +291,7 @@ census_kirillovo = census_records(
                     member(7, person("Иван", comment="Иван меньшой"), CensusRole.BROTHER, age=23),
                     member(8, person("Григорей"), CensusRole.SON, ref_member=6, age=12),
                     member(9, person("Харитон"), CensusRole.SON, ref_member=6, age=10),
-                    member(10, person("Афанасей"), CensusRole.SON, ref_member=7, age="году")),
+                    member(10, person("Афанасей"), CensusRole.SON, ref_member=7, age="году"), reviewed=False),
 
           household("35",
                     member(1, person("Агафон", "Фелимонов"), CensusRole.HEAD, age=45),
@@ -301,22 +301,22 @@ census_kirillovo = census_records(
                     member(5, person("Авдей", "Егупов"), CensusRole.NEPHEW, age=7, comment="Егупов сын", parent_member=6),
                     member(6, person("Егуп", "Фелимонов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 3/4/5, восстановлен по их "
-                                   "отчеству «Егупов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Егупов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("36",
                     member(1, person("Данило", "Карпов"), CensusRole.HEAD, age=58),
                     member(2, person("Гаврило"), CensusRole.SON, age=37),
                     member(3, person("Козьма"), CensusRole.SON, ref_member=2, age=8),
-                    member(4, person("Зиновий"), CensusRole.SON, ref_member=2, age="3 лет 5 недель")),
+                    member(4, person("Зиновий"), CensusRole.SON, ref_member=2, age="3 лет 5 недель"), reviewed=False),
 
           household("37",
                     member(1, person("Фёдор", "Афанасьев"), CensusRole.HEAD, age=38),
                     member(2, person("Ефим"), CensusRole.BROTHER, age=25),
-                    member(3, person("Фёдор"), CensusRole.BROTHER, age=17)),
+                    member(3, person("Фёдор"), CensusRole.BROTHER, age=17), reviewed=False),
 
           household("38",
                     member(1, person("Герасим", "Панкратов"), CensusRole.HEAD, age=68),
-                    member(2, person("Спиридон", "Костентинов"), CensusRole.GRANDSON, age=60)),
+                    member(2, person("Спиридон", "Костентинов"), CensusRole.GRANDSON, age=60), reviewed=False),
 
           household("39",
                     member(1, person("Илья", "Родионов"), CensusRole.HEAD, age=53),
@@ -325,7 +325,7 @@ census_kirillovo = census_records(
                     member(4, person("Фадей"), CensusRole.SON, ref_member=2, age=2),
                     member(5, person("Илья", "Тихонов"), CensusRole.COUSIN, age=45),
                     member(6, person("Архип"), CensusRole.SON, ref_member=5, age=15),
-                    member(7, person("Агафон"), CensusRole.SON, ref_member=5, age="году")),
+                    member(7, person("Агафон"), CensusRole.SON, ref_member=5, age="году"), reviewed=False),
           ),
 
     *page("725об",
@@ -341,7 +341,7 @@ census_kirillovo = census_records(
                     member(9, person("Антон"), CensusRole.SON, ref_member=8, age="году"),
                     member(10, person("Малафей", "Евдокимов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 6/7/8, восстановлен по их "
-                                   "отчеству «Малафеев»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Малафеев»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("41",
                     member(1, person("Панкрат", "Иванов"), CensusRole.HEAD, age=68),
@@ -352,11 +352,11 @@ census_kirillovo = census_records(
                     member(6, person("Алексей"), CensusRole.SON, ref_member=2, age="году"),
                     member(7, person("Пётр", "Афанасьев"), CensusRole.NEPHEW, age=33),
                     member(8, person("Герасим", "Савельев", status=SOLDIER_SON, comment="3 годом"), CensusRole.NEPHEW, ref_member=7, age=20),
-                    member(9, person("Дмитрей", "Григорьев", status=SOLDIER_SON), CensusRole.NEPHEW, ref_member=7, age=10)),
+                    member(9, person("Дмитрей", "Григорьев", status=SOLDIER_SON), CensusRole.NEPHEW, ref_member=7, age=10), reviewed=False),
 
           household("42",
                     member(1, person("Аким", "Перфилов"), CensusRole.HEAD, age=45),
-                    member(2, person("Спиридон"), CensusRole.SON, age=17)),
+                    member(2, person("Спиридон"), CensusRole.SON, age=17), reviewed=False),
 
           household("43",
                     member(1, person("Василей", "Исаев"), CensusRole.HEAD, age=33),
@@ -366,14 +366,14 @@ census_kirillovo = census_records(
                     member(5, person("Симеон", "Емельянов"), CensusRole.NEPHEW, age=2, comment="Емельянов сын", parent_member=6),
                     member(6, person("Емельян", "Исаев"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 4/5, восстановлен по их "
-                                   "отчеству «Емельянов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Емельянов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("44",
                     member(1, person("Иван", "Данилов"), CensusRole.HEAD, age=55),
                     member(2, person("Анисим"), CensusRole.SON, age=27),
                     member(3, person("Евдоким"), CensusRole.SON, age=23),
                     member(4, person("Назар"), CensusRole.SON, age=20),
-                    member(5, person("Иван"), CensusRole.SON, age=10)),
+                    member(5, person("Иван"), CensusRole.SON, age=10), reviewed=False),
 
           household("45",
                     member(1, person("Климон", "Панкратов"), CensusRole.HEAD, age=60),
@@ -384,14 +384,14 @@ census_kirillovo = census_records(
                     member(6, person("Иван"), CensusRole.SON, age=2),
                     member(7, person("Михей", "Иванов"), CensusRole.NEPHEW, age=40),
                     member(8, person("Парфен"), CensusRole.SON, ref_member=7, age=20),
-                    member(9, person("Максим"), CensusRole.SON, ref_member=7, age=10)),
+                    member(9, person("Максим"), CensusRole.SON, ref_member=7, age=10), reviewed=False),
 
           household("46",
                     member(1, person("Корней", "Федотов"), CensusRole.HEAD, age=40),
                     member(2, person("Фёдор"), CensusRole.BROTHER, age=27),
                     member(3, person("Артемей"), CensusRole.SON, ref_member=1, age=17),
                     member(4, person("Степан"), CensusRole.SON, ref_member=2, age=4),
-                    member(5, person("Ерофей"), CensusRole.SON, ref_member=2, age="полугоду")),
+                    member(5, person("Ерофей"), CensusRole.SON, ref_member=2, age="полугоду"), reviewed=False),
 
           household("47",
                     member(1, person("Тарас", "Евдокимов"), CensusRole.HEAD, age=50),
@@ -399,13 +399,13 @@ census_kirillovo = census_records(
                     member(3, person("Федот"), CensusRole.SON, age=10),
                     member(4, person("Борис"), CensusRole.SON, age=5),
                     member(5, person("Иван"), CensusRole.SON, age=3),
-                    member(6, person("Карп"), CensusRole.SON, ref_member=2, age="полугоду")),
+                    member(6, person("Карп"), CensusRole.SON, ref_member=2, age="полугоду"), reviewed=False),
 
           household("48",
                     member(1, person("Макар", "Тарасов"), CensusRole.HEAD, age=64),
                     member(2, person("Сергей"), CensusRole.SON, age=28, comment="Продолжение на стр. 726"),
                     member(3, person("Ермолай"), CensusRole.SON, ref_member=2, age=4),
-                    member(4, person("Назар", "Платонов"), CensusRole.NEPHEW, age=25)),
+                    member(4, person("Назар", "Платонов"), CensusRole.NEPHEW, age=25), reviewed=False),
           ),
 
     *page("726",
@@ -414,12 +414,12 @@ census_kirillovo = census_records(
                     member(2, person("Евсевей"), CensusRole.SON, age=20),
                     member(3, person("Никита"), CensusRole.SON, age=20),
                     member(4, person("Григорей", "Васильев"), CensusRole.STEPSON, age=27),
-                    member(5, person("Иван"), CensusRole.SON, ref_member=4, age=2)),
+                    member(5, person("Иван"), CensusRole.SON, ref_member=4, age=2), reviewed=False),
 
           household("50",
                     member(1, person("Роман", "Семёнов"), CensusRole.HEAD, age=70),
                     member(2, person("Козьма"), CensusRole.SON, age=12),
-                    member(3, person("Пётр", "Наумов"), CensusRole.STEPSON, age=25)),
+                    member(3, person("Пётр", "Наумов"), CensusRole.STEPSON, age=25), reviewed=False),
 
           household("51",
                     member(1, person("Ермол", "Фирсов"), CensusRole.HEAD, age=50),
@@ -427,36 +427,36 @@ census_kirillovo = census_records(
                     member(3, person("Евдоким"), CensusRole.SON, age=18),
                     member(4, person("Тит"), CensusRole.SON, age=4),
                     member(5, person("Парфен"), CensusRole.SON, age=3),
-                    member(6, person("Иван"), CensusRole.SON, age="2 недель")),
+                    member(6, person("Иван"), CensusRole.SON, age="2 недель"), reviewed=False),
 
           household("52",
                     member(1, person("Харитон", "Васильев"), CensusRole.HEAD, age=70),
                     member(2, person("Василей"), CensusRole.SON, age=25),
                     member(3, person("Филип"), CensusRole.SON, ref_member=2, age="году"),
-                    member(4, person("Егор", "Терентьев", status=SOLDIER_SON), CensusRole.GRANDSON, age=10)),
+                    member(4, person("Егор", "Терентьев", status=SOLDIER_SON), CensusRole.GRANDSON, age=10), reviewed=False),
 
           household("53",
                     member(1, person("Михайло", "Антипов"), CensusRole.HEAD, age=43),
                     member(2, person("Прокофей"), CensusRole.SON, age=10),
-                    member(3, person("Герасим", "Карпов"), CensusRole.SON_IN_LAW, age=20)),
+                    member(3, person("Герасим", "Карпов"), CensusRole.SON_IN_LAW, age=20), reviewed=False),
 
           household("54",
                     member(1, person("Елисей", "Харитонов"), CensusRole.HEAD, age=45),
                     member(2, person("Андрей"), CensusRole.SON, age=20, comment="скорбен"),
                     member(3, person("Тимофей", "Харитонов"), CensusRole.UNCLE, age=80),
                     member(4, person("Карп"), CensusRole.SON, ref_member=3, age=25),
-                    member(5, person("Илья", "Никитин", status=SOLDIER_SON), CensusRole.GRANDSON, ref_member=3, age=20)),
+                    member(5, person("Илья", "Никитин", status=SOLDIER_SON), CensusRole.GRANDSON, ref_member=3, age=20), reviewed=False),
 
           household("55",
                     member(1, person("Андрей", "Фролов"), CensusRole.HEAD, age=60),
                     member(2, person("Афанасей"), CensusRole.SON, age=20),
-                    member(3, person("Карп", "Васильев"), CensusRole.GRANDSON, age="недели")),
+                    member(3, person("Карп", "Васильев"), CensusRole.GRANDSON, age="недели"), reviewed=False),
 
           household("56",
                     member(1, person("Еким", "Дмитриев"), CensusRole.HEAD, age=36),
                     member(2, person("Иван", "Киреев"), CensusRole.STEPSON, age=29, comment="Киреев сын"),
                     member(3, person("Игнатей", "Киреев"), CensusRole.STEPSON, age=19, comment="Киреев сын"),
-                    member(4, person("Калина"), CensusRole.SON, ref_member=3, age=3)),
+                    member(4, person("Калина"), CensusRole.SON, ref_member=3, age=3), reviewed=False),
 
           household("57",
                     member(1, person("Сергей", "Исаев"), CensusRole.HEAD, age=89),
@@ -467,7 +467,7 @@ census_kirillovo = census_records(
                     member(6, person("Василей", "Васильев"), CensusRole.SON, age=30, comment="Васильев сын, братья"),
                     member(7, person("Трофим"), CensusRole.SON, ref_member=6, age="с годом", comment="20 с годом"),
                     member(8, person("Михайло"), CensusRole.SON, ref_member=6, age=18),
-                    member(9, person("Иван"), CensusRole.SON, ref_member=6, age=2)),
+                    member(9, person("Иван"), CensusRole.SON, ref_member=6, age=2), reviewed=False),
 
           household("58",
                     member(1, person("Пётр", "Насонов"), CensusRole.HEAD, age=60),
@@ -480,22 +480,22 @@ census_kirillovo = census_records(
           household("59",
                     member(1, person("Пётр", "Мартынов"), CensusRole.HEAD, age=53),
                     member(2, person("Иван"), CensusRole.SON, age=8),
-                    member(3, person("Потап", "Емельянов"), CensusRole.BROTHER_IN_LAW, age=49)),
+                    member(3, person("Потап", "Емельянов"), CensusRole.BROTHER_IN_LAW, age=49), reviewed=False),
 
           household("60",
                     member(1, person("Антон", "Иванов"), CensusRole.HEAD, age=50),
                     member(2, person("Антон", "Екимов"), CensusRole.NEPHEW, age=35),
-                    member(3, person("Мокей"), CensusRole.SON, ref_member=2, age=7)),
+                    member(3, person("Мокей"), CensusRole.SON, ref_member=2, age=7), reviewed=False),
 
           household("61",
                     member(1, person("Авдей", "Ларионов"), CensusRole.HEAD, age=100),
                     member(2, person("Василей"), CensusRole.GRANDSON, age=4, comment="внучатый солдатский сын, Яковлев"),
                     member(3, person("Авдей"), CensusRole.GRANDSON, age="году", comment="внучатый солдатский сын, Яковлев"),
-                    member(4, person("Максим", "Григорьев"), CensusRole.GRANDSON, age=25)),
+                    member(4, person("Максим", "Григорьев"), CensusRole.GRANDSON, age=25), reviewed=False),
 
           household("62",
                     member(1, person("Меркул", "Марков"), CensusRole.HEAD, age=43),
-                    member(2, person("Трофим", "Устимов"), CensusRole.NEPHEW, age=30)),
+                    member(2, person("Трофим", "Устимов"), CensusRole.NEPHEW, age=30), reviewed=False),
 
           household("63",
                     member(1, person("Василей", "Герасимов"), CensusRole.HEAD, age=65),
@@ -510,7 +510,7 @@ census_kirillovo = census_records(
                     member(10, person("Панкрат"), CensusRole.SON, ref_member=7, age=2),
                     member(11, person("Иван"), CensusRole.SON, ref_member=7, age=8),
                     member(12, person("Иван"), CensusRole.SON, ref_member=7, age=6),
-                    member(13, person("Алексей"), CensusRole.SON, ref_member=7, age=2)),
+                    member(13, person("Алексей"), CensusRole.SON, ref_member=7, age=2), reviewed=False),
 
           household("64",
                     member(1, person("Влас", "Антипов"), CensusRole.HEAD, age=45),
@@ -520,14 +520,14 @@ census_kirillovo = census_records(
                     member(5, person("Михайло"), CensusRole.SON, age=18),
                     member(6, person("Семион"), CensusRole.SON, age=8),
                     member(7, person("Григорей", "Васильев"), CensusRole.COUSIN, comment="возраст не указан"),
-                    member(8, person("Евсевей"), CensusRole.SON, ref_member=7, age=28)),
+                    member(8, person("Евсевей"), CensusRole.SON, ref_member=7, age=28), reviewed=False),
 
           household("65",
                     member(1, person("Никифор", "Андреев"), CensusRole.HEAD, age=50),
                     member(2, person("Яков"), CensusRole.SON, age=25),
                     member(3, person("Иван", "Давыдов"), CensusRole.SON_IN_LAW, age=35),
                     member(4, person("Семион"), CensusRole.SON, ref_member=3, age=8),
-                    member(5, person("Аврам"), CensusRole.SON, ref_member=3, age=3)),
+                    member(5, person("Аврам"), CensusRole.SON, ref_member=3, age=3), reviewed=False),
 
           household("66",
                     member(1, person("Фёдор", "Федоров"), CensusRole.HEAD, age=45),
@@ -535,7 +535,7 @@ census_kirillovo = census_records(
                     member(3, person("Архип"), CensusRole.SON, age=6),
                     member(4, person("Яков", "Борисов"), CensusRole.SON_IN_LAW, age=25),
                     member(5, person("Еремей", "Анисимов"), CensusRole.LODGER, age=45, comment="бобыль"),
-                    member(6, person("Иван"), CensusRole.SON, ref_member=5, age=20, comment="увечен")),
+                    member(6, person("Иван"), CensusRole.SON, ref_member=5, age=20, comment="увечен"), reviewed=False),
           ),
 
     *page("727",
@@ -548,7 +548,7 @@ census_kirillovo = census_records(
                     member(6, person("Сидор", "Афанасьев"), CensusRole.FOSTER_SON, ref_member=3, age=3, comment="приёмыш"),
                     member(7, person("Дмитрей", "Федоров"), CensusRole.UNCLE, age=45),
                     member(8, person("Сидор"), CensusRole.SON, ref_member=7, age=12),
-                    member(9, person("Григорей"), CensusRole.SON, ref_member=7, age=5)),
+                    member(9, person("Григорей"), CensusRole.SON, ref_member=7, age=5), reviewed=False),
 
           household("68",
                     member(1, person("Алексей", "Аврамов"), CensusRole.HEAD, age=73),
@@ -563,7 +563,7 @@ census_kirillovo = census_records(
                     member(10, person("Иван"), CensusRole.SON, ref_member=7, age=3),
                     member(11, person("Яким"), CensusRole.BROTHER_IN_LAW, ref_member=7, age=20, comment="шурин Матвея"),
                     member(12, person("Иван"), CensusRole.BROTHER_IN_LAW, ref_member=7, age=15, comment="шурин Матвея"),
-                    member(13, person("Никифор", "Лаврентьев"), CensusRole.SON_IN_LAW, ref_member=11, age=30, comment="зять шурьёв")),
+                    member(13, person("Никифор", "Лаврентьев"), CensusRole.SON_IN_LAW, ref_member=11, age=30, comment="зять шурьёв"), reviewed=False),
 
           household("69",
                     member(1, person("Костентин", "Климонов"), CensusRole.HEAD, age=55),
@@ -577,7 +577,7 @@ census_kirillovo = census_records(
                     member(9, person("Терентей", "Ефимов"), CensusRole.NEPHEW, age=20, comment="племянник Костентина", parent_member=10),
                     member(10, person("Ефим", "Климонов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 7/9, восстановлен по их "
-                                   "отчеству «Ефимов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Ефимов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("70",
                     member(1, person("Давыд", "Климонов"), CensusRole.HEAD, age=80),
@@ -589,7 +589,7 @@ census_kirillovo = census_records(
                     member(7, person("Михайло"), CensusRole.SON, ref_member=3, age=20),
                     member(8, person("Корней"), CensusRole.SON, ref_member=3, age=15, comment="В тексте: Крней — исправлено"),
                     member(9, person("Гаврило"), CensusRole.SON, ref_member=3, age="году"),
-                    member(10, person("Семион"), CensusRole.SON, ref_member=7, age="2 недель")),
+                    member(10, person("Семион"), CensusRole.SON, ref_member=7, age="2 недель"), reviewed=False),
 
           household("71",
                     member(1, person("Никифор", "Афанасьев"), CensusRole.HEAD, age=38),
@@ -598,14 +598,14 @@ census_kirillovo = census_records(
                     member(4, person("Елфим", "Тарасов"), CensusRole.UNCLE, age=48),
                     member(5, person("Алексей"), CensusRole.SON, ref_member=4, age=25),
                     member(6, person("Григорей"), CensusRole.SON, ref_member=4, age=15),
-                    member(7, person("Семён"), CensusRole.SON, ref_member=4, age=10)),
+                    member(7, person("Семён"), CensusRole.SON, ref_member=4, age=10), reviewed=False),
 
           household("72",
                     member(1, person("Иван", "Дмитриев"), CensusRole.HEAD, age=78),
                     member(2, person("Илья"), CensusRole.SON, age=28),
                     member(3, person("Семён"), CensusRole.SON, ref_member=2, age=9),
                     member(4, person("Григорей"), CensusRole.SON, ref_member=2, age=3),
-                    member(5, person("Антип"), CensusRole.SON, ref_member=2, age="году")),
+                    member(5, person("Антип"), CensusRole.SON, ref_member=2, age="году"), reviewed=False),
           ),
 
     *page("727об",
@@ -616,7 +616,7 @@ census_kirillovo = census_records(
                     member(4, person("Трофим"), CensusRole.SON, age=20),
                     member(5, person("Захар"), CensusRole.SON, age=18),
                     member(6, person("Игнатей"), CensusRole.SON, ref_member=2, age=8),
-                    member(7, person("Яков"), CensusRole.SON, ref_member=3, age="полугоду")),
+                    member(7, person("Яков"), CensusRole.SON, ref_member=3, age="полугоду"), reviewed=False),
 
           household("74",
                     member(1, person("Иван", "Максимов"), CensusRole.HEAD, age=58),
@@ -628,13 +628,13 @@ census_kirillovo = census_records(
                     member(7, person("Григорей"), CensusRole.BROTHER, age=48),
                     member(8, person("Козьма"), CensusRole.SON, ref_member=7, age=16),
                     member(9, person("Осип"), CensusRole.SON, ref_member=7, age=7),
-                    member(10, person("Тарас", "Михайлов", status="нищ и слеп"), CensusRole.NEPHEW, age=7)),
+                    member(10, person("Тарас", "Михайлов", status="нищ и слеп"), CensusRole.NEPHEW, age=7), reviewed=False),
 
           household("75",
                     member(1, person("Иван", "Яковлев"), CensusRole.HEAD, age=80),
                     member(2, person("Марко", "Карпов"), CensusRole.SON_IN_LAW, age=40),
                     member(3, person("Савелей"), CensusRole.BROTHER, ref_member=2, age=30),
-                    member(4, person("Алексей"), CensusRole.SON, ref_member=2, age=12)),
+                    member(4, person("Алексей"), CensusRole.SON, ref_member=2, age=12), reviewed=False),
 
           household("76",
                     member(1, person("Парфен", "Петров"), CensusRole.HEAD, age=50),
@@ -643,7 +643,7 @@ census_kirillovo = census_records(
                     member(4, person("Афанасей"), CensusRole.SON, age=6),
                     member(5, person("Роман", "Лаврентьев"), CensusRole.NEPHEW, age=28),
                     member(6, person("Василей"), CensusRole.SON, ref_member=5, age="году"),
-                    member(7, person("Игнатей"), CensusRole.NEPHEW, age=10)),
+                    member(7, person("Игнатей"), CensusRole.NEPHEW, age=10), reviewed=False),
 
           household("77",
                     member(1, person("Лукьян", "Григорьев"), CensusRole.HEAD, age=40),
@@ -654,7 +654,7 @@ census_kirillovo = census_records(
                     member(6, person("Иван", "Васильев"), CensusRole.COUSIN, age=20, comment="Васильев сын"),
                     member(7, person("Захар"), CensusRole.SON, ref_member=4, age=10),
                     member(8, person("Иван", "Семёнов"), CensusRole.LODGER, age=12, comment="сирота"),
-                    member(9, person("Костентин", "Иванов"), CensusRole.LODGER, age=5, comment="сирота")),
+                    member(9, person("Костентин", "Иванов"), CensusRole.LODGER, age=5, comment="сирота"), reviewed=False),
 
           household("78",
                     member(1, person("Антон", "Петров"), CensusRole.HEAD, age=38),
@@ -663,7 +663,7 @@ census_kirillovo = census_records(
                     member(4, person("Фёдор"), CensusRole.SON, age=2),
                     member(5, person("Пётр", "Петров"), CensusRole.NEPHEW, age=23),
                     member(6, person("Фрол", "Тимофеев"), CensusRole.NEPHEW, age=10),
-                    member(7, person("Яков"), CensusRole.SON, ref_member=5, age="году")),
+                    member(7, person("Яков"), CensusRole.SON, ref_member=5, age="году"), reviewed=False),
 
           household("79",
                     member(1, person("Самойло", "Васильев"), CensusRole.HEAD, age=53),
@@ -680,7 +680,7 @@ census_kirillovo = census_records(
                     member(12, person("Пётр", "Иванов"), CensusRole.COUSIN, age="с годом", comment="30 с годом, Ивановы дети двоюродные"),
                     member(13, person("Максим", "Иванов"), CensusRole.COUSIN, age=20, comment="Ивановы дети двоюродные"),
                     member(14, person("Иван"), CensusRole.SON, ref_member=12, age=7),
-                    member(15, person("Зот"), CensusRole.SON, ref_member=13, age="году")),
+                    member(15, person("Зот"), CensusRole.SON, ref_member=13, age="году"), reviewed=False),
           ),
 
     *page("728",
@@ -697,12 +697,12 @@ census_kirillovo = census_records(
                     member(10, person("Роман"), CensusRole.SON, ref_member=7, age=18),
                     member(11, person("Василей"), CensusRole.SON, ref_member=7, age=15),
                     member(12, person("Осип"), CensusRole.SON, ref_member=7, age="году", comment="без рук"),
-                    member(13, person("Парфен"), CensusRole.SON, ref_member=9, age="5 недель")),
+                    member(13, person("Парфен"), CensusRole.SON, ref_member=9, age="5 недель"), reviewed=False),
 
           household("81",
                     member(1, person("Архип", "Михайлов"), CensusRole.HEAD, age=50),
                     member(2, person("Яков"), CensusRole.SON, age=14),
-                    member(3, person("Павел"), CensusRole.SON, age=11)),
+                    member(3, person("Павел"), CensusRole.SON, age=11), reviewed=False),
 
           household("82",
                     member(1, person("Пимон", "Моисеев"), CensusRole.HEAD, age=40, comment="крив"),
@@ -712,7 +712,7 @@ census_kirillovo = census_records(
                     member(5, person("Фёдор"), CensusRole.SON, ref_member=3, age=5),
                     member(6, person("Матвей"), CensusRole.SON, ref_member=3, age="году"),
                     member(7, person("Алексей", "Иванов"), CensusRole.NEPHEW, age=35),
-                    member(8, person("Василей"), CensusRole.SON, ref_member=7, age="2 недели")),
+                    member(8, person("Василей"), CensusRole.SON, ref_member=7, age="2 недели"), reviewed=False),
 
           household("83",
                     member(1, person("Василей", "Мартынов"), CensusRole.HEAD, age=55, comment="скорбен рукам"),
@@ -722,18 +722,18 @@ census_kirillovo = census_records(
                     member(5, person("Павел"), CensusRole.COUSIN, age=50, comment="Ивановы дети двоюродные"),
                     member(6, person("Карп"), CensusRole.COUSIN, age=43, comment="Ивановы дети двоюродные"),
                     member(7, person("Зот"), CensusRole.SON, ref_member=5, age=15),
-                    member(8, person("Михей", "Григорьев"), CensusRole.FOSTER_SON, ref_member=6, age=20, comment="приёмыш")),
+                    member(8, person("Михей", "Григорьев"), CensusRole.FOSTER_SON, ref_member=6, age=20, comment="приёмыш"), reviewed=False),
 
           household("84",
                     member(1, person("Егор", "Емельянов"), CensusRole.HEAD, age=33, comment="Емельянов сын"),
-                    member(2, person("Тимофей", "Емельянов"), CensusRole.BROTHER, age=20, comment="Емельянов сын")),
+                    member(2, person("Тимофей", "Емельянов"), CensusRole.BROTHER, age=20, comment="Емельянов сын"), reviewed=False),
 
           household("85",
                     member(1, person("Иван", "Григорьев"), CensusRole.HEAD, age=45),
                     member(2, person("Семион"), CensusRole.SON, age=5),
                     member(3, person("Кирило"), CensusRole.SON, age=2),
                     member(4, person("Никифор", "Алексеев"), CensusRole.BROTHER, age=49, comment="Алексеев сын; продолжение на стр. 728об"),
-                    member(5, person("Филип", "Алексеев"), CensusRole.BROTHER, age=45, comment="Алексеев сын")),
+                    member(5, person("Филип", "Алексеев"), CensusRole.BROTHER, age=45, comment="Алексеев сын"), reviewed=False),
           ),
 
     *page("728об",
@@ -744,7 +744,7 @@ census_kirillovo = census_records(
                     member(4, person("Андрей"), CensusRole.SON, age="году"),
                     member(5, person("Афанасей", "Митрофанов"), CensusRole.COUSIN, age=25, comment="Митрофанов сын"),
                     member(6, person("Корней", "Митрофанов"), CensusRole.COUSIN, age=11, comment="Митрофанов сын"),
-                    member(7, person("Григорей"), CensusRole.SON, ref_member=5, age="10 недель")),
+                    member(7, person("Григорей"), CensusRole.SON, ref_member=5, age="10 недель"), reviewed=False),
 
           household("87",
                     member(1, person("Григорей", "Яковлев"), CensusRole.HEAD, age=48, comment="увечен руками"),
@@ -754,10 +754,10 @@ census_kirillovo = census_records(
                     member(5, person("Родион"), CensusRole.SON, ref_member=3, age=11),
                     member(6, person("Евсей", "Федосеев"), CensusRole.NEPHEW, age=30),
                     member(7, person("Григорей"), CensusRole.SON, ref_member=6, age=5),
-                    member(8, person("Родион"), CensusRole.SON, ref_member=6, age=2)),
+                    member(8, person("Родион"), CensusRole.SON, ref_member=6, age=2), reviewed=False),
 
           household("88",
-                    member(1, person("Аникей", "Федоров"), CensusRole.HEAD, age=25)),
+                    member(1, person("Аникей", "Федоров"), CensusRole.HEAD, age=25), reviewed=False),
 
           household("89",
                     member(1, person("Ананя", "Архипов"), CensusRole.HEAD, age=40),
@@ -766,7 +766,7 @@ census_kirillovo = census_records(
                     member(4, person("Карп"), CensusRole.SON, age=3),
                     member(5, person("Никита"), CensusRole.SON, age="10 недель"),
                     member(6, person("Афанасей", "Феопентов"), CensusRole.UNCLE, age=49, comment="дядя двоюродной"),
-                    member(7, person("Иван"), CensusRole.SON, ref_member=6, age=10)),
+                    member(7, person("Иван"), CensusRole.SON, ref_member=6, age=10), reviewed=False),
 
           household("90",
                     member(1, person("Михайла", "Харитонов"), CensusRole.HEAD, age=60),
@@ -776,7 +776,7 @@ census_kirillovo = census_records(
                     member(5, person("Максим"), CensusRole.SON, age="5 недель"),
                     member(6, person("Афанасей", "Алипов"), CensusRole.COUSIN, age=59, comment="брат двоюродной"),
                     member(7, person("Иван"), CensusRole.STEPSON, ref_member=6, age=20, comment="Наумов сын"),
-                    member(8, person("Кирило"), CensusRole.STEPSON, ref_member=6, age=11, comment="Наумов сын")),
+                    member(8, person("Кирило"), CensusRole.STEPSON, ref_member=6, age=11, comment="Наумов сын"), reviewed=False),
 
           household("91",
                     member(1, person("Андрей", "Тимофеев"), CensusRole.HEAD, age=45),
@@ -786,14 +786,14 @@ census_kirillovo = census_records(
                     member(5, person("Иван", "Кузьмин"), CensusRole.NEPHEW, age=20),
                     member(6, person("Яков", "Евдокимов"), CensusRole.COUSIN, age=25, comment="Захаров сын"),
                     member(7, person("Кондратей", "Захаров"), CensusRole.COUSIN, age=38, comment="Захаров сын"),
-                    member(8, person("Макар", "Захаров"), CensusRole.COUSIN, age=28, comment="Захаров сын; продолжение на стр. 729")),
+                    member(8, person("Макар", "Захаров"), CensusRole.COUSIN, age=28, comment="Захаров сын; продолжение на стр. 729"), reviewed=False),
           ),
 
     *page("729",
           household("92",
                     member(1, person("Митрофан", "Харитонов"), CensusRole.HEAD, age=25),
                     member(2, person("Пётр"), CensusRole.SON, age=8),
-                    member(3, person("Макар", "Архипов"), CensusRole.COUSIN, age=25, comment="свояк")),
+                    member(3, person("Макар", "Архипов"), CensusRole.COUSIN, age=25, comment="свояк"), reviewed=False),
 
           household("93",
                     member(1, person("Фрол", "Родионов"), CensusRole.HEAD, age=50, comment="Родионов сын"),
@@ -804,7 +804,7 @@ census_kirillovo = census_records(
                     member(6, person("Макар"), CensusRole.SON, ref_member=2, age=15),
                     member(7, person("Антон"), CensusRole.SON, ref_member=3, age="году"),
                     member(8, person("Пётр"), CensusRole.SON, ref_member=4, age="году"),
-                    member(9, person("Степан", "Сафронов"), CensusRole.NEPHEW, age=29)),
+                    member(9, person("Степан", "Сафронов"), CensusRole.NEPHEW, age=29), reviewed=False),
 
           household("94",
                     member(1, person("Тимофей", "Наумов"), CensusRole.HEAD, age=59, comment="Наумов сын"),
@@ -826,7 +826,7 @@ census_kirillovo = census_records(
                     member(17, person("Яков"), CensusRole.SON, ref_member=16, age=22),
                     member(18, person("Василей"), CensusRole.SON, ref_member=16, age=10),
                     member(19, person("Пётр"), CensusRole.SON, ref_member=16, age=7),
-                    member(20, person("Захар", "Вавилов"), CensusRole.LODGER, age=50, comment="бобыль")),
+                    member(20, person("Захар", "Вавилов"), CensusRole.LODGER, age=50, comment="бобыль"), reviewed=False),
 
           household("95",
                     member(1, person("Давыд", "Агафонов"), CensusRole.HEAD, age=77, comment="Агафонов сын"),
@@ -835,7 +835,7 @@ census_kirillovo = census_records(
                     member(4, person("Леонтей"), CensusRole.SON, ref_member=1, age=25),
                     member(5, person("Антон"), CensusRole.SON, ref_member=3, age=11),
                     member(6, person("Кирило"), CensusRole.SON, ref_member=3, age=9),
-                    member(7, person("Кирило", "Зиновьев"), CensusRole.NEPHEW, age=30, comment="продолжение на стр. 729об")),
+                    member(7, person("Кирило", "Зиновьев"), CensusRole.NEPHEW, age=30, comment="продолжение на стр. 729об"), reviewed=False),
           ),
           )
 
@@ -850,7 +850,7 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Сафрон", "Микифоров"), CensusRole.UNCLE, age=70),
                     member(5, person("Иван"), CensusRole.SON, ref_member=4, age=40),
                     member(6, person("Трофим"), CensusRole.SON, ref_member=4, age=35),
-                    member(7, person("Артемий"), CensusRole.SON, ref_member=1, age=3)),
+                    member(7, person("Артемий"), CensusRole.SON, ref_member=1, age=3), reviewed=False),
 
           household("2",
                     member(1, person("Мокей", "Михайлов"), CensusRole.HEAD, age=80),
@@ -858,7 +858,7 @@ census_krasnaya_dubrova = census_records(
                     member(3, person("Филип"), CensusRole.SON, age=5),
                     member(4, person("Иван", "Агафонов"), CensusRole.SON_IN_LAW, age=23),
                     member(5, person("Фёдор"), CensusRole.SON, ref_member=4, age="полугоду"),
-                    member(6, person("Федот"), CensusRole.SON, ref_member=2, age="году")),
+                    member(6, person("Федот"), CensusRole.SON, ref_member=2, age="году"), reviewed=False),
 
           household("3",
                     member(1, person("Дорофей", "Никифоров"), CensusRole.HEAD, age=65),
@@ -874,7 +874,7 @@ census_krasnaya_dubrova = census_records(
                     member(11, person("Минай"), CensusRole.SON, ref_member=2, age=7),
                     member(12, person("Фёдор"), CensusRole.SON, ref_member=2, age=3),
                     member(13, person("Игнатей"), CensusRole.SON, ref_member=3, age="году"),
-                    member(14, person("Понтелеймон"), CensusRole.SON, ref_member=4, age="полугоду")),
+                    member(14, person("Понтелеймон"), CensusRole.SON, ref_member=4, age="полугоду"), reviewed=False),
 
           household("4",
                     member(1, person("Аксен", "Степанов"), CensusRole.HEAD, age=60),
@@ -884,7 +884,7 @@ census_krasnaya_dubrova = census_records(
                     member(5, person("Осип"), CensusRole.SON, ref_member=3, age=3),
                     member(6, person("Филип", "Полуехтов"), CensusRole.NEPHEW, age=40, comment="Полуехтов — отч. от Полуехт"),
                     member(7, person("Осип"), CensusRole.SON, ref_member=6, age=2),
-                    member(8, person("Григорей", "Артемьев"), CensusRole.BROTHER_IN_LAW, ref_member=6, age=30, comment="шурин Филипа")),
+                    member(8, person("Григорей", "Артемьев"), CensusRole.BROTHER_IN_LAW, ref_member=6, age=30, comment="шурин Филипа"), reviewed=False),
           ),
 
     *page("730",
@@ -893,7 +893,7 @@ census_krasnaya_dubrova = census_records(
                     member(2, person("Фрол"), CensusRole.SON, age=5),
                     member(3, person("Ермол", "Зотов"), CensusRole.COUSIN, age=50, comment="брат двоюродной"),
                     member(4, person("Емельян"), CensusRole.SON, ref_member=3, age="году"),
-                    member(5, person("Филип", "Максимов", status=SOLDIER_SON), CensusRole.NEPHEW, age=12)),
+                    member(5, person("Филип", "Максимов", status=SOLDIER_SON), CensusRole.NEPHEW, age=12), reviewed=False),
 
           household("6",
                     member(1, person("Иван", "Никитин"), CensusRole.HEAD, age=50, comment="Никитин сын"),
@@ -908,12 +908,12 @@ census_krasnaya_dubrova = census_records(
                     member(10, person("Селиверст"), CensusRole.SON, ref_member=7, age=2),
                     member(11, person("Кирила", "Сидоров"), CensusRole.UNCLE, age=57),
                     member(12, person("Иван", "Евсеев"), CensusRole.STEPSON, ref_member=11, age=20, comment="пасынок Кирилы"),
-                    member(13, person("Сидор", "Данилов"), CensusRole.LODGER, ref_member=11, age=9, comment="сирота Кирилы")),
+                    member(13, person("Сидор", "Данилов"), CensusRole.LODGER, ref_member=11, age=9, comment="сирота Кирилы"), reviewed=False),
 
           household("7",
                     member(1, person("Евтифей", "Данилов"), CensusRole.HEAD, age=53),
                     member(2, person("Иван"), CensusRole.SON, age=22),
-                    member(3, person("Абрам"), CensusRole.SON, age=15)),
+                    member(3, person("Абрам"), CensusRole.SON, age=15), reviewed=False),
 
           household("8",
                     member(1, person("Карп", "Савельев"), CensusRole.HEAD, age=50),
@@ -925,13 +925,13 @@ census_krasnaya_dubrova = census_records(
                     member(7, person("Трофим"), CensusRole.NEPHEW, age=18, comment="Трофимовы дети Фёдоровы"),
                     member(8, person("Микифор"), CensusRole.SON, ref_member=6, age="году"),
                     member(9, person("Корней"), CensusRole.SON, ref_member=7, age="10 недель"),
-                    member(10, person("Михайла", "Карпов"), CensusRole.NEPHEW, age=5)),
+                    member(10, person("Михайла", "Карпов"), CensusRole.NEPHEW, age=5), reviewed=False),
 
           household("9",
                     member(1, person("Лазар", "Савостьянов"), CensusRole.HEAD, age=62),
                     member(2, person("Алексей"), CensusRole.SON, age=20),
                     member(3, person("Кондратей", "Ильин"), CensusRole.SON_IN_LAW, age=25),
-                    member(4, person("Исай"), CensusRole.SON, ref_member=2, age="10 недель")),
+                    member(4, person("Исай"), CensusRole.SON, ref_member=2, age="10 недель"), reviewed=False),
 
           household("10",
                     member(1, person("Афанасей", "Игнатьев"), CensusRole.HEAD, age=45, comment="Игнатьев сын"),
@@ -940,14 +940,14 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Фёдор"), CensusRole.SON, ref_member=1, age=4),
                     member(5, person("Исай"), CensusRole.SON, ref_member=1, age=3),
                     member(6, person("Тимофей"), CensusRole.SON, ref_member=2, age=2),
-                    member(7, person("Харитон", "Семёнов"), CensusRole.FOSTER_SON, ref_member=2, age=15, comment="приёмыш Назара")),
+                    member(7, person("Харитон", "Семёнов"), CensusRole.FOSTER_SON, ref_member=2, age=15, comment="приёмыш Назара"), reviewed=False),
 
           household("11",
                     member(1, person("Симон", "Никифоров"), CensusRole.HEAD, age=49),
                     member(2, person("Пётр"), CensusRole.SON, age=23),
                     member(3, person("Степан"), CensusRole.SON, ref_member=2, age="полугоду"),
                     member(4, person("Дмитрей", "Иванов"), CensusRole.FOSTER_SON, age=17, comment="приёмыш"),
-                    member(5, person("Митрофан", "Васильев"), CensusRole.NEPHEW, age=40, comment="продолжение на стр. 730об")),
+                    member(5, person("Митрофан", "Васильев"), CensusRole.NEPHEW, age=40, comment="продолжение на стр. 730об"), reviewed=False),
           ),
 
     *page("730об",
@@ -963,7 +963,7 @@ census_krasnaya_dubrova = census_records(
                     member(9, person("Нефед"), CensusRole.SON, ref_member=6, age=2),
                     member(10, person("Макар", "Михайлов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 4/5, восстановлен по их "
-                                   "отчеству «Макаров»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Макаров»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("13",
                     member(1, person("Иван", "Еремеев"), CensusRole.HEAD, age=23),
@@ -973,7 +973,7 @@ census_krasnaya_dubrova = census_records(
                     member(5, person("Минай", "Козьмин"), CensusRole.COUSIN, age=53, comment="брат двоюродной"),
                     member(6, person("Фектист"), CensusRole.SON, ref_member=5, age=5),
                     member(7, person("Павел"), CensusRole.SON, ref_member=5, age=3),
-                    member(8, person("Филип", "Агафонов"), CensusRole.SON_IN_LAW, ref_member=5, age=15, comment="зять Миная")),
+                    member(8, person("Филип", "Агафонов"), CensusRole.SON_IN_LAW, ref_member=5, age=15, comment="зять Миная"), reviewed=False),
 
           household("14",
                     member(1, person("Родион", "Осипов"), CensusRole.HEAD, age=35, comment="Осипов сын"),
@@ -981,7 +981,7 @@ census_krasnaya_dubrova = census_records(
                     member(3, person("Яков", "Осипов"), CensusRole.BROTHER, age=25, comment="Осипов сын"),
                     member(4, person("Фадей"), CensusRole.SON, ref_member=1, age=3),
                     member(5, person("Гаврило"), CensusRole.SON, ref_member=2, age=7),
-                    member(6, person("Мирон"), CensusRole.SON, ref_member=2, age=3)),
+                    member(6, person("Мирон"), CensusRole.SON, ref_member=2, age=3), reviewed=False),
 
           household("15",
                     member(1, person("Тихон", "Осипов"), CensusRole.HEAD, age=28, comment="Осипов сын"),
@@ -989,7 +989,7 @@ census_krasnaya_dubrova = census_records(
                     member(3, person("Авдей"), CensusRole.SON, ref_member=1, age=11),
                     member(4, person("Игнатей"), CensusRole.SON, ref_member=1, age=10),
                     member(5, person("Устин"), CensusRole.SON, ref_member=1, age=3),
-                    member(6, person("Иван", "Петров", status=SOLDIER_SON), CensusRole.FOSTER_SON, age=10, comment="приёмыш")),
+                    member(6, person("Иван", "Петров", status=SOLDIER_SON), CensusRole.FOSTER_SON, age=10, comment="приёмыш"), reviewed=False),
 
           household("16",
                     member(1, person("Савостьян", "Фролов"), CensusRole.HEAD, age=37, comment="Фролов сын"),
@@ -1010,7 +1010,7 @@ census_krasnaya_dubrova = census_records(
                     member(16, person("Степан", "Фролов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 14/15, восстановлен по их "
                                    "отчеству «Степанов»; отчество дано по главе двора (племянники ⇒ брат главы, "
-                                   "как и члены 2–5)")),
+                                   "как и члены 2–5)"), reviewed=False),
           ),
 
     *page("731",
@@ -1019,7 +1019,7 @@ census_krasnaya_dubrova = census_records(
                     member(2, person("Иван"), CensusRole.SON, age=23),
                     member(3, person("Дмитрей", "Кузьмин"), CensusRole.SON_IN_LAW, age=20),
                     member(4, person("Иван"), CensusRole.SON, ref_member=2, age=2),
-                    member(5, person("Максим"), CensusRole.SON, ref_member=2, age="полугоду")),
+                    member(5, person("Максим"), CensusRole.SON, ref_member=2, age="полугоду"), reviewed=False),
 
           household("18",
                     member(1, person("Василей", "Корнеев"), CensusRole.HEAD, age=50),
@@ -1027,28 +1027,28 @@ census_krasnaya_dubrova = census_records(
                     member(3, person("Осип"), CensusRole.SON, age=5),
                     member(4, person("Тихон"), CensusRole.SON, age=3),
                     member(5, person("Борис"), CensusRole.SON, age="2 недель"),
-                    member(6, person("Афанасей", "Гаврилов"), CensusRole.SON_IN_LAW, age=20)),
+                    member(6, person("Афанасей", "Гаврилов"), CensusRole.SON_IN_LAW, age=20), reviewed=False),
 
           household("19",
                     member(1, person("Денис", "Аввакумов"), CensusRole.HEAD, age=70),
                     member(2, person("Яков"), CensusRole.SON, age=25),
                     member(3, person("Аверкий"), CensusRole.SON, age=13),
                     member(4, person("Евдоким"), CensusRole.SON, age=10),
-                    member(5, person("Тихон"), CensusRole.SON, ref_member=2, age="10 недель")),
+                    member(5, person("Тихон"), CensusRole.SON, ref_member=2, age="10 недель"), reviewed=False),
 
           household("20",
                     member(1, person("Ефим", "Иванов"), CensusRole.HEAD, age=65),
                     member(2, person("Лазор"), CensusRole.SON, age=22),
                     member(3, person("Кузьма"), CensusRole.SON, ref_member=2, age=10),
                     member(4, person("Пётр"), CensusRole.SON, ref_member=2, age=6),
-                    member(5, person("Леонтей", "Кирилов"), CensusRole.GRANDSON, age=10)),
+                    member(5, person("Леонтей", "Кирилов"), CensusRole.GRANDSON, age=10), reviewed=False),
 
           household("21",
                     member(1, person("Парамон", "Григорьев"), CensusRole.HEAD, age=50, comment="Григорьев сын"),
                     member(2, person("Карп", "Григорьев"), CensusRole.BROTHER, age=47, comment="Григорьев сын"),
                     member(3, person("Яков"), CensusRole.SON, ref_member=1, age=25),
                     member(4, person("Моисей"), CensusRole.SON, ref_member=1, age=12),
-                    member(5, person("Василей"), CensusRole.SON, ref_member=3, age="году")),
+                    member(5, person("Василей"), CensusRole.SON, ref_member=3, age="году"), reviewed=False),
 
           household("22",
                     member(1, person("Гаврило", "Аверкиев"), CensusRole.HEAD, age=45),
@@ -1063,26 +1063,26 @@ census_krasnaya_dubrova = census_records(
                     member(10, person("Лукьян"), CensusRole.BROTHER_IN_LAW, ref_member=8, age=10, comment="шурин Степана; Авдеев сын"),
                     member(11, person("Яков"), CensusRole.SON, ref_member=8, age=28, comment="Авдеев сын; продолжение на стр. 731об"),
                     member(12, person("Григорей"), CensusRole.SON, ref_member=8, age=20, comment="Авдеев сын"),
-                    member(13, person("Пётр"), CensusRole.SON, ref_member=8, age=18, comment="Авдеев сын")),
+                    member(13, person("Пётр"), CensusRole.SON, ref_member=8, age=18, comment="Авдеев сын"), reviewed=False),
           ),
 
     *page("731об",
           household("23",
                     member(1, person("Степан", "Иванов"), CensusRole.HEAD, age=30),
                     member(2, person("Трофим"), CensusRole.SON, age=15),
-                    member(3, person("Леонтей"), CensusRole.SON, age=30, comment="Продолжение — возраст нетипичен для сына; в тексте именно так")),
+                    member(3, person("Леонтей"), CensusRole.SON, age=30, comment="Продолжение — возраст нетипичен для сына; в тексте именно так"), reviewed=False),
 
           household("24",
-                    member(1, person("Фектист", "Фролов"), CensusRole.HEAD, age=28)),
+                    member(1, person("Фектист", "Фролов"), CensusRole.HEAD, age=28), reviewed=False),
 
           household("25",
                     member(1, person("Иван", "Никифоров"), CensusRole.HEAD, age=40),
                     member(2, person("Афанасей", "Осипов"), CensusRole.LODGER, age=70, comment="бобыль"),
                     member(3, person("Иван"), CensusRole.SON, ref_member=2, age=6),
-                    member(4, person("Игнатей"), CensusRole.SON, ref_member=2, age="10 недель")),
+                    member(4, person("Игнатей"), CensusRole.SON, ref_member=2, age="10 недель"), reviewed=False),
 
           household("26",
-                    member(1, person("Иван", "Лаврентьев"), CensusRole.HEAD, age=60)),
+                    member(1, person("Иван", "Лаврентьев"), CensusRole.HEAD, age=60), reviewed=False),
 
           household("27",
                     member(1, person("Данило", "Архипов"), CensusRole.HEAD, age=50),
@@ -1094,7 +1094,7 @@ census_krasnaya_dubrova = census_records(
                     member(7, person("Дементей"), CensusRole.SON, ref_member=5, age="полугоду"),
                     member(8, person("Агап", "Архипов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 5/6, восстановлен по их "
-                                   "отчеству «Агапов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Агапов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("28",
                     member(1, person("Полуехт", "Деев"), CensusRole.HEAD, age=60, comment="В тексте: Полуехт(!)"),
@@ -1109,20 +1109,20 @@ census_krasnaya_dubrova = census_records(
                     member(10, person("Родион", "Корнеев"), CensusRole.NEPHEW, age=70),
                     member(11, person("Тимофей"), CensusRole.SON, ref_member=10, age=20),
                     member(12, person("Михайло"), CensusRole.SON, ref_member=11, age=3),
-                    member(13, person("Фелимон", "Петров"), CensusRole.GRANDSON, ref_member=10, age=4)),
+                    member(13, person("Фелимон", "Петров"), CensusRole.GRANDSON, ref_member=10, age=4), reviewed=False),
 
           household("29",
                     member(1, person("Алексей", "Федоров"), CensusRole.HEAD, age=80),
                     member(2, person("Савелей"), CensusRole.SON, age=20),
                     member(3, person("Фома"), CensusRole.SON, age=16),
-                    member(4, person("Еким"), CensusRole.SON, age=10)),
+                    member(4, person("Еким"), CensusRole.SON, age=10), reviewed=False),
 
           household("30",
                     member(1, person("Матвей", "Игнатьев"), CensusRole.HEAD, age=45),
                     member(2, person("Степан"), CensusRole.SON, age=20),
                     member(3, person("Мокей"), CensusRole.SON, age=18),
                     member(4, person("Фёдор"), CensusRole.SON, age=15),
-                    member(5, person("Андрей"), CensusRole.SON, age=7)),
+                    member(5, person("Андрей"), CensusRole.SON, age=7), reviewed=False),
 
           household("31",
                     member(1, person("Осип", "Григорьев"), CensusRole.HEAD, age=70, comment="скорбен рукою и ногою от паралича"),
@@ -1131,7 +1131,7 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Дмитрей"), CensusRole.SON, ref_member=2, age=5),
                     member(5, person("Иван", "Кузьмин"), CensusRole.LODGER, age=50, comment="бобыль"),
                     member(6, person("Тарас"), CensusRole.SON, ref_member=5, age=18),
-                    member(7, person("Пахом"), CensusRole.SON, ref_member=5, comment="возраст продолжается на стр. 732")),
+                    member(7, person("Пахом"), CensusRole.SON, ref_member=5, comment="возраст продолжается на стр. 732"), reviewed=False),
           ),
 
     *page("732",
@@ -1144,7 +1144,7 @@ census_krasnaya_dubrova = census_records(
                     member(6, person("Егор"), CensusRole.SON, ref_member=2, age=16),
                     member(7, person("Терентей"), CensusRole.SON, ref_member=2, age=13),
                     member(8, person("Фёдор"), CensusRole.SON, ref_member=2, age=8),
-                    member(9, person("Елисей"), CensusRole.SON, ref_member=2, age=6)),
+                    member(9, person("Елисей"), CensusRole.SON, ref_member=2, age=6), reviewed=False),
 
           household("33",
                     member(1, person("Ананья", "Ульянов"), CensusRole.HEAD, age=65),
@@ -1156,7 +1156,7 @@ census_krasnaya_dubrova = census_records(
                     member(7, person("?"), CensusRole.SON, ref_member=5, age="году", comment="имя не указано в тексте"),
                     member(8, person("Роман", "Ульянов"), CensusRole.BROTHER, age="?", hidden=True,
                            comment="Отсутствует в переписи 1719; общий отец членов 5/6, восстановлен по их "
-                                   "отчеству «Романов»; отчество дано по главе двора (племянники ⇒ брат главы)")),
+                                   "отчеству «Романов»; отчество дано по главе двора (племянники ⇒ брат главы)"), reviewed=False),
 
           household("34",
                     member(1, person("Дмитрей", "Ларионов"), CensusRole.HEAD, age=83),
@@ -1166,22 +1166,22 @@ census_krasnaya_dubrova = census_records(
                     member(5, person("Матвей"), CensusRole.SON, ref_member=2, age=13),
                     member(6, person("Тимофей"), CensusRole.SON, ref_member=3, age=12),
                     member(7, person("Фаддей"), CensusRole.SON, ref_member=3, age="году"),
-                    member(8, person("Ларион"), CensusRole.SON, ref_member=4, age=3)),
+                    member(8, person("Ларион"), CensusRole.SON, ref_member=4, age=3), reviewed=False),
 
           household("35",
                     member(1, person("Манойло", "Ларионов"), CensusRole.HEAD, age=59),
-                    member(2, person("Максим"), CensusRole.SON, age=15)),
+                    member(2, person("Максим"), CensusRole.SON, age=15), reviewed=False),
 
           household("36",
                     member(1, person("Василей", "Иванов"), CensusRole.HEAD, age=30, comment="нищей"),
-                    member(2, person("Василей"), CensusRole.SON, age=10)),
+                    member(2, person("Василей"), CensusRole.SON, age=10), reviewed=False),
 
           household("37",
                     member(1, person("Максим", "Борисов"), CensusRole.HEAD, age=55),
                     member(2, person("Спиридон"), CensusRole.SON, age=14),
                     member(3, person("Филип"), CensusRole.SON, age=8),
                     member(4, person("Афанасей", "Панфилов"), CensusRole.NEPHEW, age=40),
-                    member(5, person("Еремей"), CensusRole.SON, ref_member=4, age=5)),
+                    member(5, person("Еремей"), CensusRole.SON, ref_member=4, age=5), reviewed=False),
 
           household("38",
                     member(1, person("Еремей", "Антипов"), CensusRole.HEAD, age=50, comment="Антипов сын"),
@@ -1190,11 +1190,11 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Алексей"), CensusRole.SON, ref_member=2, age=9),
                     member(5, person("Алексей"), CensusRole.SON, ref_member=3, age=8),
                     member(6, person("Фёдор"), CensusRole.SON, ref_member=3, age=6),
-                    member(7, person("Симон"), CensusRole.SON, ref_member=3, comment="возраст не указан в тексте")),
+                    member(7, person("Симон"), CensusRole.SON, ref_member=3, comment="возраст не указан в тексте"), reviewed=False),
 
           household("39",
                     member(1, person("Степан", "Степанов"), CensusRole.HEAD, age=45),
-                    member(2, person("Василей"), CensusRole.SON, age=8)),
+                    member(2, person("Василей"), CensusRole.SON, age=8), reviewed=False),
 
           household("40",
                     member(1, person("Василей", "Иванов"), CensusRole.HEAD, age=90),
@@ -1203,18 +1203,18 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Степан"), CensusRole.SON, age=24),
                     member(5, person("Савелей"), CensusRole.SON, ref_member=2, age=14),
                     member(6, person("Афанасей"), CensusRole.SON, ref_member=2, age=9),
-                    member(7, person("Леонтей"), CensusRole.SON, ref_member=2, age=4, comment="продолжение на стр. 732об")),
+                    member(7, person("Леонтей"), CensusRole.SON, ref_member=2, age=4, comment="продолжение на стр. 732об"), reviewed=False),
           ),
 
     *page("732об",
           household("41",
-                    member(1, person("Лаврентей", "Лукьянов"), CensusRole.HEAD, age=35, comment="брат двоюродной Василья Иванова")),
+                    member(1, person("Лаврентей", "Лукьянов"), CensusRole.HEAD, age=35, comment="брат двоюродной Василья Иванова"), reviewed=False),
 
           household("42",
                     member(1, person("Кондратей", "Фадеев"), CensusRole.HEAD, age=35),
                     member(2, person("Иван"), CensusRole.SON, age=12),
                     member(3, person("Василей"), CensusRole.SON, age=8),
-                    member(4, person("Антип"), CensusRole.SON, age=6)),
+                    member(4, person("Антип"), CensusRole.SON, age=6), reviewed=False),
 
           household("43",
                     member(1, person("Денис", "Алфёров"), CensusRole.HEAD, age=55),
@@ -1223,19 +1223,19 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Пётр"), CensusRole.SON, ref_member=3, age=25),
                     member(5, person("Денис"), CensusRole.SON, ref_member=3, age=20),
                     member(6, person("Дмитрей", "Купреянов"), CensusRole.STEPSON, ref_member=3, age=10, comment="пасынок Дмитрея Зотова"),
-                    member(7, person("Данило"), CensusRole.SON, ref_member=5, age="5 недель")),
+                    member(7, person("Данило"), CensusRole.SON, ref_member=5, age="5 недель"), reviewed=False),
 
           household("44",
                     member(1, person("Филип", "Арсенов"), CensusRole.HEAD, age=45),
                     member(2, person("Антон"), CensusRole.SON, age=20),
                     member(3, person("Семион"), CensusRole.SON, age=3),
                     member(4, person("Лаврентей"), CensusRole.SON, age="полугоду"),
-                    member(5, person("Кузьма", "Захаров"), CensusRole.BROTHER_IN_LAW, age=28)),
+                    member(5, person("Кузьма", "Захаров"), CensusRole.BROTHER_IN_LAW, age=28), reviewed=False),
 
           household("45",
                     member(1, person("Степан", "Петров"), CensusRole.HEAD, age=50),
                     member(2, person("Кан?"), CensusRole.SON, age=20, comment="В тексте: Кан(?) — имя неразборчиво"),
-                    member(3, person("Анисим"), CensusRole.SON, age=8)),
+                    member(3, person("Анисим"), CensusRole.SON, age=8), reviewed=False),
 
           household("46",
                     member(1, person("Купреян", "Степанов"), CensusRole.HEAD, age=75),
@@ -1245,7 +1245,7 @@ census_krasnaya_dubrova = census_records(
                     member(5, person("Тарас"), CensusRole.SON, ref_member=2, age="году"),
                     member(6, person("Тимофей"), CensusRole.SON, ref_member=3, age=2),
                     member(7, person("Павел", "Фетистов"), CensusRole.NEPHEW, age=35),
-                    member(8, person("Кирило", "Семионов"), CensusRole.FOSTER_SON, ref_member=7, age=15, comment="приёмыш Павла")),
+                    member(8, person("Кирило", "Семионов"), CensusRole.FOSTER_SON, ref_member=7, age=15, comment="приёмыш Павла"), reviewed=False),
 
           household("47",
                     member(1, person("Осип", "Корнеев"), CensusRole.HEAD, age=45),
@@ -1254,18 +1254,18 @@ census_krasnaya_dubrova = census_records(
                     member(4, person("Михайло"), CensusRole.SON, ref_member=1, age="8 недель"),
                     member(5, person("Клемен", "Иванов"), CensusRole.COUSIN, age=30, comment="брат двоюродной"),
                     member(6, person("Евдоким", "Трофимов"), CensusRole.NEPHEW, ref_member=5, age=23),
-                    member(7, person("Дмитрей", "Васильев"), CensusRole.NEPHEW, ref_member=5, age=4)),
+                    member(7, person("Дмитрей", "Васильев"), CensusRole.NEPHEW, ref_member=5, age=4), reviewed=False),
 
           household("48",
                     member(1, person("Кирило", "Иванов"), CensusRole.HEAD, age=45),
                     member(2, person("Селиван"), CensusRole.SON, age=8),
                     member(3, person("Иван"), CensusRole.SON, age=7),
                     member(4, person("Василей"), CensusRole.SON, age=6),
-                    member(5, person("Дементей"), CensusRole.SON, age="полугоду")),
+                    member(5, person("Дементей"), CensusRole.SON, age="полугоду"), reviewed=False),
           ),
-          # д.4083 bundles 5 settlements in one year; disambiguate this
-          # settlement's census res_names/filename so they don't collide with
-          # Кириллово's same-numbered families (Terraform needs unique names).
+          # ai: д.4083 bundles 5 settlements in one year; disambiguate this
+          # ai: settlement's census res_names/filename so they don't collide with
+          # ai: Кириллово's same-numbered families (Terraform needs unique names).
           archive_suffix="krasnaya-dubrova", suffix_in_res_names=True,
           )
 
@@ -1274,47 +1274,47 @@ census_syademka = census_records(
     1719,
     *page("733",
           household("1",
-                    member(1, person("Семион", "Федулов"), CensusRole.HEAD, age=48)),
+                    member(1, person("Семион", "Федулов"), CensusRole.HEAD, age=48), reviewed=False),
 
           household("2",
                     member(1, person("Кондратей", "Алексеев"), CensusRole.HEAD, age=40),
-                    member(2, person("Акинфей"), CensusRole.SON, age=12)),
+                    member(2, person("Акинфей"), CensusRole.SON, age=12), reviewed=False),
 
           household("3",
                     member(1, person("Григорей", "Ефимов"), CensusRole.HEAD, age=45),
                     member(2, person("Тихон"), CensusRole.SON, age=10),
-                    member(3, person("Григорей"), CensusRole.SON, age=3)),
+                    member(3, person("Григорей"), CensusRole.SON, age=3), reviewed=False),
 
           household("4",
                     member(1, person("Леонтей", "Селиверстов"), CensusRole.HEAD, age=45),
                     member(2, person("Анисим"), CensusRole.SON, age=10),
-                    member(3, person("Борис"), CensusRole.SON, age=3)),
+                    member(3, person("Борис"), CensusRole.SON, age=3), reviewed=False),
 
           household("5",
                     member(1, person("Харитон", "Григорьев"), CensusRole.HEAD, age=83),
                     member(2, person("Максим"), CensusRole.SON, age=40),
                     member(3, person("Минай"), CensusRole.SON, age=38),
                     member(4, person("Симон", "Тарасов"), CensusRole.NEPHEW, age=45),
-                    member(5, person("Микита"), CensusRole.SON, ref_member=4, age="году")),
+                    member(5, person("Микита"), CensusRole.SON, ref_member=4, age="году"), reviewed=False),
 
           household("6",
                     member(1, person("Савелей", "Филипов"), CensusRole.HEAD, age=83, comment="слеп"),
                     member(2, person("Кузьма"), CensusRole.SON, age=60),
                     member(3, person("Иван", "Леонтьев"), CensusRole.COUSIN, age=40, comment="брат двоюродной"),
-                    member(4, person("Микита"), CensusRole.SON, ref_member=3, age=5)),
+                    member(4, person("Микита"), CensusRole.SON, ref_member=3, age=5), reviewed=False),
 
           household("7",
                     member(1, person("Сергей", "Парфенов"), CensusRole.HEAD, age=83),
                     member(2, person("Давыд"), CensusRole.SON, age=40),
                     member(3, person("Лаврентей"), CensusRole.SON, age=25),
-                    member(4, person("Пётр"), CensusRole.SON, ref_member=2, age=8)),
+                    member(4, person("Пётр"), CensusRole.SON, ref_member=2, age=8), reviewed=False),
 
           household("8",
                     member(1, person("Михайло", "Иванов"), CensusRole.HEAD, age=80),
                     member(2, person("Фока"), CensusRole.SON, age=27),
                     member(3, person("Василей"), CensusRole.SON, age=15),
                     member(4, person("Козьма"), CensusRole.SON, age=14),
-                    member(5, person("Иван"), CensusRole.SON, ref_member=3, age="году")),
+                    member(5, person("Иван"), CensusRole.SON, ref_member=3, age="году"), reviewed=False),
 
           household("9",
                     member(1, person("Афанасей", "Фомин"), CensusRole.HEAD, age=83),
@@ -1323,7 +1323,7 @@ census_syademka = census_records(
                     member(4, person("Иван"), CensusRole.SON, age=25),
                     member(5, person("Иван"), CensusRole.SON, ref_member=3, age=7, comment="у Василя — ошибка имени в тексте"),
                     member(6, person("Агафон"), CensusRole.SON, ref_member=3, age="году"),
-                    member(7, person("Иван"), CensusRole.SON, ref_member=4, age="году")),
+                    member(7, person("Иван"), CensusRole.SON, ref_member=4, age="году"), reviewed=False),
 
           household("10",
                     member(1, person("Филип", "Федотов"), CensusRole.HEAD, age=53),
@@ -1335,7 +1335,7 @@ census_syademka = census_records(
                     member(7, person("Кирило", "Анофриев"), CensusRole.COUSIN, age=40, comment="Анофриев сын"),
                     member(8, person("Яков", "Анофриев"), CensusRole.COUSIN, age=20, comment="Анофриев сын"),
                     member(9, person("Сидор"), CensusRole.SON, ref_member=7, age="полугоду"),
-                    member(10, person("Афанасей"), CensusRole.SON, ref_member=8, age=3)),
+                    member(10, person("Афанасей"), CensusRole.SON, ref_member=8, age=3), reviewed=False),
 
           household("11",
                     member(1, person("Ефим", "Давыдов"), CensusRole.HEAD, age=45, comment="Давыдов сын"),
@@ -1343,15 +1343,15 @@ census_syademka = census_records(
                     member(3, person("Евстратей"), CensusRole.SON, ref_member=1, age=14),
                     member(4, person("Емельян"), CensusRole.SON, ref_member=1, age="полугоду"),
                     member(5, person("Архип"), CensusRole.STEPSON, ref_member=2, age=16, comment="Мартынов сын"),
-                    member(6, person("Филип"), CensusRole.STEPSON, ref_member=2, age=12, comment="Мартынов сын")),
+                    member(6, person("Филип"), CensusRole.STEPSON, ref_member=2, age=12, comment="Мартынов сын"), reviewed=False),
 
           household("12",
                     member(1, person("Терентей", "Павлов"), CensusRole.HEAD, age=49),
-                    member(2, person("Леонтей"), CensusRole.SON, age="5 недель")),
+                    member(2, person("Леонтей"), CensusRole.SON, age="5 недель"), reviewed=False),
 
           household("13",
                     member(1, person("Иван", "Васильев"), CensusRole.HEAD, age=50),
-                    member(2, person("Микифор", "Петров"), CensusRole.NEPHEW, age=20, comment="продолжение на стр. 733об")),
+                    member(2, person("Микифор", "Петров"), CensusRole.NEPHEW, age=20, comment="продолжение на стр. 733об"), reviewed=False),
           ),
 
     *page("733об",
@@ -1367,33 +1367,33 @@ census_syademka = census_records(
                     member(9, person("Семён"), CensusRole.SON, ref_member=8, age=45),
                     member(10, person("Леонтей"), CensusRole.SON, ref_member=8, age=39),
                     member(11, person("Иван"), CensusRole.SON, ref_member=10, age=11),
-                    member(12, person("Илья", "Микулин"), CensusRole.SON_IN_LAW, ref_member=9, age=25)),
+                    member(12, person("Илья", "Микулин"), CensusRole.SON_IN_LAW, ref_member=9, age=25), reviewed=False),
 
           household("15",
                     member(1, person("Иван", "Филатов"), CensusRole.HEAD, age=50),
-                    member(2, person("Степан"), CensusRole.SON, age=20, comment="хром")),
+                    member(2, person("Степан"), CensusRole.SON, age=20, comment="хром"), reviewed=False),
 
           household("16",
                     member(1, person("Лазор", "Аникеев"), CensusRole.HEAD, age=83),
                     member(2, person("Антон"), CensusRole.SON, age=40),
                     member(3, person("Савелей"), CensusRole.SON, age=28),
-                    member(4, person("Василей"), CensusRole.SON, ref_member=2, age=10)),
+                    member(4, person("Василей"), CensusRole.SON, ref_member=2, age=10), reviewed=False),
 
           household("17",
                     member(1, person("Игнатей", "Аникеев"), CensusRole.HEAD, age=80, comment="скорбен параличем"),
                     member(2, person("Степан", "Ерофеев"), CensusRole.SON, age=43, comment="Ерофеев сын"),
                     member(3, person("Марко", "Ерофеев"), CensusRole.SON, age=35, comment="Ерофеев сын"),
-                    member(4, person("Тит", "Ефимов"), CensusRole.SON_IN_LAW, ref_member=3, age=15)),
+                    member(4, person("Тит", "Ефимов"), CensusRole.SON_IN_LAW, ref_member=3, age=15), reviewed=False),
 
           household("18",
                     member(1, person("Авдей", "Тарасов"), CensusRole.HEAD, age=60),
                     member(2, person("Иван"), CensusRole.SON, age=25),
                     member(3, person("Мелентей"), CensusRole.SON, age=15),
-                    member(4, person("Терентей"), CensusRole.SON, age=10)),
+                    member(4, person("Терентей"), CensusRole.SON, age=10), reviewed=False),
 
           household("19",
                     member(1, person("Дмитрей", "Яковлев"), CensusRole.HEAD, age=33),
-                    member(2, person("Ермол", "Тихонов"), CensusRole.FOSTER_SON, age=20, comment="приёмыш")),
+                    member(2, person("Ермол", "Тихонов"), CensusRole.FOSTER_SON, age=20, comment="приёмыш"), reviewed=False),
 
           household("20",
                     member(1, person("Филат", "Васильев"), CensusRole.HEAD, age=63),
@@ -1405,7 +1405,7 @@ census_syademka = census_records(
                     member(7, person("Сысой"), CensusRole.SON, ref_member=3, age="полугоду"),
                     member(8, person("Иван", "Герасимов"), CensusRole.NEPHEW, age=35),
                     member(9, person("Селиван"), CensusRole.SON, ref_member=8, age=3),
-                    member(10, person("Фёдор"), CensusRole.SON, ref_member=8, age="полугоду")),
+                    member(10, person("Фёдор"), CensusRole.SON, ref_member=8, age="полугоду"), reviewed=False),
 
           household("21",
                     member(1, person("Прокофий", "Перфилов"), CensusRole.HEAD, age=50),
@@ -1413,7 +1413,7 @@ census_syademka = census_records(
                     member(3, person("Александр"), CensusRole.SON, age=8),
                     member(4, person("Дементей"), CensusRole.SON, age="полугоду"),
                     member(5, person("Пётр", "Федотов"), CensusRole.UNCLE, age=80),
-                    member(6, person("Прокофей"), CensusRole.SON, ref_member=5, age=25)),
+                    member(6, person("Прокофей"), CensusRole.SON, ref_member=5, age=25), reviewed=False),
           ),
 
     *page("734",
@@ -1427,7 +1427,7 @@ census_syademka = census_records(
                     member(7, person("Козьма"), CensusRole.SON, ref_member=4, age=10),
                     member(8, person("Антон"), CensusRole.SON, ref_member=4, age=5),
                     member(9, person("Логин"), CensusRole.SON, ref_member=4, age=2),
-                    member(10, person("Иван"), CensusRole.SON, ref_member=5, age=3)),
+                    member(10, person("Иван"), CensusRole.SON, ref_member=5, age=3), reviewed=False),
 
           household("23",
                     member(1, person("Макар", "Петров"), CensusRole.HEAD, age=53),
@@ -1435,18 +1435,18 @@ census_syademka = census_records(
                     member(3, person("Иван"), CensusRole.SON, age=15),
                     member(4, person("Пётр"), CensusRole.SON, age=10),
                     member(5, person("Иван"), CensusRole.GRANDSON, age=3, comment="внучатый солдатский сын"),
-                    member(6, person("Дмитрей"), CensusRole.GRANDSON, age="году", comment="внучатый солдатский сын")),
+                    member(6, person("Дмитрей"), CensusRole.GRANDSON, age="году", comment="внучатый солдатский сын"), reviewed=False),
 
           household("24",
                     member(1, person("Фома", "Васильев"), CensusRole.HEAD, age=28),
                     member(2, person("Савелей"), CensusRole.SON, age=7),
-                    member(3, person("Иван", "Лукьянов"), CensusRole.STEPSON, age=8, comment="пасынок")),
+                    member(3, person("Иван", "Лукьянов"), CensusRole.STEPSON, age=8, comment="пасынок"), reviewed=False),
 
           household("25",
                     member(1, person("Иван", "Дмитриев"), CensusRole.HEAD, age=45),
                     member(2, person("Иван", "Фадеев"), CensusRole.STEPSON, age=8, comment="Фадеев сын"),
                     member(3, person("Тит", "Фадеев"), CensusRole.STEPSON, age=5, comment="Фадеев сын"),
-                    member(4, person("Матвей", "Фадеев"), CensusRole.STEPSON, age=2, comment="Фадеев сын")),
+                    member(4, person("Матвей", "Фадеев"), CensusRole.STEPSON, age=2, comment="Фадеев сын"), reviewed=False),
 
           household("26",
                     member(1, person("Игнат", "Ларионов"), CensusRole.HEAD, age=52),
@@ -1455,7 +1455,7 @@ census_syademka = census_records(
                     member(4, person("Герасим"), CensusRole.SON, age=15),
                     member(5, person("Лев"), CensusRole.SON, ref_member=2, age="году"),
                     member(6, person("Лукьян"), CensusRole.SON, ref_member=3, age=5),
-                    member(7, person("Авдей"), CensusRole.SON, ref_member=3, age="полугоду")),
+                    member(7, person("Авдей"), CensusRole.SON, ref_member=3, age="полугоду"), reviewed=False),
 
           household("27",
                     member(1, person("Григорей", "Васильев"), CensusRole.HEAD, age=70, comment="дядя Игната Ларионова"),
@@ -1470,7 +1470,7 @@ census_syademka = census_records(
                     member(10, person("Кондратей", "Деев"), CensusRole.COUSIN, age=40, comment="брат двоюродной"),
                     member(11, person("Пётр"), CensusRole.SON, ref_member=10, age=6),
                     member(12, person("Прокофей", "Антонов"), CensusRole.SON_IN_LAW, ref_member=10, age=22, comment="зять Кондратея"),
-                    member(13, person("Алексей"), CensusRole.SON, ref_member=12, age=2)),
+                    member(13, person("Алексей"), CensusRole.SON, ref_member=12, age=2), reviewed=False),
 
           household("28",
                     member(1, person("Иван", "Яковлев"), CensusRole.HEAD, age=45),
@@ -1479,7 +1479,7 @@ census_syademka = census_records(
                     member(4, person("Тимофей", "Селиванов"), CensusRole.UNCLE, age=59),
                     member(5, person("Трифон"), CensusRole.SON, ref_member=4, age=10),
                     member(6, person("Гаврило"), CensusRole.SON, ref_member=4, age=8),
-                    member(7, person("Никита"), CensusRole.SON, ref_member=4, age="году")),
+                    member(7, person("Никита"), CensusRole.SON, ref_member=4, age="году"), reviewed=False),
           ),
 
     *page("734об",
@@ -1487,7 +1487,7 @@ census_syademka = census_records(
                     member(1, person("Симон", "Нестеров"), CensusRole.HEAD, age=55),
                     member(2, person("Захар"), CensusRole.SON, age=7),
                     member(3, person("Фёдор", "Иванов"), CensusRole.NEPHEW, age=30),
-                    member(4, person("Данило", "Васильев"), CensusRole.BROTHER_IN_LAW, ref_member=3, age=11, comment="шурин Фёдора")),
+                    member(4, person("Данило", "Васильев"), CensusRole.BROTHER_IN_LAW, ref_member=3, age=11, comment="шурин Фёдора"), reviewed=False),
           ),
           archive_suffix="syademka", suffix_in_res_names=True,
           )
@@ -1501,7 +1501,7 @@ census_polyana = census_records(
                     member(2, person("Леонтей"), CensusRole.SON, age=25),
                     member(3, person("Мартын"), CensusRole.SON, age=30),
                     member(4, person("Осип"), CensusRole.SON, age=10),
-                    member(5, person("Михайло"), CensusRole.SON, ref_member=2, age="году")),
+                    member(5, person("Михайло"), CensusRole.SON, ref_member=2, age="году"), reviewed=False),
 
           household("2",
                     member(1, person("Михей", "Васильев"), CensusRole.HEAD, age=70),
@@ -1512,7 +1512,7 @@ census_polyana = census_records(
                     member(6, person("Филип"), CensusRole.SON, ref_member=3, age=3),
                     member(7, person("Григорей"), CensusRole.SON, ref_member=3, age="полугоду"),
                     member(8, person("Яков"), CensusRole.SON, ref_member=4, age=3),
-                    member(9, person("Дмитрей"), CensusRole.SON, ref_member=4, age="полугоду")),
+                    member(9, person("Дмитрей"), CensusRole.SON, ref_member=4, age="полугоду"), reviewed=False),
 
           household("3",
                     member(1, person("Евтифей", "Фокин"), CensusRole.HEAD, age=35, comment="Фокин сын"),
@@ -1523,7 +1523,7 @@ census_polyana = census_records(
                     member(6, person("Артемей"), CensusRole.SON, ref_member=5, age=8),
                     member(7, person("Лукьян"), CensusRole.SON, ref_member=5, age="году"),
                     member(8, person("Евсевей", "Корнеев"), CensusRole.SON_IN_LAW, ref_member=2, comment="зять Федота; возраст не указан"),
-                    member(9, person("Еким"), CensusRole.SON, ref_member=8, age="полугоду")),
+                    member(9, person("Еким"), CensusRole.SON, ref_member=8, age="полугоду"), reviewed=False),
 
           household("4",
                     member(1, person("Фома", "Иванов"), CensusRole.HEAD, age=80, comment="полоумен"),
@@ -1532,7 +1532,7 @@ census_polyana = census_records(
                     member(4, person("Роман"), CensusRole.GRANDSON, age=18, comment="Евсевьевы дети; Евсевей не указан явно"),
                     member(5, person("Родион"), CensusRole.GRANDSON, age=10, comment="Евсевьевы дети; Евсевей не указан явно"),
                     member(6, person("Марко"), CensusRole.GRANDSON, age=20, comment="Осиповы дети внучата"),
-                    member(7, person("Исай"), CensusRole.GRANDSON, age=15, comment="Осиповы дети внучата")),
+                    member(7, person("Исай"), CensusRole.GRANDSON, age=15, comment="Осиповы дети внучата"), reviewed=False),
 
           household("5",
                     member(1, person("Логин", "Дементьев"), CensusRole.HEAD, age=50),
@@ -1540,13 +1540,13 @@ census_polyana = census_records(
                     member(3, person("Григорей"), CensusRole.SON, age=20),
                     member(4, person("Михей"), CensusRole.SON, age=18),
                     member(5, person("Макей"), CensusRole.SON, age=15),
-                    member(6, person("Антон"), CensusRole.SON, ref_member=2, age=2)),
+                    member(6, person("Антон"), CensusRole.SON, ref_member=2, age=2), reviewed=False),
 
           household("6",
                     member(1, person("Леонтей", "Зотов"), CensusRole.HEAD, age=40),
                     member(2, person("Игнатей"), CensusRole.SON, age=4),
                     member(3, person("Никита"), CensusRole.SON, age="полугоду"),
-                    member(4, person("Василей", "Елисеев"), CensusRole.LODGER, age=55, comment="нищей, слеп")),
+                    member(4, person("Василей", "Елисеев"), CensusRole.LODGER, age=55, comment="нищей, слеп"), reviewed=False),
 
           household("7",
                     member(1, person("Степан", "Кондратьев"), CensusRole.HEAD, age=30),
@@ -1555,24 +1555,24 @@ census_polyana = census_records(
                     member(4, person("Кузьма", "Макаров"), CensusRole.COUSIN, age=20, comment="Макаров сын"),
                     member(5, person("Василей", "Макаров"), CensusRole.COUSIN, age=2, comment="Макаров сын"),
                     member(6, person("Григорей"), CensusRole.SON, ref_member=1, age=6),
-                    member(7, person("Леонтей"), CensusRole.SON, ref_member=1, age=4)),
+                    member(7, person("Леонтей"), CensusRole.SON, ref_member=1, age=4), reviewed=False),
 
           household("8",
                     member(1, person("Анисим", "Артемьев"), CensusRole.HEAD, age=40),
                     member(2, person("Андрей"), CensusRole.SON, age=13),
                     member(3, person("Сидор"), CensusRole.SON, age=3),
                     member(4, person("Иван", "Лазорев"), CensusRole.COUSIN, age=30, comment="брат двоюродной"),
-                    member(5, person("Микифор"), CensusRole.SON, ref_member=4, age="полугоду")),
+                    member(5, person("Микифор"), CensusRole.SON, ref_member=4, age="полугоду"), reviewed=False),
 
           household("9",
                     member(1, person("Ларион", "Калинин"), CensusRole.HEAD, age=50),
                     member(2, person("Тимофей"), CensusRole.SON, age=13),
-                    member(3, person("Тит"), CensusRole.SON, age=11)),
+                    member(3, person("Тит"), CensusRole.SON, age=11), reviewed=False),
 
           household("10",
                     member(1, person("Алексей", "Иванов"), CensusRole.HEAD, age=45),
                     member(2, person("Козьма"), CensusRole.SON, age=15),
-                    member(3, person("Евдоким"), CensusRole.SON, age=10)),
+                    member(3, person("Евдоким"), CensusRole.SON, age=10), reviewed=False),
 
           household("11",
                     member(1, person("Григорей", "Григорьев"), CensusRole.HEAD, age=40),
@@ -1586,26 +1586,26 @@ census_polyana = census_records(
                     member(9, person("Осип"), CensusRole.SON, ref_member=6, age=3),
                     member(10, person("Абрам", "Родионов"), CensusRole.UNCLE, age=50),
                     member(11, person("Герасим"), CensusRole.SON, ref_member=10, age=23),
-                    member(12, person("Сидор"), CensusRole.SON, ref_member=10, age=13)),
+                    member(12, person("Сидор"), CensusRole.SON, ref_member=10, age=13), reviewed=False),
 
           household("12",
                     member(1, person("Максим", "Федотов"), CensusRole.HEAD, age=55),
                     member(2, person("Тихон"), CensusRole.SON, age=20, comment="глух и нем"),
                     member(3, person("Григорей"), CensusRole.SON, age=8),
-                    member(4, person("Никифор", "Прокофьев"), CensusRole.SON_IN_LAW, age=27)),
+                    member(4, person("Никифор", "Прокофьев"), CensusRole.SON_IN_LAW, age=27), reviewed=False),
 
           household("13",
                     member(1, person("Евдоким", "Васильев"), CensusRole.HEAD, age=60),
                     member(2, person("Микита"), CensusRole.SON, age=10),
                     member(3, person("Иван"), CensusRole.SON, age=8),
-                    member(4, person("Селиван", "Иванов"), CensusRole.NEPHEW, age=30)),
+                    member(4, person("Селиван", "Иванов"), CensusRole.NEPHEW, age=30), reviewed=False),
 
           household("14",
                     member(1, person("Иван", "Федотов"), CensusRole.HEAD, age=45),
                     member(2, person("Игнатей"), CensusRole.SON, age=17),
                     member(3, person("Лаврентей"), CensusRole.SON, age=8),
                     member(4, person("Кузьма"), CensusRole.SON, age=5),
-                    member(5, person("Дмитрей"), CensusRole.SON, age="году")),
+                    member(5, person("Дмитрей"), CensusRole.SON, age="году"), reviewed=False),
 
           household("15",
                     member(1, person("Тит", "Васильев"), CensusRole.HEAD, age=55),
@@ -1613,13 +1613,13 @@ census_polyana = census_records(
                     member(3, person("Федот"), CensusRole.SON, age=8),
                     member(4, person("Микифор", "Яковлев"), CensusRole.STEPSON, age=20, comment="пасынок"),
                     member(5, person("Савостьян"), CensusRole.SON, ref_member=4, age="недели"),
-                    member(6, person("Макар", "Максимов"), CensusRole.NEPHEW, age=33)),
+                    member(6, person("Макар", "Максимов"), CensusRole.NEPHEW, age=33), reviewed=False),
 
           household("16",
                     member(1, person("Алексей", "Яковлев"), CensusRole.HEAD, age=35),
                     member(2, person("Осип"), CensusRole.SON, age=7, comment="продолжение со стр. 735об"),
                     member(3, person("Иван", "Васильев"), CensusRole.UNCLE, age=55),
-                    member(4, person("Антон"), CensusRole.SON, ref_member=3, age=2)),
+                    member(4, person("Антон"), CensusRole.SON, ref_member=3, age=2), reviewed=False),
           ),
           archive_suffix="polyana", suffix_in_res_names=True,
           )
@@ -1633,7 +1633,7 @@ census_vysha = census_records(
                     member(2, person("Иван"), CensusRole.SON, age=17),
                     member(3, person("Андрей"), CensusRole.SON, age=10),
                     member(4, person("Василей", "Иванов"), CensusRole.NEPHEW, age=30),
-                    member(5, person("Родион"), CensusRole.SON, ref_member=4, age="полугоду")),
+                    member(5, person("Родион"), CensusRole.SON, ref_member=4, age="полугоду"), reviewed=False),
           ),
           archive_suffix="vysha", suffix_in_res_names=True,
           )

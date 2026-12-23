@@ -26,7 +26,7 @@ kirillovo_marriages_1858 = marriage_records(
                 witness3=person("Петр", "Акимов", last_name_orig="Мальчиков"),
                 witness4=person("Гавриил", "Елисеев", last_name_orig="Сапронов"),
                 groom_age=19,
-                comment="возраст невесты ?",
+                comment="возраст невесты ?", reviewed=False,
             ),
             marriage(
                 20,
@@ -40,7 +40,7 @@ kirillovo_marriages_1858 = marriage_records(
                 witness3=person("Казьма", "Андриянов", last_name_orig="Мальчиков"),
                 witness4=person("Леонтий", "Петров", last_name_orig="Сапронов"),
                 groom_age=18,
-                comment="возраст невесты ?",
+                comment="возраст невесты ?", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -58,7 +58,7 @@ kirillovo_marriages_1858 = marriage_records(
                 witness3=person("Яков", "Трофимов", last_name_orig="Кузин", comment="В МК: Кузин?"),
                 witness4=person("Андрей", "Ильин", last_name_orig="Позняков"),
                 groom_age=19,
-                comment="возраст невесты ?",
+                comment="возраст невесты ?", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -74,15 +74,15 @@ kirillovo_marriages_1858 = marriage_records(
                 witness1=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
                 witness2=person("Марк", "Алексеев", last_name_orig="Абашев"),
                 witness3=person("Василий", "Степанов", last_name_orig="Кашелев", comment="В МК: Кашелев?"),
-                witness4=person("Даниил", "Алексеев", last_name_orig="Шишинов"),
+                witness4=person("Даниил", "Алексеев", last_name_orig="Шишинов"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы. Возраст невест — в корешке, не виден.
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1858 (ЦГАРМ 57-6-421)», pk 1308; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы. Возраст невест — в корешке, не виден.
     *page("?",
           *marriage_month(Month.JANUARY,
-                          # поручитель по невесте «Ѳеодоръ Ивановъ Хрипуновъ» — Янин? (Ѳеодор Иванович среди Яниных не известен)
+                          # ai: поручитель по невесте «Ѳеодоръ Ивановъ Хрипуновъ» — Янин? (Ѳеодор Иванович среди Яниных не известен)
                           marriage(5, 19,
                                    groom=person("Пимонъ", "Пимоновъ", "Бубенчиковъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Матрена", "Моисеева", "Познякова", comment="«Моисея Степанова Познякова дочь»"),
@@ -94,7 +94,7 @@ kirillovo_marriages_1858 = marriage_records(
                                    priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                                    comment="кадр 44 альбома",
                                    reviewed=False),
-                          # невеста — Ксения, дочь Карпа Антоновича Янина («Хрипуновъ»); поручитель — её дядя Ѳедор Антонович
+                          # ai: невеста — Ксения, дочь Карпа Антоновича Янина («Хрипуновъ»); поручитель — её дядя Ѳедор Антонович
                           marriage(7, 22,
                                    groom=person("Андрей", "Никифоровъ", "Бѣловъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Ксенія", "Карпова", "Хрипунова", comment="«Карпа Антонова Хрипунова дочь»; она же: Ксения Карповна Янина"),

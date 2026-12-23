@@ -4,11 +4,11 @@ from verso.ru.dsl.statuses import (DEACON, ECON_PEASANT_FEMALE, ECON_PEASANT_MAI
                                    ECON_PEASANT_MALE, GOSUDARSTVENNYJ_PEASANT_FEMALE,
                                    GOSUDARSTVENNYJ_PEASANT_MALE, HIEREUS, WIDOW)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1878 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Record 18: Иван Семенов Мальчиков is witness (поручитель).
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1878 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Record 18: Иван Семенов Мальчиков is witness (поручитель).
 
 kirillovo_marriages_1878 = marriage_records(
     "ГАПО",
@@ -20,7 +20,7 @@ kirillovo_marriages_1878 = marriage_records(
     1878,
     *marriage_month(
         Month.NOVEMBER,
-        # сверено по скану 05.10.2026 (альбом «1878 (ГАПО 182-5-734)», pk 1261, л. 64об): совпадает
+        # ai: сверено по скану 05.10.2026 (альбом «1878 (ГАПО 182-5-734)», pk 1261, л. 64об): совпадает
         marriage(
             18,
             6,
@@ -33,16 +33,16 @@ kirillovo_marriages_1878 = marriage_records(
             witness3=person("Иван", "Иванов", last_name_orig="Богачев"),
             witness4=person("Андрей", "Герасимов", last_name_orig="Шитиков"),
             groom_age=18,
-            bride_age=20,
+            bride_age=20, reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (05.10.2026) по скану (альбом «1878 (ГАПО 182-5-734)», pk 1261) — записи первой
-    # волны, которых не было в импорте. Ч. 2 — лл. 59об–68об, 30 браков, прочитана целиком. Книга пишет
-    # «государственный крестьянинъ» (умолчания файла остались от импорта — статусы записаны у каждого). Венчал
-    # настоятель, священник Василий Иоаннов Ремезов, с псаломщиком диаконом Матфеем Рождественским и и.д. псаломщиков
-    # Герасимом Григорьевым Богословским и Николаем Трофимовым Леонтовым.
+    # ai: Дописано при сплошном проходе (05.10.2026) по скану (альбом «1878 (ГАПО 182-5-734)», pk 1261) — записи первой
+    # ai: волны, которых не было в импорте. Ч. 2 — лл. 59об–68об, 30 браков, прочитана целиком. Книга пишет
+    # ai: «государственный крестьянинъ» (умолчания файла остались от импорта — статусы записаны у каждого). Венчал
+    # ai: настоятель, священник Василий Иоаннов Ремезов, с псаломщиком диаконом Матфеем Рождественским и и.д. псаломщиков
+    # ai: Герасимом Григорьевым Богословским и Николаем Трофимовым Леонтовым.
     *marriage_month(Month.FEBRUARY,
-                    # поручитель по невесте — Самсон Наумович Янин
+                    # ai: поручитель по невесте — Самсон Наумович Янин
                     marriage(8, 12,
                              groom=person("Иванъ", "Стефановъ", "Чирковъ", status=GOSUDARSTVENNYJ_PEASANT_MALE), groom_marriage_num=1, groom_age=20,
                              bride=person("Марія", "Никифорова", "Исайкова", status=GOSUDARSTVENNYJ_PEASANT_FEMALE), bride_marriage_num=1, bride_age=19,
@@ -56,8 +56,8 @@ kirillovo_marriages_1878 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.OCTOBER,
-                    # «Яковъ Андреевъ Алешинъ», вдовец (жена Матрена Ивановна ум. 1.06.1878) — Яков Андреевич Янин (Гоголев
-                    # Бор; брак 1863 №35)? Поручитель — Семен Родионович «Алешинъ»
+                    # ai: «Яковъ Андреевъ Алешинъ», вдовец (жена Матрена Ивановна ум. 1.06.1878) — Яков Андреевич Янин (Гоголев
+                    # ai: Бор; брак 1863 №35)? Поручитель — Семен Родионович «Алешинъ»
                     marriage(11, 1,
                              groom=person("Яковъ", "Андреевъ", "Алешинъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, residence="Гоголев Бор", comment="«Алешинъ» — так в подлиннике; он же: Яков Андреевич Янин?"),
                              groom_marriage_num=2, groom_age=34,
@@ -73,7 +73,7 @@ kirillovo_marriages_1878 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # поручитель по жениху — Самсон Наумович Янин
+                    # ai: поручитель по жениху — Самсон Наумович Янин
                     marriage(19, 8,
                              groom=person("Матвѣй", "Трофимовъ", "Чиликинъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, comment="фамилия читается неуверенно"), groom_marriage_num=1, groom_age=18,
                              bride=person("Анна", "Іонова", "Ушакова", status=GOSUDARSTVENNYJ_PEASANT_FEMALE), bride_marriage_num=1, bride_age=16,
@@ -85,7 +85,7 @@ kirillovo_marriages_1878 = marriage_records(
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                              page="64об",
                              reviewed=False),
-                    # поручитель по жениху — Иван Климентович Мальчиков
+                    # ai: поручитель по жениху — Иван Климентович Мальчиков
                     marriage(22, 10,
                              groom=person("Трофимъ", "Яковлевъ", "Калинкинъ", status=GOSUDARSTVENNYJ_PEASANT_MALE), groom_marriage_num=1, groom_age=18,
                              bride=person("Ирина", "Михайлова", "Тюгушева", status=GOSUDARSTVENNYJ_PEASANT_FEMALE, comment="фамилия читается неуверенно"), bride_marriage_num=1, bride_age=19,
@@ -97,7 +97,7 @@ kirillovo_marriages_1878 = marriage_records(
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                              page="65об",
                              reviewed=False),
-                    # невеста — Мария, дочь Михаила Андреяновича Янина («Сырцевъ»)
+                    # ai: невеста — Мария, дочь Михаила Андреяновича Янина («Сырцевъ»)
                     marriage(23, 10,
                              groom=person("Георгій", "Никаноровъ", "Зосимовъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, comment="венчан «съ разрѣшенія Епархіальнаго Начальства»; в 1879 (рожд. м. №80) с женой Марией Михайловной — «Георгій Аникѣевъ Зосимовъ»"),
                              groom_marriage_num=1, groom_age="17½",
@@ -110,7 +110,7 @@ kirillovo_marriages_1878 = marriage_records(
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                              page="66об",
                              reviewed=False),
-                    # поручитель по жениху — Яков Андреевич «Алешинъ» (= Янин?), Гоголев Бор
+                    # ai: поручитель по жениху — Яков Андреевич «Алешинъ» (= Янин?), Гоголев Бор
                     marriage(25, 10,
                              groom=person("Иванъ", "Стефановъ", "Бочкаревъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, residence="Гоголев Бор", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=19,
@@ -124,7 +124,7 @@ kirillovo_marriages_1878 = marriage_records(
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                              page="66об",
                              reviewed=False),
-                    # поручитель по невесте — Матвей Егорович Янин («Сырдцевъ»)
+                    # ai: поручитель по невесте — Матвей Егорович Янин («Сырдцевъ»)
                     marriage(26, 10,
                              groom=person("Иванъ", "Корниліевъ", "Сапрошиковъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, comment="фамилия читается неуверенно"), groom_marriage_num=1, groom_age=20,
                              bride=person("Пелагія", "Васильева", "Абдюмасова", status=GOSUDARSTVENNYJ_PEASANT_FEMALE, comment="фамилия читается неуверенно"), bride_marriage_num=1, bride_age=18,
@@ -136,7 +136,7 @@ kirillovo_marriages_1878 = marriage_records(
                              deacon=person("Матѳей", last_name_orig="Рождественскій", status=DEACON),
                              page="67об",
                              reviewed=False),
-                    # поручитель по жениху — Яков Андреевич «Алешинъ» (= Янин?)
+                    # ai: поручитель по жениху — Яков Андреевич «Алешинъ» (= Янин?)
                     marriage(27, 13,
                              groom=person("Тимоѳей", "Ивановъ", "Морозовъ", status=GOSUDARSTVENNYJ_PEASANT_MALE, residence="Гоголев Бор"), groom_marriage_num=1, groom_age=18,
                              bride=person("Татіана", "Ѳеодорова", "Козлова", status=GOSUDARSTVENNYJ_PEASANT_FEMALE, residence="Гоголев Бор"), bride_marriage_num=1, bride_age=20,

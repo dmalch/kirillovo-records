@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "43f2a6964446353b0c98e3056abfda8d5cc7fe7d"
-made_at = "2026-12-07T12:16:41+00:00"
-verso_tag = "v0.1.66"
-verso_commit = "c6570003b15163775ed14d3540a836ab28a21c84"
+source_commit = "85f86ded72625b97689d735e439a08cb8120f558"
+made_at = "2026-12-23T20:51:59+00:00"
+verso_tag = "v0.1.89"
+verso_commit = "7d57b6faf950a37df3b9674b1053308137ecf33f"
 dsl_files = 421
 files = [
   ".github/workflows/ci.yml",
@@ -455,5 +455,6 @@ files = [
   "Кириллово/docs/naming.md",
   "Кириллово/docs/places.md",
   "Кириллово/docs/timeline.md",
+  "Кириллово/unreviewed_on_familio.tsv",
   "Кириллово/village.toml",
 ]

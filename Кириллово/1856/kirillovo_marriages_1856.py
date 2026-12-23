@@ -16,7 +16,7 @@ kirillovo_marriages_1856 = marriage_records(
             Month.FEBRUARY,
             marriage(
                 7,
-                10,
+                10, reviewed=False,
                 groom=person("Игнатий", "Андреев", last_name_orig="Тришков"),
                 groom_marriage_num=1,
                 bride=person("Феодосия", "Адрианова", last_name_orig="Мальчикова"),
@@ -38,7 +38,7 @@ kirillovo_marriages_1856 = marriage_records(
                 witness3=person("Андрей", "Васильев", last_name_orig="Мальчиков"),
                 witness4=person("Дементий", "Иванов", last_name_orig="Миронов"),
                 groom_age=22,
-                comment="возраст невесты 2?",
+                comment="возраст невесты 2?", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -53,7 +53,7 @@ kirillovo_marriages_1856 = marriage_records(
                 witness1=person("Адриан", "Григорьев", last_name_orig="Мальчиков"),
                 witness2=person("Филипп", "Андреев", last_name_orig="Калинин"),
                 witness3=person("Андрей", "Пименов", last_name_orig="Щетинин"),
-                witness4=person("Пимон", "Парфирьев", last_name_orig="Бубенчиков", comment="Парфириев — нормализовано в Парфирьев; Пимон Парфириев[Парфенов] Бубенчиков"),
+                witness4=person("Пимон", "Парфирьев", last_name_orig="Бубенчиков", comment="Парфириев — нормализовано в Парфирьев; Пимон Парфириев[Парфенов] Бубенчиков"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -68,7 +68,7 @@ kirillovo_marriages_1856 = marriage_records(
                 witness1=person("Константин", "Казмин", last_name_orig="Мальчиков"),
                 witness2=person("Семен", "Антонов", last_name_orig="Лашкомоин"),
                 witness3=person("Василий", "Кириллов", last_name_orig="Зоткин"),
-                witness4=person("Иван", "Матвеев", last_name_orig="Цыганов"),
+                witness4=person("Иван", "Матвеев", last_name_orig="Цыганов"), reviewed=False,
             ),
         ),
     ),

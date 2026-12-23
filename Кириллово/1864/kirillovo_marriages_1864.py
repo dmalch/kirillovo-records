@@ -3,11 +3,11 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE,
                                    HIEREUS, WIDOW)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1864 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Record 1 (January): no record number in source — assigned None.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1864 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Record 1 (January): no record number in source — assigned None.
 
 kirillovo_marriages_1864 = marriage_records(
     "ГАПО",
@@ -32,15 +32,15 @@ kirillovo_marriages_1864 = marriage_records(
             witness4=person("Григорий", "Прокопьев", last_name_orig="Жигулев"),
             groom_age=20,
             bride_age=19,
-            comment="Номер записи не указан в источнике",
+            comment="Номер записи не указан в источнике", reviewed=False,
         ),
     ),
     *marriage_month(
         Month.FEBRUARY,
-        # ⚠ Сверено по скану 12.10.2026 (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344, кадр 43): жених — «Яковъ Степановъ
-        # Мешечковъ», НЕ Мальчиков (в 1880 та же пара — «Яковъ Стефановъ Мешечковъ» и Евдокія Петрова, рожд. м. №3);
-        # фамилия невесты — «Ман…чакова» (перенос, неуверенно), поручители — Онтиковы. Импортное чтение не исправлено:
-        # жених опубликован на familio как родня (familio_kin.py) — снять его оттуда решает владелец
+        # ai: ⚠ Сверено по скану 12.10.2026 (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344, кадр 43): жених — «Яковъ Степановъ
+        # ai: Мешечковъ», НЕ Мальчиков (в 1880 та же пара — «Яковъ Стефановъ Мешечковъ» и Евдокія Петрова, рожд. м. №3);
+        # ai: фамилия невесты — «Ман…чакова» (перенос, неуверенно), поручители — Онтиковы. Импортное чтение не исправлено:
+        # ai: жених опубликован на familio как родня (familio_kin.py) — снять его оттуда решает владелец
         marriage(
             20,
             12,
@@ -53,14 +53,14 @@ kirillovo_marriages_1864 = marriage_records(
             witness3=person("Никита", "Федоров", last_name_orig="Оньтиков"),
             witness4=person("Илья", "Нестеров", last_name_orig="Щетинин", comment="Фамилия неточна: «Щетинин?»"),
             groom_age=19,
-            bride_age=16,
+            bride_age=16, reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (03.10.2026) по скану (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344) — браки первой
-    # волны, которых не было в импорте. Брак Степана Емельяновича (10 янв) — кадр 40, номера на листе не проставлены.
+    # ai: Дописано при сплошном проходе (03.10.2026) по скану (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344) — браки первой
+    # ai: волны, которых не было в импорте. Брак Степана Емельяновича (10 янв) — кадр 40, номера на листе не проставлены.
     *page("?",
           *marriage_month(Month.FEBRUARY,
-                          # поручитель по невесте — Семен Емельянович Мальчиков
+                          # ai: поручитель по невесте — Семен Емельянович Мальчиков
                           marriage(21, 12,
                                    groom=person("Петръ", "Яковлевъ", "Кодряковъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=1, groom_age=18,
@@ -72,7 +72,7 @@ kirillovo_marriages_1864 = marriage_records(
                                    priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                                    comment="кадр 43 альбома",
                                    reviewed=False),
-                          # поручитель по невесте — Илья Павлович Мальчиков
+                          # ai: поручитель по невесте — Илья Павлович Мальчиков
                           marriage(23, 14,
                                    groom=person("Семенъ", "Васильевъ", "Козельковъ", comment="фамилия читается неуверенно"),
                                    groom_marriage_num=1, groom_age=19,
@@ -84,7 +84,7 @@ kirillovo_marriages_1864 = marriage_records(
                                    priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                                    comment="кадр 45 альбома",
                                    reviewed=False),
-                          # поручитель по невесте — Родион Яковлевич Янин из Гоголева Бора
+                          # ai: поручитель по невесте — Родион Яковлевич Янин из Гоголева Бора
                           marriage(31, 21,
                                    groom=person("Василій", "Степановъ", residence="Гоголев Бор", comment="фамилии в записи нет"),
                                    groom_marriage_num=2, groom_age=40,
@@ -99,7 +99,7 @@ kirillovo_marriages_1864 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.OCTOBER,
-                          # поручитель по жениху — Семен Емельянович Мальчиков
+                          # ai: поручитель по жениху — Семен Емельянович Мальчиков
                           marriage(46, 27,
                                    groom=person("Димитрій", "Ивановъ", "Спиряевъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Акилина", "Иванова", status=WIDOW, comment="«Пензенской губ. … села …» — место не разобрано"),

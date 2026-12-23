@@ -2,10 +2,10 @@ from verso.ru.dsl import Month, RecordDefaults, marriage, marriage_month, marria
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE,
                                    RETIRED_SOLDIER)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
 
 kirillovo_marriages_1865 = marriage_records(
     "ГАПО",
@@ -19,7 +19,7 @@ kirillovo_marriages_1865 = marriage_records(
         Month.JANUARY,
         marriage(
             11,
-            31,
+            31, reviewed=False,
             groom=person("Павел", "Матвеев", last_name_orig="Морозов"),
             groom_marriage_num=1,
             bride=person("Агафья", "Андреева", last_name_orig="Янина", residence="д. Гоголев Бор"),
@@ -42,7 +42,7 @@ kirillovo_marriages_1865 = marriage_records(
             witness3=person("Зот", "Федоров", last_name_orig="Галишников"),
             witness4=person("Гавриил", "Сергеев", last_name_orig="Коверкин"),
             groom_age=20,
-            bride_age=18,
+            bride_age=18, reviewed=False,
         ),
     ),
     *marriage_month(
@@ -59,7 +59,7 @@ kirillovo_marriages_1865 = marriage_records(
             witness3=person("Леонтий", "?", last_name_orig="Абомласов", comment="Отчество неразборчиво"),
             witness4=person("Влас", "Логинов", last_name_orig="Мастов", comment="Фамилия неточна: «Мастов?»"),
             groom_age=39,
-            bride_age=28,
+            bride_age=28, reviewed=False,
         ),
     ),
     *marriage_month(
@@ -76,7 +76,7 @@ kirillovo_marriages_1865 = marriage_records(
             witness3=person("Василий", "Герасимов", last_name_orig="Мальчиков"),
             witness4=person("Алексей", "Петров", last_name_orig="Мальчиков", comment="Запись (под вопросом в источнике)"),
             groom_age=45,
-            bride_age=35,
+            bride_age=35, reviewed=False,
         ),
     ),
     *marriage_month(
@@ -93,7 +93,7 @@ kirillovo_marriages_1865 = marriage_records(
             witness1=person("Самсон", "Наумов", last_name_orig="Янин"),
             witness2=person("Аким", "Филимонов"),
             witness3=person("Иван"),
-            witness4=person("Родион", "Макаров"),
+            witness4=person("Родион", "Макаров"), reviewed=False,
         ),
     ),
     defaults=RecordDefaults(residence="Кириллово", status_male=ECON_PEASANT_MALE, status_female=ECON_PEASANT_FEMALE, status_bride=ECON_PEASANT_MAIDEN),

@@ -2,14 +2,14 @@ from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marri
                           person)
 from verso.ru.dsl.statuses import ECON_PEASANT_GIRL, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE, HIEREUS
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (опознаны по имени и
-# отчеству — фамилий в книге нет). Ч. 2 — лл. 328–331 (51 брак).
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (опознаны по имени и
+# ai: отчеству — фамилий в книге нет). Ч. 2 — лл. 328–331 (51 брак).
 kirillovo_marriages_1821 = marriage_records(
     "ЦГАРМ", "57", "6", "102", "Кириллово", "Успенская",
     1821,
     *page("328об",
           *marriage_month(Month.FEBRUARY,
-                          # жених — Лукьян Михайлович Янин; поручитель Денис Егорович Янин
+                          # ai: жених — Лукьян Михайлович Янин; поручитель Денис Егорович Янин
                           marriage(11, 4,
                                    groom=person("Лукьянъ", "Михайловъ"), groom_marriage_num=1,
                                    bride=person("Пелагія", "Антонова"),

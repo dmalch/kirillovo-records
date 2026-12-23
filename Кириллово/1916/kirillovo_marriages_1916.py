@@ -2,9 +2,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, WIDOW
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
-# Photos «1916 (ГАПО 182-5-574)» (pk 1251), ч. 2 — л. 281 шмуцтитул, лл. 281об–287об, 22 брака, прочитана целиком
-# 26.10.2026; импорта не было.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
+# ai: Photos «1916 (ГАПО 182-5-574)» (pk 1251), ч. 2 — л. 281 шмуцтитул, лл. 281об–287об, 22 брака, прочитана целиком
+# ai: 26.10.2026; импорта не было.
 kirillovo_marriages_1916 = marriage_records(
     "ГАПО",
     "182",
@@ -14,7 +14,7 @@ kirillovo_marriages_1916 = marriage_records(
     "Казанская церковь",
     1916,
     *marriage_month(Month.JANUARY,
-                    # поручитель по жениху — Василий Степанович Мальчиков
+                    # ai: поручитель по жениху — Василий Степанович Мальчиков
                     marriage(2, 8,
                              groom=person("Василій", "Леонтьевъ", "Абашовъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Марѳа", "Михайлова", "Богачева"), bride_marriage_num=1,
@@ -24,7 +24,7 @@ kirillovo_marriages_1916 = marriage_records(
                              witness4=person("Василій", "Гавриловъ", "Богачевъ", side=Side.BRIDE),
                              page="281об",
                              reviewed=False),
-                    # поручитель по жениху — Михаил Васильевич «Юлинъ»
+                    # ai: поручитель по жениху — Михаил Васильевич «Юлинъ»
                     marriage(3, 31,
                              groom=person("Георгій", "Акимовъ", "Ѳоминъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Анастасія", "Михайлова", "Онтикова"), bride_marriage_num=1,
@@ -36,7 +36,7 @@ kirillovo_marriages_1916 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.FEBRUARY,
-                    # поручитель по невесте — Степан Степанович Мальчиков
+                    # ai: поручитель по невесте — Степан Степанович Мальчиков
                     marriage(9, 10,
                              groom=person("Иванъ", "Матѳеевъ", "Суринъ", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=22,
@@ -49,7 +49,7 @@ kirillovo_marriages_1916 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # невеста — вдова Екатерина Гавриловна «Юлина» (вдова Сергея Гавриловича?)
+                    # ai: невеста — вдова Екатерина Гавриловна «Юлина» (вдова Сергея Гавриловича?)
                     marriage(16, 9,
                              groom=person("Владиміръ", "Ѳеодоровъ", "Поздняковъ"), groom_marriage_num=1, groom_age=21,
                              bride=person("Екатерина", "Гаврилова", "Юлина", status=WIDOW, comment="чья вдова — не установлено (жена Сергея Гавриловича «Юлина», 1914–1915?)"),
@@ -60,7 +60,7 @@ kirillovo_marriages_1916 = marriage_records(
                              witness4=person("Тимоѳей", "Ѳеодоровъ", side=Side.BRIDE, comment="фамилия не дочитана"),
                              page="286об",
                              reviewed=False),
-                    # поручитель по жениху — Иван Герасимович Мальчиков
+                    # ai: поручитель по жениху — Иван Герасимович Мальчиков
                     marriage(21, 11,
                              groom=person("Сергѣй", "Ивановъ", "Бородинъ", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=18,

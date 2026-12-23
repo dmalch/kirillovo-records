@@ -23,13 +23,13 @@ kirillovo_births_1841 = birth_records(
                 father=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
                 mother=person("Марья", "Лаврентьева"),
                 god_parent1=person("Дмитрий", "Лаврентьев", last_name_orig="Лапшин"),
-                god_parent2=person("Праскева", "Михайлова", last_name_orig="Янина"),
+                god_parent2=person("Праскева", "Михайлова", last_name_orig="Янина"), reviewed=False,
             ),
             birth(
                 8,
                 Gender.MALE,
                 28,
-                29,
+                29, reviewed=False,
                 child=person("Ефим"),
                 father=person("Федор", "Антонов", last_name_orig="Янин"),
                 mother=person("Марья", "Давидова"),
@@ -43,7 +43,7 @@ kirillovo_births_1841 = birth_records(
                 14,
                 Gender.MALE,
                 23,
-                23,
+                23, reviewed=False,
                 child=person("Иван"),
                 father=person("Егор", "Денисов", last_name_orig="Янин"),
                 mother=person("Параскева", "Васильева"),
@@ -57,7 +57,7 @@ kirillovo_births_1841 = birth_records(
                 19,
                 Gender.MALE,
                 10,
-                13,
+                13, reviewed=False,
                 child=person("Василий"),
                 father=person("Карп", "Васильев", last_name_orig="Киселев"),
                 mother=person("Евдокия", "Филиппова"),
@@ -68,7 +68,7 @@ kirillovo_births_1841 = birth_records(
                 20,
                 Gender.MALE,
                 10,
-                13,
+                13, reviewed=False,
                 child=person("Георгий"),
                 father=person("Трофим", "Егоров", last_name_orig="Баранов"),
                 mother=person("Евдокия", "Ермолаева"),
@@ -85,7 +85,7 @@ kirillovo_births_1841 = birth_records(
                 father=person("Агафон", "Алексеев", last_name_orig="Позняков"),
                 mother=person("Христиния", "Андреева"),
                 god_parent1=person("Кондратий", "Ильин", last_name_orig="Позняков"),
-                god_parent2=person("Варвара", "Емельянова", last_name_orig="Янина"),
+                god_parent2=person("Варвара", "Емельянова", last_name_orig="Янина"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -99,13 +99,13 @@ kirillovo_births_1841 = birth_records(
                 father=person("Филипп", "Андреев", last_name_orig="Калинин"),
                 mother=person("Агрипина", "Семенова", comment="Агрипина Семенова [Мальчикова?]"),
                 god_parent1=person("Нестер", "Дмитриев", last_name_orig="Мальчиков"),
-                god_parent2=person("Евдокия", "Артемова", last_name_orig="Калинина", status=MAIDEN),
+                god_parent2=person("Евдокия", "Артемова", last_name_orig="Калинина", status=MAIDEN), reviewed=False,
             ),
             birth(
                 25,
                 Gender.FEMALE,
                 18,
-                20,
+                20, reviewed=False,
                 child=person("Марина"),
                 father=person("Семен", "Прокопьев", last_name_orig="Жигулев"),
                 mother=person("Евдокия", "Федорова"),
@@ -121,7 +121,7 @@ kirillovo_births_1841 = birth_records(
                 father=person("Михаил", "Павлов", last_name_orig="Мальчиков"),
                 mother=person("Фекла", "Дементьева"),
                 god_parent1=person("Платон", "Христофоров", last_name_orig="Галишников"),
-                god_parent2=person("Матрона", "Михайлова", last_name_orig="Галишникова"),
+                god_parent2=person("Матрона", "Михайлова", last_name_orig="Галишникова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -135,7 +135,7 @@ kirillovo_births_1841 = birth_records(
                 father=person("Трофим", "Меркулов", last_name_orig="Кучин"),
                 mother=person("Дарья", "Казмина"),
                 god_parent1=person("Лукьян", "Михайлов", last_name_orig="Янин"),
-                god_parent2=person("Акилина", "Трофимова", last_name_orig="Кучина"),
+                god_parent2=person("Акилина", "Трофимова", last_name_orig="Кучина"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -149,7 +149,7 @@ kirillovo_births_1841 = birth_records(
                 father=person("Константин", "Казмин", last_name_orig="Мальчиков"),
                 mother=person("Настасья", "Андреева"),
                 god_parent1=person("Пимон", "Парфенов", last_name_orig="Бубенчиков"),
-                god_parent2=person("Александра", "Андреева", last_name_orig="Мальчикова"),
+                god_parent2=person("Александра", "Андреева", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -158,7 +158,7 @@ kirillovo_births_1841 = birth_records(
                 72,
                 Gender.MALE,
                 18,
-                23,
+                23, reviewed=False,
                 child=person("Михаил", "Кириллов", last_name_orig="Мальчиков"),
                 father=person("Кирилл", "Прокопьев", last_name_orig="Мальчиков"),
                 mother=person("Агафья", "Семенова"),
@@ -167,15 +167,15 @@ kirillovo_births_1841 = birth_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1841 (ЦГАРМ 57-6-217)», pk 1323; листы по архивной
-    # нумерации на кадрах не видны — «?», как в импорте; в comment — кадр альбома) — записи первой волны
-    # (Мальчиковы/Янины), которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1841 (ЦГАРМ 57-6-217)», pk 1323; листы по архивной
+    # ai: нумерации на кадрах не видны — «?», как в импорте; в comment — кадр альбома) — записи первой волны
+    # ai: (Мальчиковы/Янины), которых не было в импорте из таблицы
     *page("?",
           *birth_month(Month.APRIL,
-                       # ⚠ «Масловъ» или Мальчиков? Жена Акилина Романова и восприемница Феврония Герасимовна —
-                       # как у «Ионы Герасимова Мальчикова» в импорте 1837 ж. №3 и 1838 ж. №65; сын Егор умер
-                       # 17.07.1841 (смерть м. №38, отец там «Іона Герасимовъ Мальч…овъ»). Здесь отец — «Иванъ»
-                       # и «Масловъ», как в подлиннике; в той же книге есть и Федор Герасимович Маслов
+                       # ai: ⚠ «Масловъ» или Мальчиков? Жена Акилина Романова и восприемница Феврония Герасимовна —
+                       # ai: как у «Ионы Герасимова Мальчикова» в импорте 1837 ж. №3 и 1838 ж. №65; сын Егор умер
+                       # ai: 17.07.1841 (смерть м. №38, отец там «Іона Герасимовъ Мальч…овъ»). Здесь отец — «Иванъ»
+                       # ai: и «Масловъ», как в подлиннике; в той же книге есть и Федор Герасимович Маслов
                        birth(25, Gender.MALE, 27, 29,
                              child=person("Егоръ"),
                              father=person("Иванъ", "Герасимовъ", "Масловъ", comment="так в подлиннике; ср. «Іона Герасимовъ Мальчиковъ» 1837–1838"),
@@ -189,8 +189,8 @@ kirillovo_births_1841 = birth_records(
           ),
     *page("?",
           *birth_month(Month.JUNE,
-                       # восприемник — Яков Максимович «Позняковъ», сын рекрута Максима Ивановича Мальчикова;
-                       # Акилина умерла 6.08.1841 (смерть ж. №40, отец там «Иванъ Яковлевъ Позняковъ»)
+                       # ai: восприемник — Яков Максимович «Позняковъ», сын рекрута Максима Ивановича Мальчикова;
+                       # ai: Акилина умерла 6.08.1841 (смерть ж. №40, отец там «Иванъ Яковлевъ Позняковъ»)
                        birth(15, Gender.FEMALE, 11, 15,
                              child=person("Акилина"),
                              father=person("Иванъ", "Кириловъ", "Позняковъ"),

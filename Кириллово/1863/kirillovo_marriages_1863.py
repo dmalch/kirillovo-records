@@ -1,13 +1,13 @@
 from verso.ru.dsl import Month, RecordDefaults, marriage, marriage_month, marriage_records, person
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Records 11 and 32 have Мальчиков as поручитель (witness); record 40 has Мальчиков as groom.
-# Bride ages unknown (marked'?' in source) — use w_day=0 not applicable here;
-# bride ages are omitted in source, not the wedding day.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Records 11 and 32 have Мальчиков as поручитель (witness); record 40 has Мальчиков as groom.
+# ai: Bride ages unknown (marked'?' in source) — use w_day=0 not applicable here;
+# ai: bride ages are omitted in source, not the wedding day.
 
 kirillovo_marriages_1863 = marriage_records(
     "ГАПО",
@@ -29,7 +29,7 @@ kirillovo_marriages_1863 = marriage_records(
             witness2=person("Савелий", "Игнатов", last_name_orig="Сафронов"),
             witness3=person("Никита", "Павлов", last_name_orig="Белов"),
             witness4=person("Афанасий", "Семенов", last_name_orig="Мартынов", comment="Фамилия неточна: «Мартынов?»"),
-            comment="Возраст невесты не указан в источнике",
+            comment="Возраст невесты не указан в источнике", reviewed=False,
         ),
     ),
     *marriage_month(
@@ -44,14 +44,14 @@ kirillovo_marriages_1863 = marriage_records(
             witness2=person("Василий", "?", last_name_orig="Шитиков", comment="Отчество неразборчиво: «Иераолмав»"),
             witness3=person("Карп", "Иванов", last_name_orig="Щетинин"),
             witness4=person("Иван", "Яковлев", last_name_orig="Поздняков"),
-            comment="Возраст невесты не указан в источнике",
+            comment="Возраст невесты не указан в источнике", reviewed=False,
         ),
     ),
     *marriage_month(
         Month.NOVEMBER,
         marriage(
             35,
-            1,
+            1, reviewed=False,
             groom=person("Яков", "Андреев", last_name_orig="Янин", residence="д. Гоголев Бор"),
             groom_marriage_num=1,
             bride=person("Матрона", "Родионова", last_name_orig="Богачева", residence="д. Гоголев Бор"),
@@ -65,7 +65,7 @@ kirillovo_marriages_1863 = marriage_records(
         ),
         marriage(
             45,
-            8,
+            8, reviewed=False,
             groom=person("Даниил", "Ефимов", last_name_orig="Юдин"),
             groom_marriage_num=1,
             bride=person("Евдокия", "Сергеева", residence="д. Гоголев Бор", comment="фамилия невесты неразб: ?нкина"),
@@ -78,7 +78,7 @@ kirillovo_marriages_1863 = marriage_records(
         ),
         marriage(
             46,
-            8,
+            8, reviewed=False,
             groom=person("Петр", "Иванов", last_name_orig="Муханов"),
             groom_marriage_num=1,
             bride=person("Татьяна", "Михайлова", last_name_orig="Романова", residence="д. Гоголев Бор"),
@@ -99,7 +99,7 @@ kirillovo_marriages_1863 = marriage_records(
             witness2=person("Иван", "Платонов", last_name_orig="Куранов", comment="Фамилия неточна: «Куранов?»"),
             witness3=person("Тимофей", "Григорьев", last_name_orig="Фомин"),
             witness4=person("?", "Афанасьев", last_name_orig="Егоров", comment="Имя неразборчиво: «Еромлай» в источнике"),
-            comment="Возраст невесты не указан в источнике; дата (под вопросом в источнике)",
+            comment="Возраст невесты не указан в источнике; дата (под вопросом в источнике)", reviewed=False,
         ),
     ),
     defaults=RecordDefaults(residence="Кириллово", status_male=ECON_PEASANT_MALE, status_female=ECON_PEASANT_FEMALE, status_bride=ECON_PEASANT_MAIDEN),

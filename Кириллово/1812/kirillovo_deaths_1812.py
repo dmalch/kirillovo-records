@@ -90,8 +90,8 @@ kirillovo_deaths_1812 = death_records(
                              priest=person("Николай", "Стефановъ"),
                              sexton=person("Гавріилъ", "Григорьевъ"),
                              comment="Запись повторена трижды. Это первая попытка."),
-                       # Female #5: Матрона, daughter of Петръ Тарасовъ. d=20, b=21. DUPLICATE of female #4.
-                       # Same name, same dates, same parent — scribal re-entry.
+                       # ai: Female #5: Матрона, daughter of Петръ Тарасовъ. d=20, b=21. DUPLICATE of female #4.
+                       # ai: Same name, same dates, same parent — scribal re-entry.
                        death(5, Gender.FEMALE, 20, 21,
                              deceased=person("Матрона"),
                              relatives=[relative(person("Петръ", "Тарасовъ"), Relationship.FATHER)],
@@ -100,7 +100,7 @@ kirillovo_deaths_1812 = death_records(
                              priest=person("Николай", "Стефановъ"),
                              sexton=person("Гавріилъ", "Григорьевъ"),
                              comment="Дублирующая запись. Вторая попытка, те же даты d=20 b=21 что и жен #4."),
-                       # Likely the corrected entry with proper dates for the above duplicates.
+                       # ai: Likely the corrected entry with proper dates for the above duplicates.
                        death(5, Gender.FEMALE, 27, 28,
                              deceased=person("Матрона"),
                              relatives=[relative(person("Петръ", "Тарасовъ"), Relationship.FATHER)],
@@ -540,7 +540,7 @@ kirillovo_deaths_1812 = death_records(
                              sexton=person("Гавріилъ", "Григорьевъ")),
                        ),
           *death_month(Month.DECEMBER,
-                       # Погребали: Свящ. Іоаннъ Никитинъ + дьячекъ Никита Григорьевъ + пономарь Иванъ Ивановъ.
+                       # ai: Погребали: Свящ. Іоаннъ Никитинъ + дьячекъ Никита Григорьевъ + пономарь Иванъ Ивановъ.
                        death(21, Gender.FEMALE, 1, 3,
                              deceased=person("Васса", "Артамонова", comment="возраст неразборчив, первая цифра 2"),
                              witness1=person("Иванъ", "Стефановъ"),

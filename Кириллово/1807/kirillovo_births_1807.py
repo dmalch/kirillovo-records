@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import (DEACON, ECON_PEASANT_FEMALE, ECON_PEASANT_GIRL,
                                    ECON_PEASANT_MALE, PRIEST)
 
-# Page 205 from 1805 metric book stored in 1807 directory
-# Archive: ЦГАРМ 57-6-63а (Tambov Spiritual Consistory directive dated January 17, 1805)
+# ai: Page 205 from 1805 metric book stored in 1807 directory
+# ai: Archive: ЦГАРМ 57-6-63а (Tambov Spiritual Consistory directive dated January 17, 1805)
 kirillovo_births_1807 = birth_records(
     "ЦГАРМ", "57", "6", "63а", "Кириллово", "Успенская",
     1807,

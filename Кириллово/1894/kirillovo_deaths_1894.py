@@ -4,10 +4,10 @@ from verso.ru.dsl.causes_of_death import COLIC, DIARRHEA, SCARLET_FEVER, WEAKNES
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MALE, PEASANT_SON,
                                    PRIVATE_SOLDIER)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-306, альбом
-# Photos «1894 (ГАПО 182-5-306)» (pk 1231), ч. 3 — лл. 80об–95об, прочитана целиком 25.10.2026; импорта не было. Вся
-# запись — на левой странице, причина — на правой. Погребали свящ. Александр Васильев Писарев и Василий Георгиевич
-# Кутин.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-306, альбом
+# ai: Photos «1894 (ГАПО 182-5-306)» (pk 1231), ч. 3 — лл. 80об–95об, прочитана целиком 25.10.2026; импорта не было. Вся
+# ai: запись — на левой странице, причина — на правой. Погребали свящ. Александр Васильев Писарев и Василий Георгиевич
+# ai: Кутин.
 kirillovo_deaths_1894 = death_records(
     "ГАПО",
     "182",
@@ -17,7 +17,7 @@ kirillovo_deaths_1894 = death_records(
     "Казанская церковь",
     1894,
     *death_month(Month.JANUARY,
-                 # Иван, сын Егора Михайловича Янина («Сырцевъ»), р. 21.06.1891 (рожд. 1891 м. №50)
+                 # ai: Иван, сын Егора Михайловича Янина («Сырцевъ»), р. 21.06.1891 (рожд. 1891 м. №50)
                  death(3, Gender.MALE, 29, 30,
                        deceased=person("Іоаннъ", status=PEASANT_SON), age="2½",
                        relatives=[relative(person("Егоръ", "Михайловъ", "Сырцевъ", comment="он же: Егор Михайлович Янин"), Relationship.FATHER)],
@@ -26,8 +26,8 @@ kirillovo_deaths_1894 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.MAY,
-                 # Дмитрий, сын Ивана Ильича Ковалькова, р. 3.05.1894 (рожд. м. №24 — восприемница Татьяна Прокопьевна
-                 # Юлина)
+                 # ai: Дмитрий, сын Ивана Ильича Ковалькова, р. 3.05.1894 (рожд. м. №24 — восприемница Татьяна Прокопьевна
+                 # ai: Юлина)
                  death(18, Gender.MALE, 21, 22,
                        deceased=person("Димитрій", status=PEASANT_SON), age="3 нед",
                        relatives=[relative(person("Иванъ", "Ильинъ", "Ковальковъ"), Relationship.FATHER)],
@@ -36,7 +36,7 @@ kirillovo_deaths_1894 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JULY,
-                 # Иван, сын Степана Васильевича Мальчикова («Юлинъ»), р. 19.02.1893 (рожд. 1893 м. №13)
+                 # ai: Иван, сын Степана Васильевича Мальчикова («Юлинъ»), р. 19.02.1893 (рожд. 1893 м. №13)
                  death(26, Gender.MALE, 19, 20,
                        deceased=person("Іоаннъ", status=PEASANT_SON), age="1½",
                        relatives=[relative(person("Стефанъ", "Васильевъ", "Юлинъ", status=PRIVATE_SOLDIER, comment="«отставной рядовой»; он же: Степан Васильевич Мальчиков"), Relationship.FATHER)],
@@ -45,7 +45,7 @@ kirillovo_deaths_1894 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.AUGUST,
-                 # Елена, дочь Матвея Васильевича «Сырцева» (поручитель 1892 бр. №18); место в Яниных не установлено
+                 # ai: Елена, дочь Матвея Васильевича «Сырцева» (поручитель 1892 бр. №18); место в Яниных не установлено
                  death(31, Gender.FEMALE, 19, 20,
                        deceased=person("Елена", status=PEASANT_DAUGHTER), age="3 нед",
                        relatives=[relative(person("Матвѣй", "Васильевъ", "Сырцевъ"), Relationship.FATHER)],
@@ -55,8 +55,8 @@ kirillovo_deaths_1894 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.SEPTEMBER,
-                 # Феодосия, дочь Андрея Ивановича Крысанова, р. 27.05.1894 (рожд. ж. №29 — восприемница Пелагия Михайловна
-                 # Юлина)
+                 # ai: Феодосия, дочь Андрея Ивановича Крысанова, р. 27.05.1894 (рожд. ж. №29 — восприемница Пелагия Михайловна
+                 # ai: Юлина)
                  death(36, Gender.FEMALE, 28, 29,
                        deceased=person("Ѳеодосія", status=PEASANT_DAUGHTER), age="4 мес",
                        relatives=[relative(person("Андрей", "Ивановъ", "Крысановъ"), Relationship.FATHER)],
@@ -65,7 +65,7 @@ kirillovo_deaths_1894 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.OCTOBER,
-                 # Акилина, дочь Василия Акимовича Жарикова и Дарьи Сергеевны Ладыгиной, р. 14.06.1894 (рожд. ж. №36)
+                 # ai: Акилина, дочь Василия Акимовича Жарикова и Дарьи Сергеевны Ладыгиной, р. 14.06.1894 (рожд. ж. №36)
                  death(38, Gender.FEMALE, 3, 4,
                        deceased=person("Акилина", status=PEASANT_DAUGHTER), age="4 мес",
                        relatives=[relative(person("Василій", "Акимовъ", "Жариковъ"), Relationship.FATHER)],

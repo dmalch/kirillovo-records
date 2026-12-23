@@ -7,7 +7,7 @@ from verso.ru.dsl.statuses import (DEACON, ECON_PEASANT_FEMALE, ECON_PEASANT_MAL
 kirillovo_deaths_1772 = death_records(
     "ГАРО", "627", "255", "13", "Кириллово", "Успенская",
     1772,
-    # Книга 31 — Дімитрій Артеміевъ
+    # ai: Книга 31 — Дімитрій Артеміевъ
     *book("31", person("Дімитрій", "Артеміевъ"),
     *page("14",
           *death_month(Month.JANUARY,
@@ -81,7 +81,7 @@ kirillovo_deaths_1772 = death_records(
                        ),
           ),
     ),
-    # Книга 83 — Иванъ Петровъ
+    # ai: Книга 83 — Иванъ Петровъ
     *book("83", person("Иванъ", "Петровъ"),
     *page("47",
           *death_month(Month.FEBRUARY,
@@ -99,7 +99,7 @@ kirillovo_deaths_1772 = death_records(
                        ),
           ),
     ),
-    # Книга 86 — Иванъ Петровъ
+    # ai: Книга 86 — Иванъ Петровъ
     *book("86", person("Иванъ", "Петровъ"),
     *page("52об",
           *death_month(Month.JANUARY,

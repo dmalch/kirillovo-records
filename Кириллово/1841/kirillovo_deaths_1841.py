@@ -14,14 +14,14 @@ kirillovo_deaths_1841 = death_records(
     1841,
     *page(
         "?",
-        *death_month(Month.MAY, death(14, Gender.MALE, 10, None, deceased=person("Григорий", "Иванов", last_name_orig="Мальчиков"), age=70, cause_of_death=NATURAL)),
+        *death_month(Month.MAY, death(14, Gender.MALE, 10, None, deceased=person("Григорий", "Иванов", last_name_orig="Мальчиков"), age=70, cause_of_death=NATURAL, reviewed=False)),
         *death_month(
             Month.JUNE,
             death(
                 32,
                 Gender.MALE,
                 28,
-                None,
+                None, reviewed=False,
                 deceased=person("Иван", "Егоров", last_name_orig="Янин"),
                 age="2 мес",
                 relatives=[relative(person("Егор", "Денисов", last_name_orig="Янин"), Relationship.FATHER)],
@@ -38,29 +38,29 @@ kirillovo_deaths_1841 = death_records(
                 deceased=person("Егор", "Ионов", last_name_orig="Мальчиков"),
                 age=2 / 12,
                 relatives=[relative(person("Ион", "Герасимов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
 
             death(
                 37,
                 Gender.MALE,
                 11,
-                None,
+                None, reviewed=False,
                 deceased=person("Федор"),
                 age=1,
                 relatives=[relative(person("Марк", "Алексеев", last_name_orig="Янин", residence="д. Гоголев Бор"), None)],
                 cause_of_death=COLIC,
             ),
         ),
-        *death_month(Month.DECEMBER, death(86, Gender.MALE, 14, 16, deceased=person("Михаил", "Павлов", last_name_orig="Мальчиков"), age=40, cause_of_death=NATURAL)),
+        *death_month(Month.DECEMBER, death(86, Gender.MALE, 14, 16, deceased=person("Михаил", "Павлов", last_name_orig="Мальчиков"), age=40, cause_of_death=NATURAL, reviewed=False)),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1841 (ЦГАРМ 57-6-217)», pk 1323; листы по архивной
-    # нумерации на кадрах не видны — «?», как в импорте; в comment — кадр альбома) — записи первой волны
-    # (Мальчиковы/Янины), которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1841 (ЦГАРМ 57-6-217)», pk 1323; листы по архивной
+    # ai: нумерации на кадрах не видны — «?», как в импорте; в comment — кадр альбома) — записи первой волны
+    # ai: (Мальчиковы/Янины), которых не было в импорте из таблицы
     *page("?",
           *death_month(Month.MAY,
-                       # Климент — сын Ефима (здесь «Ефрема») Алексеевича Киселева и Федоры (Варвары) Емельяновны
-                       # Мальчиковой, род. 28.02.1840 (рожд. м. №15)
+                       # ai: Климент — сын Ефима (здесь «Ефрема») Алексеевича Киселева и Федоры (Варвары) Емельяновны
+                       # ai: Мальчиковой, род. 28.02.1840 (рожд. м. №15)
                        death(16, Gender.MALE, 23, 25,
                              deceased=person("Климентъ", status=PEASANT_SON), age=1,
                              relatives=[relative(person("Ефремъ", "Алексѣевъ", "Киселевъ"), Relationship.FATHER)],
@@ -69,15 +69,15 @@ kirillovo_deaths_1841 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # мать — Акилина Павловна Мальчикова (брак 1835 №3); их сын Иван умер в 1837
+                       # ai: мать — Акилина Павловна Мальчикова (брак 1835 №3); их сын Иван умер в 1837
                        death(26, Gender.MALE, 23, 25,
                              deceased=person("Ѳеодоръ", status=PEASANT_SON), age=2,
                              relatives=[relative(person("Семенъ", "Агаповъ", "Крапивниковъ"), Relationship.FATHER)],
                              cause_of_death=COLIC,
                              comment="кадр 61 альбома",
                              reviewed=False),
-                       # солдатка Екатерина Григорьевна — вероятно, жена Акима Григорьевича Мальчикова, отданного
-                       # в солдаты (1838 рожд. м. №88 — их сын Трофим, отец «отданный в солдаты»)
+                       # ai: солдатка Екатерина Григорьевна — вероятно, жена Акима Григорьевича Мальчикова, отданного
+                       # ai: в солдаты (1838 рожд. м. №88 — их сын Трофим, отец «отданный в солдаты»)
                        death(27, Gender.MALE, 24, 26,
                              deceased=person("Трофимъ", status=PEASANT_SON), age=3,
                              relatives=[relative(person("Екатерина", "Григорьева", status=SOLDIER_WIFE), Relationship.MOTHER)],
@@ -86,15 +86,15 @@ kirillovo_deaths_1841 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JULY,
-                       # Ефим — сын Федора Антоновича Янина, род. 28.01.1841 (рожд. м. №8); фамилия здесь «Зенинъ»
+                       # ai: Ефим — сын Федора Антоновича Янина, род. 28.01.1841 (рожд. м. №8); фамилия здесь «Зенинъ»
                        death(33, Gender.MALE, 2, 4,
                              deceased=person("Ефимъ", status=PEASANT_SON), age=0.5,
                              relatives=[relative(person("Ѳеодоръ", "Антоновъ", "Зенинъ", comment="так в подлиннике; Янин"), Relationship.FATHER)],
                              cause_of_death=MEASLES,
                              comment="кадр 64 альбома",
                              reviewed=False),
-                       # Агафья — дочь Якова Максимовича «Познякова» (Мальчикова по роду), род. 11.02.1837
-                       # (рожд. ж. №17, восприемник Аким Григорьевич Мальчиков)
+                       # ai: Агафья — дочь Якова Максимовича «Познякова» (Мальчикова по роду), род. 11.02.1837
+                       # ai: (рожд. ж. №17, восприемник Аким Григорьевич Мальчиков)
                        death(32, Gender.FEMALE, 10, 12,
                              deceased=person("Агафья", status=PEASANT_DAUGHTER), age=4,
                              relatives=[relative(person("Яковъ", "Максимовъ", "Позняковъ"), Relationship.FATHER)],
@@ -103,7 +103,7 @@ kirillovo_deaths_1841 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.SEPTEMBER,
-                       # отец Алексеевичей Яниных из Гоголева Бора (Марк, Родион, Иван, Андрей, София)
+                       # ai: отец Алексеевичей Яниных из Гоголева Бора (Марк, Родион, Иван, Андрей, София)
                        death(79, Gender.MALE, 27, 29,
                              deceased=person("Алексѣй", "Ѳедоровъ", "Янинъ", residence="Гоголев Бор"), age=66,
                              cause_of_death=NATURAL,
@@ -111,7 +111,7 @@ kirillovo_deaths_1841 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.OCTOBER,
-                       # мать — та же солдатка Екатерина Григорьевна, что и у Трофима (смерть м. №27)
+                       # ai: мать — та же солдатка Екатерина Григорьевна, что и у Трофима (смерть м. №27)
                        death(63, Gender.FEMALE, 10, 12,
                              deceased=person("Матрона", status=PEASANT_DAUGHTER), age=15,
                              relatives=[relative(person("Екатерина", "Григорьева", status=SOLDIER_WIFE), Relationship.MOTHER)],
@@ -120,7 +120,7 @@ kirillovo_deaths_1841 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.NOVEMBER,
-                       # Михаил — сын Лукьяна Михайловича Янина, род. 1.11.1838 (рожд. м. №109)
+                       # ai: Михаил — сын Лукьяна Михайловича Янина, род. 1.11.1838 (рожд. м. №109)
                        death(85, Gender.MALE, 18, 20,
                              deceased=person("Михаилъ", status=PEASANT_SON),
                              relatives=[relative(person("Лукьянъ", "Михайловъ", "Янинъ"), Relationship.FATHER)],

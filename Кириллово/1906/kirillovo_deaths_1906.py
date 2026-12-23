@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import DIARRHEA, HERNIA, WEAKNESS
 from verso.ru.dsl.statuses import PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MALE, PEASANT_SON, SOLDIER
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-298, альбом
-# Photos «1906 (ГАПО 182-5-298)» (pk 1351), ч. 3 — лл. 52об–76об, 69 муж. / 58 жен., прочитана целиком 26.10.2026; л. 66об —
-# вклеенный пустой бланк ч. 1; импорта не было. Вся запись — на левой странице, возраст и причина — у сгиба, многое не
-# читается. Погребали свящ. Александр Васильев Писарев и Павел Богословский.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и дети их замужних дочерей). ГАПО 182-5-298, альбом
+# ai: Photos «1906 (ГАПО 182-5-298)» (pk 1351), ч. 3 — лл. 52об–76об, 69 муж. / 58 жен., прочитана целиком 26.10.2026; л. 66об —
+# ai: вклеенный пустой бланк ч. 1; импорта не было. Вся запись — на левой странице, возраст и причина — у сгиба, многое не
+# ai: читается. Погребали свящ. Александр Васильев Писарев и Павел Богословский.
 kirillovo_deaths_1906 = death_records(
     "ГАПО",
     "182",
@@ -16,7 +16,7 @@ kirillovo_deaths_1906 = death_records(
     "Казанская церковь",
     1906,
     *death_month(Month.JANUARY,
-                 # Василий, сын Василия Семеновича Мальчикова (прежде не встречался)
+                 # ai: Василий, сын Василия Семеновича Мальчикова (прежде не встречался)
                  death(1, Gender.MALE, 2, 3,
                        deceased=person("Василій", status=PEASANT_SON), age="6 мес",
                        relatives=[relative(person("Василій", "Семеновъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -25,7 +25,7 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.FEBRUARY,
-                 # Агриппина, дочь Василия Степановича Мальчикова, р. 16.06.1905 (рожд. 1905 ж. №37)
+                 # ai: Агриппина, дочь Василия Степановича Мальчикова, р. 16.06.1905 (рожд. 1905 ж. №37)
                  death(7, Gender.FEMALE, 8, 9,
                        deceased=person("Агриппина", status=PEASANT_DAUGHTER),
                        relatives=[relative(person("Василій", "Стефановъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -33,7 +33,7 @@ kirillovo_deaths_1906 = death_records(
                        comment="возраст в сгибе не читается",
                        page="54об",
                        reviewed=False),
-                 # Иоанн, сын Федора Трофимовича Паршина и Феодосии Николаевны «Малахаевой», р. 24.06.1905 (рожд. 1905 м. №42)
+                 # ai: Иоанн, сын Федора Трофимовича Паршина и Феодосии Николаевны «Малахаевой», р. 24.06.1905 (рожд. 1905 м. №42)
                  death(10, Gender.MALE, 19, 20,
                        deceased=person("Іоаннъ", status=PEASANT_SON), age="8 мес",
                        relatives=[relative(person("Ѳеодоръ", "Трофимовъ", "Паршинъ"), Relationship.FATHER)],
@@ -43,7 +43,7 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.APRIL,
-                 # Тимофей, сын Василия Сергеевича Ладыгина («Сѣрковъ»), р. 25.02.1904 (рожд. 1904 м. №13)
+                 # ai: Тимофей, сын Василия Сергеевича Ладыгина («Сѣрковъ»), р. 25.02.1904 (рожд. 1904 м. №13)
                  death(20, Gender.MALE, 27, 28,
                        deceased=person("Тимоѳей", status=PEASANT_SON), age=2,
                        relatives=[relative(person("Василій", "Сергѣевъ", "Сѣрковъ", comment="он же: Василий Сергеевич Ладыгин"), Relationship.FATHER)],
@@ -53,21 +53,21 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.JULY,
-                 # Петр, сын Ивана Семеновича Лукьянова и Марии Васильевны «Сѣрковой» (брак 1905 №20); запись о рождении не найдена
+                 # ai: Петр, сын Ивана Семеновича Лукьянова и Марии Васильевны «Сѣрковой» (брак 1905 №20); запись о рождении не найдена
                  death(36, Gender.MALE, 2, 3,
                        deceased=person("Петръ", status=PEASANT_SON), age="2 нед",
                        relatives=[relative(person("Иванъ", "Семеновъ", "Лукьяновъ", status=SOLDIER, comment="«запасный рядовой»"), Relationship.FATHER)],
                        cause_of_death=WEAKNESS,
                        page="63об",
                        reviewed=False),
-                 # Димитрий, сын Петра Никитича Мальчикова, р. 10.05.1906 (рожд. м. №30)
+                 # ai: Димитрий, сын Петра Никитича Мальчикова, р. 10.05.1906 (рожд. м. №30)
                  death(41, Gender.MALE, 17, 18,
                        deceased=person("Димитрій", status=PEASANT_SON), age="3 мес",
                        relatives=[relative(person("Петръ", "Никитинъ", "Мальчиковъ"), Relationship.FATHER)],
                        comment="причина закрыта вклеенным бланком",
                        page="65об",
                        reviewed=False),
-                 # Елисавета, дочь Михаила Егоровича «Кистенева» (= «Малахаевъ»); запись о рождении не найдена
+                 # ai: Елисавета, дочь Михаила Егоровича «Кистенева» (= «Малахаевъ»); запись о рождении не найдена
                  death(33, Gender.FEMALE, 23, 24,
                        deceased=person("Елисавета", status=PEASANT_DAUGHTER),
                        relatives=[relative(person("Михаилъ", "Георгіевъ", "Кистеневъ", comment="он же: Михаил Егорович Малахаев"), Relationship.FATHER)],
@@ -76,7 +76,7 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.AUGUST,
-                 # Анастасия, дочь Федора Герасимовича Мальчикова (брак 1904 №16); запись о рождении не найдена
+                 # ai: Анастасия, дочь Федора Герасимовича Мальчикова (брак 1904 №16); запись о рождении не найдена
                  death(38, Gender.FEMALE, 1, 2,
                        deceased=person("Анастасія", status=PEASANT_DAUGHTER),
                        relatives=[relative(person("Ѳеодоръ", "Герасимовъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -84,7 +84,7 @@ kirillovo_deaths_1906 = death_records(
                        comment="возраст в сгибе не читается",
                        page="68об",
                        reviewed=False),
-                 # Феодор, сын Тимофея Михайловича «Юлина», р. 6.06.1906 (рожд. м. №36)
+                 # ai: Феодор, сын Тимофея Михайловича «Юлина», р. 6.06.1906 (рожд. м. №36)
                  death(48, Gender.MALE, 3, 4,
                        deceased=person("Ѳеодоръ", status=PEASANT_SON), age="2 мес",
                        relatives=[relative(person("Тимоѳей", "Михайловъ", "Юлинъ", comment="он же: Тимофей Михайлович Мальчиков"), Relationship.FATHER)],
@@ -93,7 +93,7 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.NOVEMBER,
-                 # Степан Емельянович Мальчиков («Бурлинъ» 1869), отец Степановичей
+                 # ai: Степан Емельянович Мальчиков («Бурлинъ» 1869), отец Степановичей
                  death(64, Gender.MALE, 29, 30,
                        deceased=person("Стефанъ", "Емельяновъ", "Мальчиковъ"), age=60,
                        cause_of_death="отъ одышки",
@@ -102,14 +102,14 @@ kirillovo_deaths_1906 = death_records(
                        reviewed=False),
                  ),
     *death_month(Month.DECEMBER,
-                 # Андрей, сын Григория Семеновича «Назарова», р. 17.10.1906 (рожд. м. №79)
+                 # ai: Андрей, сын Григория Семеновича «Назарова», р. 17.10.1906 (рожд. м. №79)
                  death(67, Gender.MALE, 10, 11,
                        deceased=person("Андрей", status=PEASANT_SON), age="8 нед",
                        relatives=[relative(person("Григорій", "Семеновъ", "Назаровъ", comment="он же: Григорий Семенович Липатов?"), Relationship.FATHER)],
                        comment="возраст читается неуверенно; причина в сгибе («…шки»)",
                        page="76об",
                        reviewed=False),
-                 # Николай, сын Ивана Михайловича Богачева и Марии Андреевны «Юлиной», р. 1.12.1906 (рожд. м. №88)
+                 # ai: Николай, сын Ивана Михайловича Богачева и Марии Андреевны «Юлиной», р. 1.12.1906 (рожд. м. №88)
                  death(69, Gender.MALE, 16, 17,
                        deceased=person("Николай", status=PEASANT_SON), age="2 нед",
                        relatives=[relative(person("Иванъ", "Михайловъ", "Богачевъ"), Relationship.FATHER)],

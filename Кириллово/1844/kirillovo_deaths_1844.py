@@ -15,7 +15,7 @@ kirillovo_deaths_1844 = death_records(
         "?",
         *death_month(
             Month.FEBRUARY,
-            death(4, Gender.MALE, 11, 14, deceased=person("Ефим", "Иванов", last_name_orig="Лапшин"), age=19, cause_of_death=CONSUMPTION),
+            death(4, Gender.MALE, 11, 14, reviewed=False, deceased=person("Ефим", "Иванов", last_name_orig="Лапшин"), age=19, cause_of_death=CONSUMPTION),
         ),
         *death_month(
             Month.SEPTEMBER,
@@ -23,7 +23,7 @@ kirillovo_deaths_1844 = death_records(
                 25,
                 Gender.FEMALE,
                 21,
-                23,
+                23, reviewed=False,
                 deceased=person("Параскева"),
                 age=2,
                 relatives=[relative(person("Карп", "Антонов", last_name_orig="Янин"), Relationship.FATHER)],
@@ -31,11 +31,11 @@ kirillovo_deaths_1844 = death_records(
             ),
         ),
     ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *death_month(Month.MAY,
-                       # мать — Ксения Антоновна Янина (брак 1841 №23); Матрона род. 3.04.1844 (рожд. ж. №17)
+                       # ai: мать — Ксения Антоновна Янина (брак 1841 №23); Матрона род. 3.04.1844 (рожд. ж. №17)
                        death(14, Gender.FEMALE, 20, 22,
                              deceased=person("Матрона", status=PEASANT_DAUGHTER), age="6 мес",
                              relatives=[relative(person("Иванъ", "Ѳоминъ", "Мекининъ"), Relationship.FATHER)],

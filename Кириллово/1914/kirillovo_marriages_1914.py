@@ -2,9 +2,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
-# Photos «1914 (ГАПО 182-5-574)» (pk 1182), ч. 2 — л. 130 шмуцтитул, лл. 130об–138об, 28 браков, прочитана целиком
-# 26.10.2026; импорта не было.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
+# ai: Photos «1914 (ГАПО 182-5-574)» (pk 1182), ч. 2 — л. 130 шмуцтитул, лл. 130об–138об, 28 браков, прочитана целиком
+# ai: 26.10.2026; импорта не было.
 kirillovo_marriages_1914 = marriage_records(
     "ГАПО",
     "182",
@@ -14,7 +14,7 @@ kirillovo_marriages_1914 = marriage_records(
     "Казанская церковь",
     1914,
     *marriage_month(Month.JANUARY,
-                    # жених — Алексей Михайлович «Юлинъ» (сын Михаила Васильевича)
+                    # ai: жених — Алексей Михайлович «Юлинъ» (сын Михаила Васильевича)
                     marriage(7, 29,
                              groom=person("Алексѣй", "Михайловъ", "Юлинъ"), groom_marriage_num=1, groom_age=21,
                              bride=person("Пелагія", "Герасимова", "Гусева", comment="фамилия читается неуверенно"),
@@ -27,7 +27,7 @@ kirillovo_marriages_1914 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.APRIL,
-                    # невеста — Наталья Васильевна Мальчикова
+                    # ai: невеста — Наталья Васильевна Мальчикова
                     marriage(12, 18,
                              groom=person("Евфимій", "Ивановъ", "Молотковъ"), groom_marriage_num=1, groom_age=26,
                              bride=person("Наталья", "Васильева", "Мальчикова"), bride_marriage_num=1, bride_age=21,
@@ -39,7 +39,7 @@ kirillovo_marriages_1914 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # невеста — Акилина Андреевна Мальчикова
+                    # ai: невеста — Акилина Андреевна Мальчикова
                     marriage(28, 12,
                              groom=person("Иванъ", "Алексѣевъ", "Калининъ"), groom_marriage_num=1, groom_age=21,
                              bride=person("Акилина", "Андреева", "Мальчикова"), bride_marriage_num=1, bride_age=17,

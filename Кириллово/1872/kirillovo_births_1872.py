@@ -1,10 +1,10 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, MAIDEN, SOLDIER
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1872 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1872 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
 
 kirillovo_births_1872 = birth_records(
     "ГАПО",
@@ -16,8 +16,8 @@ kirillovo_births_1872 = birth_records(
     1872,
     *birth_month(
         Month.FEBRUARY,
-        # сверено по скану 05.10.2026 (л. 73об, ж. №12): совпадает; отец ясно «Аѳонасій Ивановъ Мальчиковъ» (в браке
-        # 1869 №3 с Марфой Андреевной Мальчиковой его фамилия читалась «Мякининъ»); крестил иерей Павел Кротков
+        # ai: сверено по скану 05.10.2026 (л. 73об, ж. №12): совпадает; отец ясно «Аѳонасій Ивановъ Мальчиковъ» (в браке
+        # ai: 1869 №3 с Марфой Андреевной Мальчиковой его фамилия читалась «Мякининъ»); крестил иерей Павел Кротков
         birth(
             12,
             Gender.FEMALE,
@@ -28,14 +28,14 @@ kirillovo_births_1872 = birth_records(
             mother=person("Марфа", "Андреева"),
             god_parent1=person("Александр", "Трофимов", last_name_orig="Баранов"),
             god_parent2=person("Ксения", "Андреева"),
-            comment="Ребёнок записан как «Агафья Афанасьева Мальчикова»; дата (под вопросом в источнике)",
+            comment="Ребёнок записан как «Агафья Афанасьева Мальчикова»; дата (под вопросом в источнике)", reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (05.10.2026) по скану (альбом «1872 (ГАПО 182-5-732)», pk 1348) — записи первой
-    # волны, которых не было в импорте. Ч. 1 — лл. 69об–93, 120 рождений, прочитана целиком. Книга пишет «казенный
-    # крестьянинъ», умолчания файла остались от импорта («экономический»). Вся запись — на левой странице разворота.
+    # ai: Дописано при сплошном проходе (05.10.2026) по скану (альбом «1872 (ГАПО 182-5-732)», pk 1348) — записи первой
+    # ai: волны, которых не было в импорте. Ч. 1 — лл. 69об–93, 120 рождений, прочитана целиком. Книга пишет «казенный
+    # ai: крестьянинъ», умолчания файла остались от импорта («экономический»). Вся запись — на левой странице разворота.
     *birth_month(Month.JANUARY,
-                 # мать — Евдокия Емельяновна Мальчикова (брак 1860); Михаил умер 11.03.1872 (смерть м. №9)?
+                 # ai: мать — Евдокия Емельяновна Мальчикова (брак 1860); Михаил умер 11.03.1872 (смерть м. №9)?
                  birth(1, Gender.MALE, 1, 1,
                        child=person("Михаилъ"),
                        father=person("Матѳей", "Стефановъ", "Ѳетисовъ"),
@@ -47,8 +47,8 @@ kirillovo_births_1872 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.JUNE,
-                 # «Алексѣй Ивановъ Янинъ» с женой Параскевой Феодосиевной = Алексей Даниилович Янин? (Гоголев Бор; в 1871
-                 # — «Прокопіевъ»); Акилина умерла 24.06.1872 (смерть ж. №17)
+                 # ai: «Алексѣй Ивановъ Янинъ» с женой Параскевой Феодосиевной = Алексей Даниилович Янин? (Гоголев Бор; в 1871
+                 # ai: — «Прокопіевъ»); Акилина умерла 24.06.1872 (смерть ж. №17)
                  birth(28, Gender.FEMALE, 2, 2,
                        child=person("Акилина"),
                        father=person("Алексѣй", "Ивановъ", "Янинъ", residence="Гоголев Бор", comment="так в подлиннике; он же: Алексей Даниилович Янин? (в Гоголевом Бору есть и Алексей Прокофьевич Слѣповъ — восприемник 1878)"),
@@ -58,7 +58,7 @@ kirillovo_births_1872 = birth_records(
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                        page="79об",
                        reviewed=False),
-                 # Михаил Андреянович Янин («Сырцевъ»)
+                 # ai: Михаил Андреянович Янин («Сырцевъ»)
                  birth(29, Gender.FEMALE, 2, 4,
                        child=person("Акилина"),
                        father=person("Михаилъ", "Андреяновъ", "Сырцевъ", comment="он же: Михаил Андреянович Янин"),
@@ -70,7 +70,7 @@ kirillovo_births_1872 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.JULY,
-                 # Константин Яковлевич Поздняков (= Мальчиков); восприемница — его дочь Анастасия
+                 # ai: Константин Яковлевич Поздняков (= Мальчиков); восприемница — его дочь Анастасия
                  birth(34, Gender.FEMALE, 10, 10,
                        child=person("Марія"),
                        father=person("Константинъ", "Яковлевъ", "Поздняковъ", comment="он же: Константин Яковлевич Мальчиков"),
@@ -80,7 +80,7 @@ kirillovo_births_1872 = birth_records(
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                        page="82об",
                        reviewed=False),
-                 # Яков Андреевич Янин (Гоголев Бор); восприемница — его сестра Агафья Андреевна Морозова, урожд. Янина
+                 # ai: Яков Андреевич Янин (Гоголев Бор); восприемница — его сестра Агафья Андреевна Морозова, урожд. Янина
                  birth(37, Gender.FEMALE, 20, 20,
                        child=person("Акилина"),
                        father=person("Яковъ", "Андреевъ", "Янинъ", residence="Гоголев Бор"),
@@ -90,7 +90,7 @@ kirillovo_births_1872 = birth_records(
                        priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                        page="82об",
                        reviewed=False),
-                 # Андрей Константинович Мальчиков (брак 1860 с Анастасией Леонтьевной Бубенчиковой)
+                 # ai: Андрей Константинович Мальчиков (брак 1860 с Анастасией Леонтьевной Бубенчиковой)
                  birth(36, Gender.MALE, 24, 26,
                        child=person("Илія"),
                        father=person("Андрей", "Константиновъ", "Мальчиковъ", status=SOLDIER, comment="солдат в бессрочном отпуску"),
@@ -102,7 +102,7 @@ kirillovo_births_1872 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.AUGUST,
-                 # Герасим Яковлевич Поздняков (= Мальчиков)
+                 # ai: Герасим Яковлевич Поздняков (= Мальчиков)
                  birth(38, Gender.MALE, 5, 6,
                        child=person("Иванъ"),
                        father=person("Герасимъ", "Яковлевъ", "Поздняковъ", comment="он же: Герасим Яковлевич Мальчиков"),
@@ -114,7 +114,7 @@ kirillovo_births_1872 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.SEPTEMBER,
-                 # Козьма Андреянович Мальчиков; восприемница — Гликерия Степановна, жена его сына Матфея
+                 # ai: Козьма Андреянович Мальчиков; восприемница — Гликерия Степановна, жена его сына Матфея
                  birth(48, Gender.FEMALE, 30, 30,
                        child=person("Наталія"),
                        father=person("Козьма", "Андріановъ", "Мальчиковъ", comment="в подлиннике «Косма»"),

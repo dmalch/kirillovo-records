@@ -25,7 +25,7 @@ kirillovo_marriages_1844 = marriage_records(
                 witness1=person("Василий", "Герасимов", last_name_orig="Мальчиков"),
                 witness2=person("Иона", "Герасимов", last_name_orig="Мальчиков"),
                 witness3=person("Стефан", "Филиппов", last_name_orig="Бачков"),
-                witness4=person("Андрей", "Васильев", last_name_orig="Мальчиков"),
+                witness4=person("Андрей", "Васильев", last_name_orig="Мальчиков"), reviewed=False,
             ),
             marriage(
                 10,
@@ -37,7 +37,7 @@ kirillovo_marriages_1844 = marriage_records(
                 witness1=person("Иосиф", "Сидоров", last_name_orig="Фокин"),
                 witness2=person("Александр", "Трафимов", last_name_orig="Калягин"),
                 witness3=person("Андриан", "Григорьев", last_name_orig="Мальчиков"),
-                witness4=person("Иван", "Нестеров", last_name_orig="Щеплинин"),
+                witness4=person("Иван", "Нестеров", last_name_orig="Щеплинин"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -69,7 +69,7 @@ kirillovo_marriages_1844 = marriage_records(
                 witness1=person("Стефан", "Митрофанов", last_name_orig="Верхов"),
                 witness2=person("Василий", "Дмитриев", last_name_orig="Мальчиков"),
                 witness3=person("Михаил", "Герасимов", last_name_orig="Суханкин"),
-                witness4=person("Григорий", "Прокопьев", last_name_orig="Исагулев", comment="Прокоптев — вероятно Прокопьев"),
+                witness4=person("Григорий", "Прокопьев", last_name_orig="Исагулев", comment="Прокоптев — вероятно Прокопьев"), reviewed=False,
             ),
 
         ),
@@ -91,7 +91,7 @@ kirillovo_marriages_1844 = marriage_records(
             ),
             marriage(
                 30,
-                10,
+                10, reviewed=False,
                 groom=person("Семен", "Стефанов", last_name_orig="Карасев"),
                 groom_marriage_num=1,
                 bride=person("Екатерина", "Васильева", last_name_orig="Мальчикова"),
@@ -114,14 +114,14 @@ kirillovo_marriages_1844 = marriage_records(
                 witness1=person("Аверьян", "Петров", last_name_orig="Горбатов"),
                 witness2=person("Абрам", "Григорьев", last_name_orig="Фомин"),
                 witness3=person("Ивлий", "Романов", last_name_orig="Сапронов"),
-                witness4=person("Никита", "Павлов", last_name_orig="Гришаев"),
+                witness4=person("Никита", "Павлов", last_name_orig="Гришаев"), reviewed=False,
             ),
         ),
         *marriage_month(
             Month.NOVEMBER,
             marriage(
                 45,
-                5,
+                5, reviewed=False,
                 groom=person("Стефан", "Ефимов", last_name_orig="Рыбкин"),
                 groom_marriage_num=1,
                 bride=person("Ирина", "Герасимова", last_name_orig="Мальчикова"),
@@ -141,15 +141,15 @@ kirillovo_marriages_1844 = marriage_records(
                 witness1=person("Филипп", "Артемов", last_name_orig="Калинин"),
                 witness2=person("Илья", "Павлов", last_name_orig="Мальчиков"),
                 witness3=person("Яков", "Васильев", last_name_orig="Колдаев"),
-                witness4=person("Ефим", "Андреев", last_name_orig="Колдаев"),
+                witness4=person("Ефим", "Андреев", last_name_orig="Колдаев"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1844 (ЦГАРМ 57-6-261)», pk 1353; ч. 2 — кадры 40–54,
-    # поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1844 (ЦГАРМ 57-6-261)», pk 1353; ч. 2 — кадры 40–54,
+    # ai: поручители на лицевой стороне) — брак, которого не было в импорте из таблицы
     *page("533об",
           *marriage_month(Month.JANUARY,
-                          # поручители — Андрей (Андриан) и Емельян Григорьевичи Мальчиковы
+                          # ai: поручители — Андрей (Андриан) и Емельян Григорьевичи Мальчиковы
                           marriage(7, 21,
                                    groom=person("Андрей", "Ивановъ", "Арѳиновъ", comment="фамилия читается неуверенно"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Прасковья", "Романова", "Познякова"), bride_marriage_num=1, bride_age=18,

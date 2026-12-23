@@ -14,7 +14,7 @@ kirillovo_deaths_1850 = death_records(
     1850,
     *page(
         "?",
-        *death_month(Month.APRIL, death(5, Gender.FEMALE, 1, 3, deceased=person("Анисия", "Яковлева", last_name_orig="Мальчикова", status=WIDOW), age=73, cause_of_death=NATURAL)),
+        *death_month(Month.APRIL, death(5, Gender.FEMALE, 1, 3, deceased=person("Анисия", "Яковлева", last_name_orig="Мальчикова", status=WIDOW), age=73, cause_of_death=NATURAL, reviewed=False)),
         *death_month(
             Month.SEPTEMBER,
             death(
@@ -26,14 +26,14 @@ kirillovo_deaths_1850 = death_records(
                 age=18,
                 relatives=[relative(person("Ион", "Герасимов", last_name_orig="Мальчиков"), Relationship.FATHER)],
                 cause_of_death=DIARRHEA,
-                comment="возраст 18 или 1 г?",
+                comment="возраст 18 или 1 г?", reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по сканам Яндекс.Архива (57-1-425а)
+    # ai: Дописано при сплошном проходе (02.10.2026) по сканам Яндекс.Архива (57-1-425а)
     *page("?",
           *death_month(Month.MARCH,
-                       # Григорий — сын Дмитрия Михайловича Янина, род. 2.02.1850 (рожд. м. №11)
+                       # ai: Григорий — сын Дмитрия Михайловича Янина, род. 2.02.1850 (рожд. м. №11)
                        death(5, Gender.MALE, 7, 9,
                              deceased=person("Григорій", status=PEASANT_SON), age="½",
                              relatives=[relative(person("Димитрій", "Михайловъ", "Янинъ"), Relationship.FATHER)],
@@ -42,7 +42,7 @@ kirillovo_deaths_1850 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # Акилина — дочь Карпа Антоновича Янина («Сырцевъ»), род. 5.06.1850 (рожд. ж. №51)
+                       # ai: Акилина — дочь Карпа Антоновича Янина («Сырцевъ»), род. 5.06.1850 (рожд. ж. №51)
                        death(18, Gender.FEMALE, 27, 27,
                              deceased=person("Акилина", status=PEASANT_DAUGHTER),
                              relatives=[relative(person("Карпъ", "Антоновъ", "Сырцевъ", comment="так в подлиннике; Карп Антонович Янин"), Relationship.FATHER)],
@@ -51,7 +51,7 @@ kirillovo_deaths_1850 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.AUGUST,
-                       # Иоанн — сын Егора Денисовича Янина («Сырцевъ»), род. 29.05.1850 (рожд. м. №43)
+                       # ai: Иоанн — сын Егора Денисовича Янина («Сырцевъ»), род. 29.05.1850 (рожд. м. №43)
                        death(38, Gender.MALE, 19, 21,
                              deceased=person("Іоаннъ", status=PEASANT_SON), age="3 мес",
                              relatives=[relative(person("Егоръ", "Денисовъ", "Сырцевъ", comment="так в подлиннике; Егор Денисович Янин"), Relationship.FATHER)],

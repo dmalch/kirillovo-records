@@ -3,13 +3,13 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, CONSUMPTION, NATURAL
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, PEASANT_SON
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Death #68 (female, Праскева): relative is «вдова солдатка Анисия Петрова Мальчикова» — no relationship type stated.
-# Since Анисия is the one reporting and she is a widow, she could be mother; relationship inferred as MOTHER.
-# Death #89 (male, Иона): no relative listed.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Death #68 (female, Праскева): relative is «вдова солдатка Анисия Петрова Мальчикова» — no relationship type stated.
+# ai: Since Анисия is the one reporting and she is a widow, she could be mother; relationship inferred as MOTHER.
+# ai: Death #89 (male, Иона): no relative listed.
 
 kirillovo_deaths_1865 = death_records(
     "ГАПО",
@@ -30,7 +30,7 @@ kirillovo_deaths_1865 = death_records(
             age=15,
             relatives=[relative(person("Анисия", "Петрова", last_name_orig="Мальчикова"), Relationship.MOTHER)],
             cause_of_death=CONSUMPTION,
-            comment="Родственница — вдова солдатка; дата погребения не указана в источнике; отношение восстановлено как мать",
+            comment="Родственница — вдова солдатка; дата погребения не указана в источнике; отношение восстановлено как мать", reviewed=False,
         ),
     ),
     *death_month(
@@ -43,13 +43,13 @@ kirillovo_deaths_1865 = death_records(
             deceased=person("Иона", "Герасимов", last_name_orig="Мальчиков"),
             age=45,
             cause_of_death=CONSUMPTION,
-            comment="Родственник не указан в источнике; дата погребения не указана в источнике",
+            comment="Родственник не указан в источнике; дата погребения не указана в источнике", reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (03.10.2026) по оригиналу Яндекс.Архива (сводное дело cffbc917-…)
+    # ai: Дописано при сплошном проходе (03.10.2026) по оригиналу Яндекс.Архива (сводное дело cffbc917-…)
     *page("?",
           *death_month(Month.MARCH,
-                       # Андрей — сын Семена Емельяновича Мальчикова, род. 28.11.1864 (рожд. 1864 м. №121)
+                       # ai: Андрей — сын Семена Емельяновича Мальчикова, род. 28.11.1864 (рожд. 1864 м. №121)
                        death(23, Gender.MALE, 18, None,
                              deceased=person("Андрей", status=PEASANT_SON), age="2 мес",
                              relatives=[relative(person("Семенъ", "Емельяновъ", "Мальчиковъ"), Relationship.FATHER)],
@@ -59,11 +59,11 @@ kirillovo_deaths_1865 = death_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *death_month(Month.DECEMBER,
-                       # Ѳедора Емельяновна Мальчикова, жена Ефима Алексеевича Киселева (брак 1839 №17)
+                       # ai: Ѳедора Емельяновна Мальчикова, жена Ефима Алексеевича Киселева (брак 1839 №17)
                        death(71, Gender.FEMALE, 8, None,
                              deceased=person("Ѳедора", "Емельянова"), age=48,
                              relatives=[relative(person("Еѳимъ", "Алексѣевъ", "Киселевъ"), Relationship.HUSBAND)],

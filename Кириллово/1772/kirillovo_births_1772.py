@@ -5,7 +5,7 @@ from verso.ru.dsl.statuses import DYACHOK, ECON_PEASANT_FEMALE, ECON_PEASANT_MAL
 kirillovo_births_1772 = birth_records(
     "ГАРО", "627", "255", "13", "Кириллово", "Успенская",
     1772,
-    # Книга 31 — Дімитрій Артеміевъ
+    # ai: Книга 31 — Дімитрій Артеміевъ
     *book("31", person("Дімитрій", "Артеміевъ"),
     *page("13",
           *birth_month(Month.JANUARY,
@@ -139,7 +139,7 @@ kirillovo_births_1772 = birth_records(
                        ),
           ),
     ),
-    # Книга 84 — Дімитрій Артеміевъ
+    # ai: Книга 84 — Дімитрій Артеміевъ
     *book("84", person("Дімитрій", "Артеміевъ"),
     *page("49",
           *birth_month(Month.JULY,
@@ -151,7 +151,7 @@ kirillovo_births_1772 = birth_records(
                        ),
           ),
     ),
-    # Книга 86 — Иванъ Петровъ
+    # ai: Книга 86 — Иванъ Петровъ
     *book("86", person("Иванъ", "Петровъ"),
     *page("51",
           *birth_month(Month.JANUARY,

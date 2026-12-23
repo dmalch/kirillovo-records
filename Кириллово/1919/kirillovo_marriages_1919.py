@@ -6,7 +6,7 @@ kirillovo_marriages_1919 = marriage_records(
     1919,
     *page("?",
           *marriage_month(Month.NOVEMBER,
-                          marriage(72, 17,
+                          marriage(72, 17, reviewed=False,
                                    groom=person("Афанасий", "Михайлов", last_name_orig="Мальчиков"),
                                    groom_marriage_num=1,
                                    groom_age=19,
@@ -20,18 +20,18 @@ kirillovo_marriages_1919 = marriage_records(
         residence="Кириллово",
     ),
     civil=True,
-    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
-    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
-    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
+    # ai: --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
+    # ai: kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
+    # ai: фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
     *marriage_month(Month.JANUARY,
                     marriage(None, 18,
                              groom=person("Яков", None, "Андреев"), groom_marriage_num=1,
                              bride=person("Анна", "Филиппова", "Байкова"), bride_marriage_num=1,
                              case="д.40", page="л.5", reviewed=False),
                  ),
-    # --- ГАПО Р-2854-17-14 (второй экземпляр книги браков Кирилловского ВИКа 1919–1921), акты с жителями
-    # Кириллова, прочитанные по скану 07.12.2026 (reviewed=False до вычитки владельцем). Год — год регистрации;
-    # дата церковного брака при поздней регистрации — в comment=. Прежний OCR-импорт д.14 заменён этим чтением.
+    # ai: --- ГАПО Р-2854-17-14 (второй экземпляр книги браков Кирилловского ВИКа 1919–1921), акты с жителями
+    # ai: Кириллова, прочитанные по скану 07.12.2026 (reviewed=False до вычитки владельцем). Год — год регистрации;
+    # ai: дата церковного брака при поздней регистрации — в comment=. Прежний OCR-импорт д.14 заменён этим чтением.
     *marriage_month(Month.MAY,
                     marriage(2, 3,
                              groom=person("Иван", None, "Лошкомоев", comment="отчество сокращено: «Порф.»"),

@@ -3,11 +3,11 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (GOSUDARSTVENNYJ_PEASANT_FEMALE, GOSUDARSTVENNYJ_PEASANT_MALE,
                                    HIEREUS)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-732, альбом
-# Photos «1875 (ГАПО 182-5-732)» (pk 1262), ч. 2 — лл. 270об–278, 38 браков (январь 7, февраль 9, май 4, июнь 2,
-# октябрь 4, ноябрь 12); прочитана целиком 24.10.2026; импорта не было. Жених и невеста — на левой странице, поручители —
-# на правой. Венчал настоятель свящ. Василий Иоаннов Ремезов (в июне — и свящ. Поликарп Архангельский). Самсон Наумович
-# Янин — поручитель в четырёх браках года и сам венчается 4 июня вторым браком.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-732, альбом
+# ai: Photos «1875 (ГАПО 182-5-732)» (pk 1262), ч. 2 — лл. 270об–278, 38 браков (январь 7, февраль 9, май 4, июнь 2,
+# ai: октябрь 4, ноябрь 12); прочитана целиком 24.10.2026; импорта не было. Жених и невеста — на левой странице, поручители —
+# ai: на правой. Венчал настоятель свящ. Василий Иоаннов Ремезов (в июне — и свящ. Поликарп Архангельский). Самсон Наумович
+# ai: Янин — поручитель в четырёх браках года и сам венчается 4 июня вторым браком.
 kirillovo_marriages_1875 = marriage_records(
     "ГАПО",
     "182",
@@ -17,7 +17,7 @@ kirillovo_marriages_1875 = marriage_records(
     "Казанская церковь",
     1875,
     *marriage_month(Month.JANUARY,
-                    # поручитель по жениху — Стефан Емельянович Мальчиков
+                    # ai: поручитель по жениху — Стефан Емельянович Мальчиков
                     marriage(4, 19,
                              groom=person("Андрей", "Ивановъ", "Дыркинъ"), groom_marriage_num=1, groom_age=20,
                              bride=person("Евдокія", "Стефанова", "Журавлева"), bride_marriage_num=1, bride_age=20,
@@ -29,7 +29,7 @@ kirillovo_marriages_1875 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.FEBRUARY,
-                    # поручитель по жениху — Николай Константинович Мальчиков («Малахаевъ»)
+                    # ai: поручитель по жениху — Николай Константинович Мальчиков («Малахаевъ»)
                     marriage(9, 7,
                              groom=person("Семенъ", "Матвѣевъ", "Егоровъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Варвара", "Семенова", "Куранова"), bride_marriage_num=1, bride_age=18,
@@ -41,7 +41,7 @@ kirillovo_marriages_1875 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.MAY,
-                    # поручитель по жениху — Самсон Наумович Янин
+                    # ai: поручитель по жениху — Самсон Наумович Янин
                     marriage(18, 4,
                              groom=person("Иванъ", "Антоновъ", "Шашковъ", comment="фамилия читается неуверенно"),
                              groom_marriage_num=2, groom_age=43,
@@ -55,7 +55,7 @@ kirillovo_marriages_1875 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.JUNE,
-                    # Самсон Наумович Янин, вторым браком; жена Мария Федоровна умерла 1.03.1888 (смерть 1888 ж. №11)
+                    # ai: Самсон Наумович Янин, вторым браком; жена Мария Федоровна умерла 1.03.1888 (смерть 1888 ж. №11)
                     marriage(21, 4,
                              groom=person("Самсонъ", "Наумовъ", "Янинъ"), groom_marriage_num=2, groom_age=48,
                              bride=person("Марія", "Ѳедорова", "Курочкина"), bride_marriage_num=2, bride_age=52,
@@ -68,7 +68,7 @@ kirillovo_marriages_1875 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.OCTOBER,
-                    # поручитель по невесте — Стефан Емельянович Мальчиков
+                    # ai: поручитель по невесте — Стефан Емельянович Мальчиков
                     marriage(26, 29,
                              groom=person("Петръ", "Семеновъ", "Карнюшковъ", residence="Кирилловские Выселки", comment="фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=18,
@@ -83,7 +83,7 @@ kirillovo_marriages_1875 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # поручитель по жениху — Самсон Наумович Янин; жених — «Шипиковъ» 1887 (рожд. м. №36)
+                    # ai: поручитель по жениху — Самсон Наумович Янин; жених — «Шипиковъ» 1887 (рожд. м. №36)
                     marriage(32, 5,
                              groom=person("Димитрій", "Романовъ", "Шипкинъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Матрона", "Яковлева", "Бубенчикова"), bride_marriage_num=1, bride_age=18,
@@ -94,7 +94,7 @@ kirillovo_marriages_1875 = marriage_records(
                              priest=person("Василій", "Іоанновъ", "Ремезовъ", status=HIEREUS),
                              page="276об",
                              reviewed=False),
-                    # поручитель по невесте — Самсон Наумович Янин
+                    # ai: поручитель по невесте — Самсон Наумович Янин
                     marriage(34, 9,
                              groom=person("Матвѣй", "Кириловъ", "Кочетковъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Васса", "Иванова", "Глазкова"), bride_marriage_num=1, bride_age=20,

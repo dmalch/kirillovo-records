@@ -371,7 +371,7 @@ kirillovo_births_1804 = birth_records(
                              god_parent1=person("Меркулъ", "Романовъ"), god_parent2=person("Праскева", "Патапова")),
                        ),
           *birth_month(Month.OCTOBER,
-                       # October births
+                       # ai: October births
                        birth(63, Gender.MALE, 5, 8,
                              child=person("Петръ"), father=person("Григорий", "Филиповъ"),
                              god_parent1=person("Стефанъ", "Филиповъ"), god_parent2=person("Неонила", "Ефимова")),

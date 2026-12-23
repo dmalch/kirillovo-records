@@ -19,7 +19,7 @@ kirillovo_deaths_1837 = death_records(
                 34,
                 Gender.MALE,
                 24,
-                None,
+                None, reviewed=False,
                 deceased=person("Василий"),
                 age=2,
                 relatives=[relative(person("Андреян", "Денисов", last_name_orig="Янин"), Relationship.FATHER)],
@@ -36,7 +36,7 @@ kirillovo_deaths_1837 = death_records(
                 deceased=person("Настасья", "Акимова", last_name_orig="Мальчикова"),
                 age=1,
                 relatives=[relative(person("Аким", "Григорьев", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=SMALLPOX,
+                cause_of_death=SMALLPOX, reviewed=False,
             ),
             death(
                 38,
@@ -46,7 +46,7 @@ kirillovo_deaths_1837 = death_records(
                 deceased=person("Михаил", "Андрианов", last_name_orig="Мальчиков"),
                 age=4,
                 relatives=[relative(person("Андриан", "Григорьев", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=SMALLPOX,
+                cause_of_death=SMALLPOX, reviewed=False,
             ),
             death(
                 49,
@@ -56,7 +56,7 @@ kirillovo_deaths_1837 = death_records(
                 deceased=person("Акилина", "Петрова", last_name_orig="Мальчикова"),
                 age=1,
                 relatives=[relative(person("Петр", "Григорьев", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=SMALLPOX,
+                cause_of_death=SMALLPOX, reviewed=False,
             ),
         ),
         *death_month(
@@ -69,14 +69,14 @@ kirillovo_deaths_1837 = death_records(
                 deceased=person("Иван", "Васильев", last_name_orig="Мальчиков"),
                 age=0.5,
                 relatives=[relative(person("Василий", "Дмитриев", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=SMALLPOX,
+                cause_of_death=SMALLPOX, reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1837 (ЦГАРМ 57-6-172)», pk 1360)
+    # ai: Дописано при сплошном проходе по скану (альбом «1837 (ЦГАРМ 57-6-172)», pk 1360)
     *page("688об",
           *death_month(Month.FEBRUARY,
-                       # Иван — сын Семена Агаповича Крапивникова и Акилины Павловны Мальчиковой (род. 1836, м. №87)
+                       # ai: Иван — сын Семена Агаповича Крапивникова и Акилины Павловны Мальчиковой (род. 1836, м. №87)
                        death(2, Gender.MALE, 23, None,
                              deceased=person("Иванъ", status=PEASANT_SON), age=0.5,
                              relatives=[relative(person("Семенъ", "Агаповъ", "Крапивниковъ"), Relationship.FATHER)],

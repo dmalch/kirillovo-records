@@ -5,7 +5,7 @@ from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_GIRL, ECON_P
 kirillovo_births_1798 = birth_records(
     "ГАТО", "1049", "10", "77", "Кириллово", "Успенская",
     1798,
-    # Книга 657 — Степанъ Козминъ
+    # ai: Книга 657 — Степанъ Козминъ
     *book("657", person("Степанъ", "Козминъ"),
           *page("1",
                 *birth_month_year(Month.NOVEMBER, 1797,
@@ -228,7 +228,7 @@ kirillovo_births_1798 = birth_records(
                              ),
                 ),
     ),
-    # Книга 659 — Николай Степановъ
+    # ai: Книга 659 — Николай Степановъ
     *book("659", person("Николай", "Степановъ"),
           *page("5",
                 *birth_month_year(Month.NOVEMBER, 1797,

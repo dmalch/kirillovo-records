@@ -7,7 +7,7 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, ECON_
 kirillovo_deaths_1791 = death_records(
     "ГАРО", "627", "298", "26", "Кириллово", "Успенская",
     1791,
-    # Книга 1 — Стефан Казмин
+    # ai: Книга 1 — Стефан Казмин
     *book("1", person("Стефан", "Казмин"),
           *page("4",
                 *death_month_year(Month.DECEMBER, 1790,
@@ -104,7 +104,7 @@ kirillovo_deaths_1791 = death_records(
                              ),
                 ),
           ),
-    # Книга 2 — Николай Стефанов
+    # ai: Книга 2 — Николай Стефанов
     *book("2", person("Николай", "Стефанов"),
           *page("8",
                 *death_month_year(Month.DECEMBER, 1790,

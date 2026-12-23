@@ -2,8 +2,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-302, альбом
-# Photos «1911 (ГАПО 182-5-302)» (pk 1302), ч. 2 — лл. 199–206об, 32 брака, прочитана целиком 26.10.2026; импорта не было.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-302, альбом
+# ai: Photos «1911 (ГАПО 182-5-302)» (pk 1302), ч. 2 — лл. 199–206об, 32 брака, прочитана целиком 26.10.2026; импорта не было.
 kirillovo_marriages_1911 = marriage_records(
     "ГАПО",
     "182",
@@ -13,7 +13,7 @@ kirillovo_marriages_1911 = marriage_records(
     "Казанская церковь",
     1911,
     *marriage_month(Month.JANUARY,
-                    # поручитель по невесте — Тимофей Михайлович «Юлинъ»
+                    # ai: поручитель по невесте — Тимофей Михайлович «Юлинъ»
                     marriage(1, 7,
                              groom=person("Иванъ", "Матвѣевъ", "Осиповъ"), groom_marriage_num=2, groom_age=37,
                              bride=person("Пелагія", "Иванова", "Пархина"), bride_marriage_num=2,
@@ -23,7 +23,7 @@ kirillovo_marriages_1911 = marriage_records(
                              witness4=person("Тимоѳей", "Михайловъ", "Юлинъ", side=Side.BRIDE),
                              page="199",
                              reviewed=False),
-                    # поручитель по невесте — Дмитрий Андреевич «Кистенев» (= Малахаев)
+                    # ai: поручитель по невесте — Дмитрий Андреевич «Кистенев» (= Малахаев)
                     marriage(3, 23,
                              groom=person("Тимоѳей", "Николаевъ", "Кубышкинъ"), groom_age=21,
                              bride=person("Домна", "Григорьева", "Щетинина"), bride_marriage_num=1,
@@ -35,7 +35,7 @@ kirillovo_marriages_1911 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.SEPTEMBER,
-                    # поручитель по невесте — Иван Николаевич «Кистенев» (= Малахаев)
+                    # ai: поручитель по невесте — Иван Николаевич «Кистенев» (= Малахаев)
                     marriage(10, 28,
                              groom=person("Иванъ", "Тимоѳеевъ", "Силуяновъ"), groom_marriage_num=2, groom_age=43,
                              bride=person("Татіана", "Ѳеодорова", "Паршина"), bride_marriage_num=2, bride_age=29,
@@ -47,7 +47,7 @@ kirillovo_marriages_1911 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.OCTOBER,
-                    # Николай Васильевич Мальчиков × Ольга Федоровна Янина
+                    # ai: Николай Васильевич Мальчиков × Ольга Федоровна Янина
                     marriage(12, 31,
                              groom=person("Николай", "Васильевъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=20,
                              bride=person("Ольга", "Ѳеодорова", "Янина"), bride_marriage_num=1,
@@ -59,7 +59,7 @@ kirillovo_marriages_1911 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # жених — Егор Семенович «Юлинъ» (сын Семена Васильевича, брак 1892?)
+                    # ai: жених — Егор Семенович «Юлинъ» (сын Семена Васильевича, брак 1892?)
                     marriage(18, 4,
                              groom=person("Егоръ", "Семеновъ", "Юлинъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Матрона", "Михайлова", "Буланчикова", comment="фамилия читается неуверенно"),
@@ -70,7 +70,7 @@ kirillovo_marriages_1911 = marriage_records(
                              witness4=person("Михаилъ", None, "Цыгановъ", side=Side.BRIDE),
                              page="203об",
                              reviewed=False),
-                    # жених — Владимир Павлович «Кистенев»; поручитель по невесте — Федор Самсонович Янин
+                    # ai: жених — Владимир Павлович «Кистенев»; поручитель по невесте — Федор Самсонович Янин
                     marriage(21, 6,
                              groom=person("Владиміръ", "Павловъ", "Кистеневъ"), groom_marriage_num=1, groom_age=20,
                              bride=person("Акилина", "Васильева", "Куранова"), bride_marriage_num=1, bride_age=17,

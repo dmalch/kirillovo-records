@@ -2,12 +2,12 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
                           person)
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, MAIDEN, ZHONKA
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Record #9 (male): незаконнорождённый (illegitimate) — no father; godparent2"Екатерина Алексеевна?" uncertain.
-# Record #48 (male): Леонтий — father name uncertain (Мишанков?).
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Record #9 (male): незаконнорождённый (illegitimate) — no father; godparent2"Екатерина Алексеевна?" uncertain.
+# ai: Record #48 (male): Леонтий — father name uncertain (Мишанков?).
 
 kirillovo_births_1865 = birth_records(
     "ГАПО",
@@ -28,7 +28,7 @@ kirillovo_births_1865 = birth_records(
             mother=person("Ирина", "Егорова", last_name_orig="Лапшина"),
             god_parent1=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
             god_parent2=person("Екатерина", "Алексеевна?", comment="Отчество неточно: «Алексеевна?»"),
-            comment="Незаконнорождённый; имя отца не указано; отчество крестной матери под вопросом",
+            comment="Незаконнорождённый; имя отца не указано; отчество крестной матери под вопросом", reviewed=False,
         ),
     ),
     *birth_month(
@@ -42,7 +42,7 @@ kirillovo_births_1865 = birth_records(
             father=person("Петр", "Акимов", last_name_orig="Мальчиков"),
             mother=person("Марина", "Агапова"),
             god_parent1=person("Косма", "Григорьев", last_name_orig="Мальчиков"),
-            god_parent2=person("Наталья", "Петрова"),
+            god_parent2=person("Наталья", "Петрова"), reviewed=False,
         ),
         birth(
             48,
@@ -53,7 +53,7 @@ kirillovo_births_1865 = birth_records(
             father=person("Григорий", "Максимов", last_name_orig="Мишанков", comment="Фамилия неточна: «Мишанков?»"),
             mother=person("Фекла", "Зотова"),
             god_parent1=person("Василий", "Степанов", last_name_orig="Кошелев"),
-            god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+            god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
         ),
     ),
     *birth_month(
@@ -67,7 +67,7 @@ kirillovo_births_1865 = birth_records(
             father=person("Егор", "Константинов", last_name_orig="Мальчиков"),
             mother=person("Анастасия", "Иларионова"),
             god_parent1=person("Илья", "Павлов", last_name_orig="Мальчиков"),
-            god_parent2=person("Анастасия", "Леонтьева"),
+            god_parent2=person("Анастасия", "Леонтьева"), reviewed=False,
         ),
     ),
     *birth_month(
@@ -81,15 +81,15 @@ kirillovo_births_1865 = birth_records(
             father=person("Степан", "Емельянов", last_name_orig="Мальчиков"),
             mother=person("Мавра", "Андреева", last_name_orig="Бурлина", comment="Фамилия в квадратных скобках — восстановлена"),
             god_parent1=person("Иван", "Иванов", last_name_orig="Бурлин"),
-            god_parent2=person("Елена", "Федорова"),
+            god_parent2=person("Елена", "Федорова"), reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (03.10.2026) по оригиналам Яндекс.Архива (сводное дело cffbc917-…, Кириллово =
-    # сканы 417–498; номер скана в comment) — записи первой волны, которых не было в импорте из таблицы. Найдены поиском
-    # фамилий и имён замужних дочерей по OCR, прочитаны по скану.
+    # ai: Дописано при сплошном проходе (03.10.2026) по оригиналам Яндекс.Архива (сводное дело cffbc917-…, Кириллово =
+    # ai: сканы 417–498; номер скана в comment) — записи первой волны, которых не было в импорте из таблицы. Найдены поиском
+    # ai: фамилий и имён замужних дочерей по OCR, прочитаны по скану.
     *page("?",
           *birth_month(Month.JANUARY,
-                       # мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина
+                       # ai: мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина
                        birth(3, Gender.MALE, 3, 5,
                              child=person("Іоаннъ"),
                              father=person("Игнатъ", "Ивановъ", "Ладыгинъ"),
@@ -99,8 +99,8 @@ kirillovo_births_1865 = birth_records(
                              priest=person("Андрей", last_name_orig="Тихомировъ", status=HIEREUS),
                              comment="скан 419",
                              reviewed=False),
-                       # отец «Ѳеодоръ Ивановъ Сырцевъ» с женой Марией Назаровой; в 1866 (рожд. м. №115) тот же отец с той же
-                       # женой записан «Поздняковъ», восприемник — Константин Яковлевич. Скорее Поздняков, не Янин
+                       # ai: отец «Ѳеодоръ Ивановъ Сырцевъ» с женой Марией Назаровой; в 1866 (рожд. м. №115) тот же отец с той же
+                       # ai: женой записан «Поздняковъ», восприемник — Константин Яковлевич. Скорее Поздняков, не Янин
                        birth(8, Gender.MALE, 8, 10,
                              child=person("Георгій"),
                              father=person("Ѳеодоръ", "Ивановъ", "Сырцевъ", comment="в 1866 — «Поздняковъ»; Янин ли — сомнительно"),
@@ -112,7 +112,7 @@ kirillovo_births_1865 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.APRIL,
-                       # восприемник — Константин Яковлевич («Поздняковъ»; в 1859 «Мальчиковъ»)
+                       # ai: восприемник — Константин Яковлевич («Поздняковъ»; в 1859 «Мальчиковъ»)
                        birth(24, Gender.FEMALE, 17, 18,
                              child=person("Ирина"),
                              father=person("Андрей", "Ефремовъ", "Спиряевъ"),
@@ -124,7 +124,7 @@ kirillovo_births_1865 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JUNE,
-                       # Сергей Карпович Янин («Сверцевъ»); восприемница — его сестра Ксения Карповна
+                       # ai: Сергей Карпович Янин («Сверцевъ»); восприемница — его сестра Ксения Карповна
                        birth(52, Gender.MALE, 28, 29,
                              child=person("Петръ"),
                              father=person("Сергѣй", "Карповъ", "Сырцевъ", comment="в подлиннике «Сверцевъ»; он же: Сергей Карпович Янин"),
@@ -136,7 +136,7 @@ kirillovo_births_1865 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.AUGUST,
-                       # Михаил Андреянович Янин («Сырцовъ»)
+                       # ai: Михаил Андреянович Янин («Сырцовъ»)
                        birth(58, Gender.FEMALE, 1, 2,
                              child=person("Параскева"),
                              father=person("Михаилъ", "Андріановъ", "Сырцовъ", comment="он же: Михаил Андреянович Янин"),
@@ -146,7 +146,7 @@ kirillovo_births_1865 = birth_records(
                              priest=person("Андрей", last_name_orig="Тихомировъ", status=HIEREUS),
                              comment="скан 441",
                              reviewed=False),
-                       # Константин Яковлевич («Поздняковъ»)
+                       # ai: Константин Яковлевич («Поздняковъ»)
                        birth(60, Gender.FEMALE, 3, 4,
                              child=person("Ольга"),
                              father=person("Константинъ", "Яковлевъ", "Поздняковъ", comment="он же: Константин Яковлевич Мальчиков (1859)"),
@@ -158,7 +158,7 @@ kirillovo_births_1865 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # мать — Татиана Несторовна Мальчикова, жена Андрея Ивлиевича Романова
+                       # ai: мать — Татиана Несторовна Мальчикова, жена Андрея Ивлиевича Романова
                        birth(92, Gender.FEMALE, 30, 31,
                              child=person("Параскева"),
                              father=person("Андрей", "Ивліевъ", "Романовъ"),

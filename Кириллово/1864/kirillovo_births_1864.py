@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, MAIDEN, SOLDIER,
                                    SOLDIER_WIFE, ZHONKA)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1864 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1864 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
 
 kirillovo_births_1864 = birth_records(
     "ГАПО",
@@ -27,7 +27,7 @@ kirillovo_births_1864 = birth_records(
             father=person("Косма", "Андрианов", last_name_orig="Мальчиков"),
             mother=person("Пелагея", "Андреева"),
             god_parent1=person("Матфей", "Афанасьев", last_name_orig="Тавостин", comment="Фамилия неточна: «Тавостин?»"),
-            god_parent2=person("Варвара", "Николаева", status=ZHONKA),
+            god_parent2=person("Варвара", "Николаева", status=ZHONKA), reviewed=False,
         ),
     ),
     *birth_month(
@@ -41,7 +41,7 @@ kirillovo_births_1864 = birth_records(
             father=person("Петр", "Акимов", last_name_orig="Мальчиков"),
             mother=person("Марина", "Агапова"),
             god_parent1=person("Иван", "Васильев", last_name_orig="Сидоров"),
-            god_parent2=person("Анастасия", "Петрова", status=MAIDEN),
+            god_parent2=person("Анастасия", "Петрова", status=MAIDEN), reviewed=False,
         ),
     ),
     *birth_month(
@@ -55,14 +55,14 @@ kirillovo_births_1864 = birth_records(
             father=person("Семеон", "Емельянов", last_name_orig="Мальчиков"),
             mother=person("Акилина", "Степанова"),
             god_parent1=person("Иван", "Васильев", last_name_orig="Кошкин"),
-            god_parent2=person("Екатерина", "Васильева", status=ZHONKA),
+            god_parent2=person("Екатерина", "Васильева", status=ZHONKA), reviewed=False,
         ),
     ),
-    # Дописано при сплошном проходе (03.10.2026) по скану (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы. С июля крестит новый иерей Андрей Тихомиров.
+    # ai: Дописано при сплошном проходе (03.10.2026) по скану (альбом «1864 (ЦГАРМ 57-6-477)», pk 1344; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы. С июля крестит новый иерей Андрей Тихомиров.
     *page("?",
           *birth_month(Month.FEBRUARY,
-                       # восприемник — Семен Емельянович Мальчиков
+                       # ai: восприемник — Семен Емельянович Мальчиков
                        birth(42, Gender.MALE, 21, 22,
                              child=person("Василій"),
                              father=person("Артамонъ", "Ивановъ", "Богачевъ"),
@@ -72,7 +72,7 @@ kirillovo_births_1864 = birth_records(
                              priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                              comment="кадр 11 альбома; номер в подлиннике не виден",
                              reviewed=False),
-                       # восприемник — Петр Евдокимович Мальчиков
+                       # ai: восприемник — Петр Евдокимович Мальчиков
                        birth(44, Gender.MALE, 21, 22,
                              child=person("Гавріилъ"),
                              father=person("Илья", "Васильевъ", "Тепляковъ"),
@@ -84,7 +84,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.MAY,
-                       # мать — Ксения Карповна Янина (брак 1858 №7); отец «отданный въ военную службу»
+                       # ai: мать — Ксения Карповна Янина (брак 1858 №7); отец «отданный въ военную службу»
                        birth(42, Gender.FEMALE, 11, 12,
                              child=person("Гликерія"),
                              father=person("Андрей", "Никифоровъ", "Бѣловъ", status=SOLDIER, comment="«отданный въ военную службу»"),
@@ -94,7 +94,7 @@ kirillovo_births_1864 = birth_records(
                              priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                              comment="кадр 16 альбома",
                              reviewed=False),
-                       # восприемники — Самсон Наумович (здесь «Галкинъ») и жена Ѳедора Антоновича Янина («Сырцева»)
+                       # ai: восприемники — Самсон Наумович (здесь «Галкинъ») и жена Ѳедора Антоновича Янина («Сырцева»)
                        birth(55, Gender.MALE, 15, 17,
                              child=person("Димитрій"),
                              father=person("Назаръ", "Никитинъ", "Голубевъ"),
@@ -104,7 +104,7 @@ kirillovo_births_1864 = birth_records(
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              comment="кадр 17 альбома",
                              reviewed=False),
-                       # мать — Ѳеодосия Андреяновна Мальчикова, жена Игната Андреевича Тришина (брак 1856 №7)
+                       # ai: мать — Ѳеодосия Андреяновна Мальчикова, жена Игната Андреевича Тришина (брак 1856 №7)
                        birth(44, Gender.FEMALE, 23, 24,
                              child=person("Ѳеодосія"),
                              father=person("Игнатъ", "Андреевъ", "Тришинъ"),
@@ -116,7 +116,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JUNE,
-                       # Сергей Карпович Янин («Сырцевъ»); Иоанн умер 17.06.1864 (смерть м. №99)
+                       # ai: Сергей Карпович Янин («Сырцевъ»); Иоанн умер 17.06.1864 (смерть м. №99)
                        birth(62, Gender.MALE, 13, 14,
                              child=person("Іоаннъ"),
                              father=person("Сергѣй", "Карповъ", "Сырцевъ", comment="он же: Сергей Карпович Янин"),
@@ -126,7 +126,7 @@ kirillovo_births_1864 = birth_records(
                              priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                              comment="кадр 19 альбома",
                              reviewed=False),
-                       # восприемник — Самсон Наумович («Галкинъ»)
+                       # ai: восприемник — Самсон Наумович («Галкинъ»)
                        birth(63, Gender.MALE, 13, 14,
                              child=person("Петръ"),
                              father=person("Максимъ", "Ѳеодоровъ", "Кацураевъ", comment="фамилия читается неуверенно"),
@@ -136,7 +136,7 @@ kirillovo_births_1864 = birth_records(
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              comment="кадр 19 альбома",
                              reviewed=False),
-                       # Евдоким Емельянович Мальчиков (фамилия в подлиннике читается иначе); ср. импорт 1862 ж. №89
+                       # ai: Евдоким Емельянович Мальчиков (фамилия в подлиннике читается иначе); ср. импорт 1862 ж. №89
                        birth(57, Gender.FEMALE, 21, 22,
                              child=person("Агриппина"),
                              father=person("Евдокимъ", "Емельяновъ", "Мальчиковъ", comment="фамилия в подлиннике читается «Сидоровъ»?"),
@@ -148,7 +148,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JULY,
-                       # мать — Матрена Андреяновна Мальчикова, жена Ермолая Афанасьевича Тавостина
+                       # ai: мать — Матрена Андреяновна Мальчикова, жена Ермолая Афанасьевича Тавостина
                        birth(67, Gender.FEMALE, 11, 12,
                              child=person("Марина"),
                              father=person("Ермолай", "Аѳанасьевъ", "Тавостинъ"),
@@ -160,7 +160,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.AUGUST,
-                       # мать — Евдокия Емельяновна Мальчикова (брак 1860 №3)
+                       # ai: мать — Евдокия Емельяновна Мальчикова (брак 1860 №3)
                        birth(78, Gender.FEMALE, 22, 23,
                              child=person("Наталія"),
                              father=person("Матвѣй", "Стефановъ", "Ѳетисовъ"),
@@ -172,7 +172,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.SEPTEMBER,
-                       # восприемник — Самсон Наумович Янин
+                       # ai: восприемник — Самсон Наумович Янин
                        birth(93, Gender.FEMALE, 19, 20,
                              child=person("Софія"),
                              father=person("Игнатъ", "Ефимовъ", "Кленинъ"),
@@ -184,7 +184,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # восприемник — «… Андреевъ Янинъ» из Гоголева Бора (имя не разобрано)
+                       # ai: восприемник — «… Андреевъ Янинъ» из Гоголева Бора (имя не разобрано)
                        birth(88, Gender.FEMALE, 5, 6,
                              child=person("Пелагія"),
                              father=person("Аѳанасій", last_name_orig="Глушицынъ", residence="Гоголев Бор", comment="отчество не разобрано"),
@@ -196,7 +196,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.NOVEMBER,
-                       # восприемник — Самсон Наумович («Галкинъ»)
+                       # ai: восприемник — Самсон Наумович («Галкинъ»)
                        birth(110, Gender.MALE, 1, 3,
                              child=person("Маринъ"),
                              father=person("Сафроній", "Ивановъ", "Поздняковъ"),
@@ -208,7 +208,7 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.DECEMBER,
-                       # восприемница — «женка Екатерина Андреева Мальчикова»
+                       # ai: восприемница — «женка Екатерина Андреева Мальчикова»
                        birth(109, Gender.FEMALE, 12, 13,
                              child=person("Анна"),
                              father=person("Панкратій", "Андреевъ", "Калинкинъ"),
@@ -220,11 +220,11 @@ kirillovo_births_1864 = birth_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1344)
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1344)
     *page("?",
           *birth_month(Month.FEBRUARY,
-                       # мать — Феодора Федоровна Янина (брак 1861 №3, жених «Михаилъ Ивановъ Каверинъ»; в 1863 —
-                       # «Михаила Иванова Каверкина дочь Васса»)
+                       # ai: мать — Феодора Федоровна Янина (брак 1861 №3, жених «Михаилъ Ивановъ Каверинъ»; в 1863 —
+                       # ai: «Михаила Иванова Каверкина дочь Васса»)
                        birth(25, Gender.FEMALE, 28, 29,
                              child=person("Матрона"),
                              father=person("Матвѣй", "Ивановъ", "Каверкинъ", comment="так в подлиннике; в 1861 и 1863 — «Михаилъ»"),

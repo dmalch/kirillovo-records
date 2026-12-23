@@ -19,7 +19,7 @@ kirillovo_deaths_1852 = death_records(
                 40,
                 Gender.MALE,
                 22,
-                24,
+                24, reviewed=False,
                 deceased=person("Петр", "Родионов", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 age="2 мес",
                 relatives=[relative(person("Родион", "Алексеев", last_name_orig="Янин" ), None)],
@@ -28,14 +28,14 @@ kirillovo_deaths_1852 = death_records(
         ),
         *death_month(
             Month.OCTOBER,
-            death(53, Gender.MALE, 28, 30, deceased=person("Андрей", "Иванов", last_name_orig="Мальчиков"), age=75, cause_of_death=NATURAL),
+            death(53, Gender.MALE, 28, 30, deceased=person("Андрей", "Иванов", last_name_orig="Мальчиков"), age=75, cause_of_death=NATURAL, reviewed=False),
         ),
     ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *death_month(Month.AUGUST,
-                       # Петр — сын Гавриила Ивановича Романова и Мелании Романовны Яниной, род. 21.11.1851
+                       # ai: Петр — сын Гавриила Ивановича Романова и Мелании Романовны Яниной, род. 21.11.1851
                        death(37, Gender.MALE, 12, 14,
                              deceased=person("Петръ", status=PEASANT_SON, residence="Гоголев Бор"), age="½",
                              relatives=[relative(person("Гавріилъ", "Ивановъ", "Романовъ"), Relationship.FATHER)],

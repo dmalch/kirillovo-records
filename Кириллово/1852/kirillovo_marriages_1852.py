@@ -24,7 +24,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Константин", "Казьмин", last_name_orig="Мальчиков"),
                 witness2=person("Василий", "Яковлев"),
                 witness3=person("Емельян", "Григорьев", last_name_orig="Мальчиков"),
-                witness4=person("Василий", "Стефанов", last_name_orig="Кашелев"),
+                witness4=person("Василий", "Стефанов", last_name_orig="Кашелев"), reviewed=False,
             ),
             marriage(
                 15,
@@ -36,7 +36,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Зеновий", "Васильев", last_name_orig="Рыбкин"),
                 witness2=person("Петр", "Григорьев", last_name_orig="Мальчиков"),
                 witness3=person("Ефим", "Васильев", last_name_orig="Рыбкин"),
-                witness4=person("Казьма", "Матвеев", last_name_orig="Батюков"),
+                witness4=person("Казьма", "Матвеев", last_name_orig="Батюков"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -51,7 +51,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Конон", "Михайлов", last_name_orig="Куранов"),
                 witness2=person("Иван", "Михайлов", last_name_orig="Куранов"),
                 witness3=person("Терентий", "Степанов", last_name_orig="Куранов"),
-                witness4=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
+                witness4=person("Казьма", "Андреянов", last_name_orig="Мальчиков"), reviewed=False,
             ),
             marriage(
                 23,
@@ -63,7 +63,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Степан", "Михайлов", last_name_orig="Мальчиков"),
                 witness2=person("Никита", "Игнатов", last_name_orig="Гараскин"),
                 witness3=person("Феодор", "Прокопьев", last_name_orig="Степанов"),
-                witness4=person("Иван", "Прокопьев", last_name_orig="Степанов"),
+                witness4=person("Иван", "Прокопьев", last_name_orig="Степанов"), reviewed=False,
             ),
             marriage(
                 28,
@@ -75,7 +75,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Тимофей", "Григорьев", last_name_orig="Фомин"),
                 witness2=person("Абрам", "Григорьев", last_name_orig="Фомин"),
                 witness3=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
-                witness4=person("Феодор", "Иванов", last_name_orig="Шевляпин"),
+                witness4=person("Феодор", "Иванов", last_name_orig="Шевляпин"), reviewed=False,
             ),
             marriage(
                 26,
@@ -89,7 +89,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Иван", "Андреев", last_name_orig="Костиков"),
                 witness2=person("Семен", "Иванов", last_name_orig="Костиков"),
                 witness3=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
-                witness4=person("Яков", "Иванов", last_name_orig="Костиков"),
+                witness4=person("Яков", "Иванов", last_name_orig="Костиков"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -104,11 +104,11 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Казьма", "Денисов", last_name_orig="Киселев"),
                 witness2=person("Василий", "Васильев", last_name_orig="Малахин"),
                 witness3=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
-                witness4=person("Максим", "Петров", last_name_orig="Тупов"),
+                witness4=person("Максим", "Петров", last_name_orig="Тупов"), reviewed=False,
             ),
             marriage(
                 34,
-                21,
+                21, reviewed=False,
                 groom=person("Трафим", "Пимонов", last_name_orig="Бубенчиков"),
                 groom_marriage_num=1,
                 bride=person("Феврония", "Петрова", last_name_orig="Мальчикова"),
@@ -131,7 +131,7 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Архип", "Ефимов", last_name_orig="Сапроников"),
                 witness2=person("Илья", "Павлов", last_name_orig="Мальчиков"),
                 witness3=person("Иван", "Платонов", last_name_orig="Куранов"),
-                witness4=person("Алексей", "Петров", last_name_orig="Белов"),
+                witness4=person("Алексей", "Петров", last_name_orig="Белов"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -146,11 +146,11 @@ kirillovo_marriages_1852 = marriage_records(
                 witness1=person("Василий", "Потапов", last_name_orig="Праньков"),
                 witness2=person("Андрей", "Иванов", last_name_orig="Углов"),
                 witness3=person("Иван", "Евсигнеев", last_name_orig="Баклушин"),
-                witness4=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
+                witness4=person("Казьма", "Андреянов", last_name_orig="Мальчиков"), reviewed=False,
             ),
             marriage(
                 56,
-                10,
+                10, reviewed=False,
                 groom=person("Сергей", "Дементьев", last_name_orig="Ладыгин"),
                 groom_marriage_num=1,
                 bride=person("Пелагея", "Семенова", last_name_orig="Мальчикова"),
@@ -162,7 +162,7 @@ kirillovo_marriages_1852 = marriage_records(
             ),
             marriage(
                 39,
-                2,
+                2, reviewed=False,
                 groom=person("Михаил", "Григорьев", last_name_orig="Тихонов"),
                 groom_age=23,
                 bride=person("Варвара", "Андреева", last_name_orig="Янина", residence="д. Гоголев Бор"),

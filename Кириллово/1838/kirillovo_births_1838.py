@@ -18,7 +18,7 @@ kirillovo_births_1838 = birth_records(
                 6,
                 Gender.FEMALE,
                 19,
-                23,
+                23, reviewed=False,
                 child=person("Татьяна"),
                 father=person("Иона", "Герасимов", last_name_orig="Маслов"),
                 mother=person("Акилина", "Потапова"),
@@ -32,7 +32,7 @@ kirillovo_births_1838 = birth_records(
                 18,
                 Gender.MALE,
                 19,
-                20,
+                20, reviewed=False,
                 child=person("Федор"),
                 father=person("Казма", "Гаврилов"),
                 mother=person("Акилина", "Михайлова"),
@@ -46,7 +46,7 @@ kirillovo_births_1838 = birth_records(
                 35,
                 Gender.MALE,
                 15,
-                20,
+                20, reviewed=False,
                 child=person("Алексей"),
                 father=person("Трофим", "Егоров", last_name_orig="Баранов"),
                 mother=person("Евдокия", "Ермолаева"),
@@ -62,14 +62,14 @@ kirillovo_births_1838 = birth_records(
                 father=person("Филипп", "Андреев", last_name_orig="Калинин"),
                 mother=person("Агрипина", "Семенова", comment="Агрипина Семенова [Мальчикова?]"),
                 god_parent1=person("Нестер", "Дмитриев", last_name_orig="Мальчиков"),
-                god_parent2=person("Ксения", "Поликарпова", last_name_orig="Липатова"),
+                god_parent2=person("Ксения", "Поликарпова", last_name_orig="Липатова"), reviewed=False,
             ),
 
             birth(
                 36,
                 Gender.MALE,
                 17,
-                20,
+                20, reviewed=False,
                 child=person("Василий"),
                 father=person("Андрей", "Денисов", last_name_orig="Янин"),
                 mother=person("Евдокия", "Иванова"),
@@ -83,7 +83,7 @@ kirillovo_births_1838 = birth_records(
                 44,
                 Gender.MALE,
                 25,
-                25,
+                25, reviewed=False,
                 child=person("Егор"),
                 father=person("Игнат", "Семенов", last_name_orig="Бородин"),
                 mother=person("Ирина", "Михайлова"),
@@ -95,7 +95,7 @@ kirillovo_births_1838 = birth_records(
                 46,
                 Gender.MALE,
                 27,
-                28,
+                28, reviewed=False,
                 child=person("Семен"),
                 father=person("Стефан", "Артемов"),
                 mother=person("Анна", "Спиридонова"),
@@ -109,7 +109,7 @@ kirillovo_births_1838 = birth_records(
                 38,
                 Gender.FEMALE,
                 13,
-                15,
+                15, reviewed=False,
                 child=person("Гликерия"),
                 father=person("Федор", "Герасимов", last_name_orig="Маслов"),
                 mother=person("Ирина", "Герасимова"),
@@ -125,7 +125,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Моисей", "Герасимов", last_name_orig="Крепивников"),
                 mother=person("Васса", "Алексеева"),
                 god_parent1=person("Константин", "Казмин", last_name_orig="Мальчиков"),
-                god_parent2=person("Ксения", "Поникарова", last_name_orig="Макушина"),
+                god_parent2=person("Ксения", "Поникарова", last_name_orig="Макушина"), reviewed=False,
             ),
             birth(
                 42,
@@ -136,7 +136,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Петр", "Григорьев", last_name_orig="Мальчиков"),
                 mother=person("Ксения", "Васильева"),
                 god_parent1=person("Семен", "Поникаров", last_name_orig="Макушин"),
-                god_parent2=person("Феодора", "Емельянова", last_name_orig="Мальчикова"),
+                god_parent2=person("Феодора", "Емельянова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -150,7 +150,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Иона", "Герасимов", last_name_orig="Мальчиков"),
                 mother=person("Акилина", "Романова"),
                 god_parent1=person("Ефрем", "Петров", last_name_orig="Хуртин"),
-                god_parent2=person("Феврония", "Герасимова", last_name_orig="Мальчикова"),
+                god_parent2=person("Феврония", "Герасимова", last_name_orig="Мальчикова"), reviewed=False,
             ),
 
             birth(
@@ -162,7 +162,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Карп", "Антонов", last_name_orig="Хрипунов", comment="[Янин]"),
                 mother=person("Феврония", "Андреева"),
                 god_parent1=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
-                god_parent2=person("Ксения", "Антонова", last_name_orig="Хрипунова"),
+                god_parent2=person("Ксения", "Антонова", last_name_orig="Хрипунова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -176,7 +176,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Аким", "Григорьев", last_name_orig="Мальчиков", status=SOLDIER, comment="отданный в солдаты"),
                 mother=person("Екатерина", "Григорьева"),
                 god_parent1=person("Петр", "Григорьев", last_name_orig="Мальчиков"),
-                god_parent2=person("Ксения", "Стефанова", last_name_orig="Егорова"),
+                god_parent2=person("Ксения", "Стефанова", last_name_orig="Егорова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -185,7 +185,7 @@ kirillovo_births_1838 = birth_records(
                 83,
                 Gender.FEMALE,
                 31,
-                31,
+                31, reviewed=False,
                 child=person("Матрона"),
                 father=person("Иван", "Ермолаев", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Параскева", "Иванова"),
@@ -197,7 +197,7 @@ kirillovo_births_1838 = birth_records(
                 104,
                 Gender.MALE,
                 28,
-                28,
+                28, reviewed=False,
                 child=person("Нестер"),
                 father=person("Марк", "Алексеев", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Васса", "Федорова"),
@@ -216,7 +216,7 @@ kirillovo_births_1838 = birth_records(
                 father=person("Лукьян", "Михайлов", last_name_orig="Янин"),
                 mother=person("Пелагея", "Дмитриева"),
                 god_parent1=person("Агафон", "Алексеев", last_name_orig="Позняков"),
-                god_parent2=person("Дарья", "Иванова", last_name_orig="Сырцова"),
+                god_parent2=person("Дарья", "Иванова", last_name_orig="Сырцова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -230,13 +230,13 @@ kirillovo_births_1838 = birth_records(
                 father=person("Василий", "Григорьев", last_name_orig="Типлаков"),
                 mother=person("Пелагея", "Васильева"),
                 god_parent1=person("Емельян", "Емельянов", last_name_orig="Мальчиков"),
-                god_parent2=person("Настасья", "Харитонова", last_name_orig="Смирнова"),
+                god_parent2=person("Настасья", "Харитонова", last_name_orig="Смирнова"), reviewed=False,
             ),
             birth(
                 123,
                 Gender.MALE,
                 14,
-                18,
+                18, reviewed=False,
                 child=person("Павел"),
                 father=person("Сапрон", "Егоров", last_name_orig="Фомин"),
                 mother=person("Дарья", "Григорьева", comment="Дарья Григорьева [Рагожихина?]"),
@@ -245,13 +245,13 @@ kirillovo_births_1838 = birth_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1838 (ЦГАРМ 57-6-181)», pk 1287) — записи
-    # первой волны (Мальчиковы/Янины), которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе по скану (альбом «1838 (ЦГАРМ 57-6-181)», pk 1287) — записи
+    # ai: первой волны (Мальчиковы/Янины), которых не было в импорте из таблицы
     *page("375",
           *birth_month(Month.SEPTEMBER,
-                       # мать — Васса Михайловна Янина (брак 1836 №15); восприемники те же, что у близнецов
-                       # 1837 м. №25 / ж. №38, где отец — «Софон Егоров Гераскин». Здесь отчество отца
-                       # записано «Лаврентьевъ»
+                       # ai: мать — Васса Михайловна Янина (брак 1836 №15); восприемники те же, что у близнецов
+                       # ai: 1837 м. №25 / ж. №38, где отец — «Софон Егоров Гераскин». Здесь отчество отца
+                       # ai: записано «Лаврентьевъ»
                        birth(90, Gender.MALE, 15, 17,
                              child=person("Трофимъ"),
                              father=person("Сафронъ", "Лаврентьевъ", "Гарасинъ", comment="так в подлиннике; в 1836–1837 — «Сафронъ Егоровъ»"),
@@ -260,8 +260,8 @@ kirillovo_births_1838 = birth_records(
                              god_parent2=person("Ѳекла", "Васильева", "Кандакова"),
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              reviewed=False),
-                       # восприемница «Параскева Иванова Юнина» из Гоголева Бора — вероятно, Юлина, не Янина (ср. 1836
-                       # ж. №13 «Ксенія Ефремова Янина»)
+                       # ai: восприемница «Параскева Иванова Юнина» из Гоголева Бора — вероятно, Юлина, не Янина (ср. 1836
+                       # ai: ж. №13 «Ксенія Ефремова Янина»)
                        birth(92, Gender.MALE, 24, 24,
                              child=person("Ѳеодоръ"),
                              father=person("Андрей", "Ивановъ", "Мироновъ", residence="Гоголев Бор"),
@@ -274,8 +274,8 @@ kirillovo_births_1838 = birth_records(
           ),
     *page("376",
           *birth_month(Month.OCTOBER,
-                       # восприемник «Вонифатій Ефремовъ Юнинъ» — вероятно, Юлин из Гоголева Бора, не Янин; мать,
-                       # Прасковья Ефремовна, — возможно, его сестра
+                       # ai: восприемник «Вонифатій Ефремовъ Юнинъ» — вероятно, Юлин из Гоголева Бора, не Янин; мать,
+                       # ai: Прасковья Ефремовна, — возможно, его сестра
                        birth(96, Gender.MALE, 3, 3,
                              child=person("Алексѣй"),
                              father=person("Василій", "Егоровъ", "Козловъ", residence="Гоголев Бор"),

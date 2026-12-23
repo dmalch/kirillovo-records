@@ -37,7 +37,7 @@ kirillovo_marriages_1839 = marriage_records(
 
             marriage(
                 3,
-                18,
+                18, reviewed=False,
                 groom=person("Егор", "Даниилов", last_name_orig="Янин"),
                 groom_marriage_num=1,
                 bride=person("Праскева", "Васильева", last_name_orig="Паршина"),
@@ -51,7 +51,7 @@ kirillovo_marriages_1839 = marriage_records(
             ),
             marriage(
                 6,
-                20,
+                20, reviewed=False,
                 groom=person("Иван", "Ефимов", last_name_orig="Глумнушин"),
                 groom_marriage_num=1,
                 bride=person("Ирина", "Никифорова", last_name_orig="Зенина"),
@@ -66,7 +66,7 @@ kirillovo_marriages_1839 = marriage_records(
             ),
             marriage(
                 14,
-                25,
+                25, reviewed=False,
                 groom=person("Зиновий", "Иванов", last_name_orig="Липатов"),
                 groom_marriage_num=1,
                 bride=person("София", "Алексеева", last_name_orig="Янина", residence="д. Гоголев Бор"),
@@ -99,7 +99,7 @@ kirillovo_marriages_1839 = marriage_records(
                 witness1=person("Дмитрий", "Феодоров", last_name_orig="Агапкин"),
                 witness2=person("Николай", "Леонтьев", last_name_orig="Безруков"),
                 witness3=person("Поликарп", "Никитин", last_name_orig="Макушин"),
-                witness4=person("Григорий", "Федоров", last_name_orig="Чехин"),
+                witness4=person("Григорий", "Федоров", last_name_orig="Чехин"), reviewed=False,
             ),
             marriage(
                 18,
@@ -112,7 +112,7 @@ kirillovo_marriages_1839 = marriage_records(
                 witness1=person("Поликарп", "Никитин", last_name_orig="Макушин"),
                 witness2=person("Иван", "Феоктистов", last_name_orig="Архипов"),
                 witness3=person("Григорий", "Казмин", last_name_orig="Нистратов"),
-                witness4=person("Григорий", "Федоров", last_name_orig="Чехин"),
+                witness4=person("Григорий", "Федоров", last_name_orig="Чехин"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -129,7 +129,7 @@ kirillovo_marriages_1839 = marriage_records(
                 witness4=person("Зот", "Константинов", last_name_orig="Ламакин"),
                 groom_age=20,
                 bride_age=19,
-                comment="невеста - Пахтина?; поручитель 3: Яков? Михайлов Тютяев",
+                comment="невеста - Пахтина?; поручитель 3: Яков? Михайлов Тютяев", reviewed=False,
             ),
         ),
         *marriage_month(
@@ -148,11 +148,11 @@ kirillovo_marriages_1839 = marriage_records(
                 groom_age=23,
                 bride_age=22,
                 relatives=[relative(person("Филипп", "Иванов"), Relationship.FATHER, "невеста")],
-                comment="в документе Лукьян записан как Филиппов, должен быть Михайлов",
+                comment="в документе Лукьян записан как Филиппов, должен быть Михайлов", reviewed=False,
             ),
             marriage(
                 37,
-                13,
+                13, reviewed=False,
                 groom=person("Иван", "Яковлев", last_name_orig="Позняков"),
                 groom_marriage_num=1,
                 bride=person("Анисия", "Лаврентьева", last_name_orig="Никифорова"),
@@ -167,14 +167,14 @@ kirillovo_marriages_1839 = marriage_records(
             ),
         ),
     ),
-    # Дописано при сплошном проходе по скану (альбом «1839 (ЦГАРМ 57-6-192)», pk 1301; листы — по
-    # кадру от проверенных л. 413 и 444) — записи первой волны и свойство (Мальчиковы/Янины), которых не было
-    # в импорте из таблицы. В Гоголевом Бору писец (иерей Александр Халев) пишет «Юнинъ»: Янины ли
-    # это — не установлено; в 1845 тот же писец пишет «Юлинъ» (Ефимъ Ерасимовъ, Анна Трофимова) — вероятно, Юлины, не Янины (Ефремовичи, Дмитриевичи, Трофим в families/Янины.md не известны)
+    # ai: Дописано при сплошном проходе по скану (альбом «1839 (ЦГАРМ 57-6-192)», pk 1301; листы — по
+    # ai: кадру от проверенных л. 413 и 444) — записи первой волны и свойство (Мальчиковы/Янины), которых не было
+    # ai: в импорте из таблицы. В Гоголевом Бору писец (иерей Александр Халев) пишет «Юнинъ»: Янины ли
+    # ai: это — не установлено; в 1845 тот же писец пишет «Юлинъ» (Ефимъ Ерасимовъ, Анна Трофимова) — вероятно, Юлины, не Янины (Ефремовичи, Дмитриевичи, Трофим в families/Янины.md не известны)
     *page("433об",
           *marriage_month(Month.JANUARY,
-                          # жених — вдовец Федосьи Андреевны Мальчиковой (ум. 6.11.1838, смерть ж. №38),
-                          # отчим её сыновей Терентия (1836) и др.
+                          # ai: жених — вдовец Федосьи Андреевны Мальчиковой (ум. 6.11.1838, смерть ж. №38),
+                          # ai: отчим её сыновей Терентия (1836) и др.
                           marriage(13, 25,
                                    groom=person("Матвѣй", "Дорофеевъ", "Романовъ", residence="Гоголев Бор"), groom_marriage_num=2, groom_age=26,
                                    bride=person("Татіана", "Антипова", residence="Гоголев Бор"), bride_marriage_num=1, bride_age=23,
@@ -189,7 +189,7 @@ kirillovo_marriages_1839 = marriage_records(
           ),
     *page("440об",
           *marriage_month(Month.OCTOBER,
-                          # жених — «Вонифатій Ефремовъ Юнинъ», восприемник 1838 м. №96 (там тоже «Юнинъ»)
+                          # ai: жених — «Вонифатій Ефремовъ Юнинъ», восприемник 1838 м. №96 (там тоже «Юнинъ»)
                           marriage(32, 27,
                                    groom=person("Вонифатій", "Ефремовъ", "Юнинъ", residence="Гоголев Бор", comment="так в подлиннике; вероятно, Юлин (1845: ГБ «Юлинъ»), не Янин"), groom_marriage_num=2, groom_age=35,
                                    bride=person("Ѳеврония", "Ѳетисова", "Кондрашова", status=WIDOW, residence="Гоголев Бор", comment="фамилия читается неуверенно"), bride_marriage_num=2,

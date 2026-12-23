@@ -3,14 +3,14 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, NATURAL
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, PEASANT_DAUGHTER
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 3 — лл. 291–296
-# (архивная нумерация), 67 м. / 55 ж.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 3 — лл. 291–296
+# ai: (архивная нумерация), 67 м. / 55 ж.
 kirillovo_deaths_1830 = death_records(
     "ЦГАРМ", "57", "6", "134", "Кириллово", "Казанская",
     1830,
     *page("293",
           *death_month(Month.MAY,
-                       # Варвара Лукьяновна Янина, рожд. 05.12.1829 (1829 №204)
+                       # ai: Варвара Лукьяновна Янина, рожд. 05.12.1829 (1829 №204)
                        death(17, Gender.FEMALE, 30, None,
                              deceased=person("Варвара", status=PEASANT_DAUGHTER), age="6 мес",
                              relatives=[relative(person("Лукіянъ", "Михайловъ"), Relationship.FATHER)],
@@ -19,8 +19,8 @@ kirillovo_deaths_1830 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # вероятно, Параскева Андреевна, жена Ивана Феодосиевича Мальчикова (ИР 1828: 77 л.);
-                       # в табели года эта смерть — единственная женская в 75 лет. Опознание по имени — сверить с РС 8
+                       # ai: вероятно, Параскева Андреевна, жена Ивана Феодосиевича Мальчикова (ИР 1828: 77 л.);
+                       # ai: в табели года эта смерть — единственная женская в 75 лет. Опознание по имени — сверить с РС 8
                        death(18, Gender.FEMALE, 7, None,
                              deceased=person("Параскева", "Андреева"), age=75,
                              reviewed=False),
@@ -28,7 +28,7 @@ kirillovo_deaths_1830 = death_records(
           ),
     *page("294",
           *death_month(Month.AUGUST,
-                       # Евдокия Михайловна Мальчикова, рожд. 05.08.1829 (1829 №132)
+                       # ai: Евдокия Михайловна Мальчикова, рожд. 05.08.1829 (1829 №132)
                        death(30, Gender.FEMALE, 21, None,
                              deceased=person("Евдокія", status=PEASANT_DAUGHTER), age="6 мес",
                              relatives=[relative(person("Михаилъ", "Павловъ"), Relationship.FATHER)],

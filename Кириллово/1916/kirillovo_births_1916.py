@@ -1,10 +1,10 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, ZHONKA
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
-# Photos «1916 (ГАПО 182-5-574)» (pk 1251, 71 кадр по листам, лл. 250–318), ч. 1 — лл. 250об–279об, прочитана целиком
-# 26.10.2026; импорта не было. Л. 250об изорван. Крестили свящ. Николай Расказовский и Григорий Феодоровский; беженцы
-# Волынской губ. (с. Бытень Ковельского у.).
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины (и их родня по прозваниям). ГАПО 182-5-574, альбом
+# ai: Photos «1916 (ГАПО 182-5-574)» (pk 1251, 71 кадр по листам, лл. 250–318), ч. 1 — лл. 250об–279об, прочитана целиком
+# ai: 26.10.2026; импорта не было. Л. 250об изорван. Крестили свящ. Николай Расказовский и Григорий Феодоровский; беженцы
+# ai: Волынской губ. (с. Бытень Ковельского у.).
 kirillovo_births_1916 = birth_records(
     "ГАПО",
     "182",
@@ -14,7 +14,7 @@ kirillovo_births_1916 = birth_records(
     "Казанская церковь",
     1916,
     *birth_month(Month.JANUARY,
-                 # восприемник — Алексей Михайлович «Юлинъ»
+                 # ai: восприемник — Алексей Михайлович «Юлинъ»
                  birth(1, Gender.MALE, 30, 1, b_month=Month.DECEMBER, year=1915, k_month=Month.JANUARY, k_year=1916,
                        child=person("Іоаннъ"),
                        father=person("Петръ", "Васильевъ", "Егоровъ"),
@@ -23,7 +23,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Марѳа", None, "Гамичникова", status=ZHONKA, comment="отчество не дочитано"),
                        page="250об",
                        reviewed=False),
-                 # восприемник — Василий Андреевич Ладыгин («Серковъ»)
+                 # ai: восприемник — Василий Андреевич Ладыгин («Серковъ»)
                  birth(3, Gender.MALE, 3, 4,
                        child=person("Іоаннъ"),
                        father=person("Василій", "Ивановъ", "Абашовъ"),
@@ -32,7 +32,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Евдокія", "Николаева", status=ZHONKA, comment="фамилия не дочитана («Ев…кина»)"),
                        page="251об",
                        reviewed=False),
-                 # восприемница — Мария Леонтьевна, жена Григория Степановича Мальчикова
+                 # ai: восприемница — Мария Леонтьевна, жена Григория Степановича Мальчикова
                  birth(6, Gender.FEMALE, 18, 19,
                        child=person("Раиса"),
                        father=person("Василій", "Назаровъ", "Лисицынъ", comment="фамилия читается неуверенно"),
@@ -43,7 +43,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.FEBRUARY,
-                 # восприемник — Василий Степанович Мальчиков
+                 # ai: восприемник — Василий Степанович Мальчиков
                  birth(9, Gender.MALE, 14, 18,
                        child=person("Ѳеодоръ"),
                        father=person("Алексѣй", "Димитріевъ", "Спиряевъ"),
@@ -54,7 +54,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.MARCH,
-                 # отец — Иван Николаевич «Юлинъ» (жена Ксения, 1912)?; восприемник — Василий Андреевич Ладыгин («Серковъ»)
+                 # ai: отец — Иван Николаевич «Юлинъ» (жена Ксения, 1912)?; восприемник — Василий Андреевич Ладыгин («Серковъ»)
                  birth(15, Gender.FEMALE, 11, 12,
                        child=person("Дарія"),
                        father=person("Иванъ", "Николаевъ", "Юлинъ", comment="фамилия читается неуверенно («Ю…инъ»)"),
@@ -63,7 +63,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Ирина", "Иванова", status=ZHONKA, comment="фамилия не дочитана («Серова»?)"),
                        page="256об",
                        reviewed=False),
-                 # восприемник — Федор Герасимович Мальчиков
+                 # ai: восприемник — Федор Герасимович Мальчиков
                  birth(16, Gender.FEMALE, 14, 15,
                        child=person("Дарія"),
                        father=person("Александръ", "Ивановъ", "Бочковъ", comment="фамилия читается неуверенно"),
@@ -72,7 +72,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Анисія", "Филиппова", "Верхова", status=ZHONKA),
                        page="257об",
                        reviewed=False),
-                 # восприемница — Акилина Васильевна «Кистенева» (жена Владимира Павловича)
+                 # ai: восприемница — Акилина Васильевна «Кистенева» (жена Владимира Павловича)
                  birth(15, Gender.MALE, 27, 28,
                        child=person("Стефанъ"),
                        father=person("Каллистратъ", "Прокопьевъ", "Гагинъ", comment="«крестьянинъ села Красной Дубравы»; фамилия читается неуверенно"),
@@ -83,7 +83,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.APRIL,
-                 # восприемница — Екатерина Гавриловна «Юлина»
+                 # ai: восприемница — Екатерина Гавриловна «Юлина»
                  birth(20, Gender.FEMALE, 15, 16,
                        child=person("Александра"),
                        father=person("Гавріилъ", "Васильевъ", "Кисилевъ"),
@@ -92,7 +92,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Екатерина", "Гаврилова", "Юлина", status=ZHONKA, comment="жена Сергея Гавриловича «Юлина»? (вдова «Юлина» вышла 9.11.1916, брак №16)"),
                        page="259об",
                        reviewed=False),
-                 # Иван Васильевич Ладыгин («Серковъ»)
+                 # ai: Иван Васильевич Ладыгин («Серковъ»)
                  birth(21, Gender.MALE, 22, 23,
                        child=person("Георгій"),
                        father=person("Иванъ", "Васильевъ", "Серковъ", comment="он же: Иван Васильевич Ладыгин"),
@@ -103,7 +103,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.MAY,
-                 # Яков Васильевич Мальчиков и Параскева Ивановна
+                 # ai: Яков Васильевич Мальчиков и Параскева Ивановна
                  birth(29, Gender.FEMALE, 6, 7,
                        child=person("Пелагія"),
                        father=person("Іаковъ", "Васильевъ", "Мальчиковъ"),
@@ -112,7 +112,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Ирина", None, status=MAIDEN, comment="отчество и фамилия не дочитаны"),
                        page="261об",
                        reviewed=False),
-                 # восприемник — Яков Васильевич Мальчиков
+                 # ai: восприемник — Яков Васильевич Мальчиков
                  birth(31, Gender.FEMALE, 16, 17,
                        child=person("Елена"),
                        father=person("Максимъ", "Ивановъ", "Курановъ"),
@@ -121,7 +121,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Гликерія", "Иванова", "Куранова", status=MAIDEN, comment="отчество читается неуверенно"),
                        page="262об",
                        reviewed=False),
-                 # Михаил Матвеевич Мальчиков и Мавра Петровна
+                 # ai: Михаил Матвеевич Мальчиков и Мавра Петровна
                  birth(32, Gender.FEMALE, 28, 28,
                        child=person("Елена"),
                        father=person("Михаилъ", "Матѳеевъ", "Мальчиковъ"),
@@ -132,7 +132,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.JUNE,
-                 # беженцы Волынской губ.; восприемница — Акилина Васильевна «Кистенева»
+                 # ai: беженцы Волынской губ.; восприемница — Акилина Васильевна «Кистенева»
                  birth(27, Gender.MALE, 22, 23,
                        child=person("Іоаннъ"),
                        father=person("Іаковъ", "Димитріевъ", "Мурзановъ", comment="беженец Волынской губ.; фамилия читается неуверенно"),
@@ -143,7 +143,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.JULY,
-                 # восприемница — Акилина Васильевна «Кистенева»
+                 # ai: восприемница — Акилина Васильевна «Кистенева»
                  birth(28, Gender.MALE, 18, 19,
                        child=person("Илія"),
                        father=person("Петръ", "Карповъ", "Верховъ"),
@@ -154,7 +154,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.AUGUST,
-                 # восприемница — Акилина Васильевна «Кистенева»
+                 # ai: восприемница — Акилина Васильевна «Кистенева»
                  birth(49, Gender.FEMALE, 11, 12,
                        child=person("Марія"),
                        father=person("Петръ", "Ивановъ", "Бѣловъ"),
@@ -165,7 +165,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.OCTOBER,
-                 # Павел Степанович Мальчиков и Надежда Андреевна
+                 # ai: Павел Степанович Мальчиков и Надежда Андреевна
                  birth(57, Gender.FEMALE, 7, 8,
                        child=person("Пелагія"),
                        father=person("Павелъ", "Стефановъ", "Мальчиковъ"),
@@ -174,7 +174,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Евдокія", "Иванова", "Абашева", status=ZHONKA, comment="фамилия читается неуверенно"),
                        page="273об",
                        reviewed=False),
-                 # Федор Герасимович Мальчиков и Мавра Ивановна; Пелагия умерла 17.10.1916 (смерть ж. №45)
+                 # ai: Федор Герасимович Мальчиков и Мавра Ивановна; Пелагия умерла 17.10.1916 (смерть ж. №45)
                  birth(58, Gender.FEMALE, 11, 12,
                        child=person("Пелагія"),
                        father=person("Ѳеодоръ", "Герасимовъ", "Мальчиковъ"),
@@ -183,7 +183,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Наталья", "Михайлова", "Жиляева", status=ZHONKA, comment="имя и фамилия читаются неуверенно"),
                        page="273об",
                        reviewed=False),
-                 # Алексей Михайлович «Юлинъ» и Пелагия Герасимовна (брак 1914 №7)
+                 # ai: Алексей Михайлович «Юлинъ» и Пелагия Герасимовна (брак 1914 №7)
                  birth(60, Gender.FEMALE, 20, 21,
                        child=person("Анастасія"),
                        father=person("Алексѣй", "Михайловъ", "Юлинъ", comment="фамилия читается неуверенно («Ю…инъ»)"),
@@ -194,7 +194,7 @@ kirillovo_births_1916 = birth_records(
                        reviewed=False),
                  ),
     *birth_month(Month.DECEMBER,
-                 # Андрей Николаевич Мальчиков и Варвара Андреевна (рожд. 1915 м. №44)
+                 # ai: Андрей Николаевич Мальчиков и Варвара Андреевна (рожд. 1915 м. №44)
                  birth(68, Gender.FEMALE, 1, 2,
                        child=person("Екатерина"),
                        father=person("Андрей", "Николаевъ", "Мальчиковъ", comment="фамилия так («Мо…ровъ»?) — читается неуверенно; жена Варвара Андреевна, как в 1915"),
@@ -203,7 +203,7 @@ kirillovo_births_1916 = birth_records(
                        god_parent2=person("Евдокія", "Андреева", "Казеева", status=ZHONKA),
                        page="278об",
                        reviewed=False),
-                 # восприемник — Иван Михайлович Мальчиков
+                 # ai: восприемник — Иван Михайлович Мальчиков
                  birth(70, Gender.FEMALE, 4, 5,
                        child=person("Анна"),
                        father=person("Стефанъ", "Ивановъ", "Мурашовъ"),

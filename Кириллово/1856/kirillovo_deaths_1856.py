@@ -20,7 +20,7 @@ kirillovo_deaths_1856 = death_records(
                 13,
                 Gender.FEMALE,
                 26,
-                28,
+                28, reviewed=False,
                 deceased=person("Анастасия", "Иванова", last_name_orig="Янина", residence="д. Гоголев Бор"),
                 age=59,
                 relatives=[relative(person("Иван", "Алексеев", last_name_orig="Янин" ), None)],
@@ -32,7 +32,7 @@ kirillovo_deaths_1856 = death_records(
                 14,
                 Gender.FEMALE,
                 2,
-                4,
+                4, reviewed=False,
                 deceased=person("Мелания", "Данилова", last_name_orig="Янина", residence="д. Гоголев Бор"),
                 age="2 мес",
                 cause_of_death=COLIC,
@@ -48,7 +48,7 @@ kirillovo_deaths_1856 = death_records(
                 23,
                 deceased=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
                 age=38,
-                cause_of_death=CONSUMPTION,
+                cause_of_death=CONSUMPTION, reviewed=False,
             ),
             death(
                 46,
@@ -58,7 +58,7 @@ kirillovo_deaths_1856 = death_records(
                 deceased=person("Иван", "Андреев", last_name_orig="Мальчиков"),
                 age="1 мес",
                 relatives=[relative(person("Андрей", "Григорьев", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
             death(
                 47,
@@ -68,7 +68,7 @@ kirillovo_deaths_1856 = death_records(
                 deceased=person("Ефим", "Кузьмин", last_name_orig="Мальчиков"),
                 age=1,
                 relatives=[relative(person("Казма", "Адрианов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
         ),
         *death_month(
@@ -81,7 +81,7 @@ kirillovo_deaths_1856 = death_records(
                 deceased=person("Марина", "Ионова", last_name_orig="Мальчикова"),
                 age=2,
                 relatives=[relative(person("Иона", "Герасимов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
         ),
         *death_month(
@@ -94,15 +94,15 @@ kirillovo_deaths_1856 = death_records(
                 deceased=person("Евдокия", "Семенова", last_name_orig="Мальчикова"),
                 age="10 мес",
                 relatives=[relative(person("Семен", "Емельянов", last_name_orig="Мальчиков"), Relationship.FATHER)],
-                cause_of_death=COLIC,
+                cause_of_death=COLIC, reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1856 (ЦГАРМ 57-6-397)», pk 1306; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1856 (ЦГАРМ 57-6-397)», pk 1306; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *death_month(Month.APRIL,
-                       # Егор Денисович Янин — книга пишет его «Хрипуновъ» (прозвание Денисовичей)
+                       # ai: Егор Денисович Янин — книга пишет его «Хрипуновъ» (прозвание Денисовичей)
                        death(24, Gender.MALE, 3, 5,
                              deceased=person("Георгій", "Денисовъ", "Хрипуновъ", comment="в подлиннике «Егоръ»; он же: Егор Денисович Янин"),
                              age=35,
@@ -112,7 +112,7 @@ kirillovo_deaths_1856 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.MAY,
-                       # вдова Егора Денисовича Янина, пережила его на месяц
+                       # ai: вдова Егора Денисовича Янина, пережила его на месяц
                        death(25, Gender.FEMALE, 8, 10,
                              deceased=person("Параскева", "Васильева", "Хрипунова", status=WIDOW, comment="она же: Параскева Васильевна Янина, вдова Егора Денисовича"),
                              age=35,
@@ -122,7 +122,7 @@ kirillovo_deaths_1856 = death_records(
                              reviewed=False),
                        ),
           *death_month(Month.JUNE,
-                       # Иоанн — сын Феофилакта Агаповича Пухова и Варвары Несторовны Мальчиковой, род. 16.06.1856 (рожд. м. №43)
+                       # ai: Иоанн — сын Феофилакта Агаповича Пухова и Варвары Несторовны Мальчиковой, род. 16.06.1856 (рожд. м. №43)
                        death(37, Gender.MALE, 21, 23,
                              deceased=person("Іоаннъ", status=PEASANT_SON), age="5 дн",
                              relatives=[relative(person("Ѳеофилактъ", "Агаповъ", "Пуховъ"), Relationship.FATHER)],

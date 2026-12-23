@@ -24,7 +24,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
                 mother=person("Акилина", "Степанова"),
                 god_parent1=person("Иван", "Романов", last_name_orig="Спиряев"),
-                god_parent2=person("Екатерина", "Алексеева", last_name_orig="По?евкина", comment="По?евкина — часть фамилии нечитаема"),
+                god_parent2=person("Екатерина", "Алексеева", last_name_orig="По?евкина", comment="По?евкина — часть фамилии нечитаема"), reviewed=False,
             ),
             birth(
                 14,
@@ -36,7 +36,7 @@ kirillovo_births_1856 = birth_records(
                 mother=person("Ксения", "Лукьянова"),
                 god_parent1=person("Иван", "Парфентиев"),
                 god_parent2=person("Ксения", "Гаврилова", status=MAIDEN),
-                relatives=[relative(person("Гавриил", "Никифоров", status=DYACHOK), Relationship.FATHER, "восприемника №2")],
+                relatives=[relative(person("Гавриил", "Никифоров", status=DYACHOK), Relationship.FATHER, "восприемника №2")], reviewed=False,
             ),
         ),
         *birth_month(
@@ -45,7 +45,7 @@ kirillovo_births_1856 = birth_records(
                 30,
                 Gender.MALE,
                 14,
-                15,
+                15, reviewed=False,
                 child=person("Михаил"),
                 father=person("Родион", "Алексеев", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Пелагея", "Федорова"),
@@ -64,7 +64,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Григорий", "Евстафьев", last_name_orig="Кошелев"),
                 mother=person("Ирина", "Платонова"),
                 god_parent1=person("?", last_name_orig="Бельский", status=PRIEST, comment="священник ? Бельский — имя не указано"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 43,
@@ -75,7 +75,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Феофилакт", "Агапов", last_name_orig="Просов", comment="Феофолант Агапов Просов? [раньше был Крепивников]"),
                 mother=person("Варвара", "Нестерова", comment="[Мальчикова?]"),
                 god_parent1=person("Илья", "Павлов", last_name_orig="Мальчиков"),
-                god_parent2=person("Мария", "Фео?", last_name_orig="Калинина", comment="Мария Фео? Калинина — имя отчасти нечитаемо"),
+                god_parent2=person("Мария", "Фео?", last_name_orig="Калинина", comment="Мария Фео? Калинина — имя отчасти нечитаемо"), reviewed=False,
             ),
             birth(
                 44,
@@ -86,7 +86,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Никифор", "Максимов", last_name_orig="Трушин"),
                 mother=person("Домна", "Иванова"),
                 god_parent1=person("Марк", "Александров", comment="Марк Александров ? — фамилия нечитаема"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 47,
@@ -97,7 +97,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Степан", "Михайлов", last_name_orig="Мальчиков"),
                 mother=person("Анна", "Яковлева"),
                 god_parent1=person("Василий", "Евл?", comment="Пензенской губернии села Лундана Василий Евл? — имя неполное"),
-                god_parent2=person("Анна", "Антонова", last_name_orig="Ма?", comment="В МК: Анна Антонова Ма? — фамилия нечитаема"),
+                god_parent2=person("Анна", "Антонова", last_name_orig="Ма?", comment="В МК: Анна Антонова Ма? — фамилия нечитаема"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -111,7 +111,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Андрей", "Григорьев", last_name_orig="Мальчиков"),
                 mother=person("Акилина", "Иванова"),
                 god_parent1=person("?", last_name_orig="Молотков", comment="В МК: ? Молотков — имя не указано"),
-                god_parent2=person("М?", "Васильева", last_name_orig="Дун?аева", comment="В МК: М? Васильева Дун[аева] — имя нечитаемо"),
+                god_parent2=person("М?", "Васильева", last_name_orig="Дун?аева", comment="В МК: М? Васильева Дун[аева] — имя нечитаемо"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -120,7 +120,7 @@ kirillovo_births_1856 = birth_records(
                 52,
                 Gender.FEMALE,
                 20,
-                23,
+                23, reviewed=False,
                 child=person("Васса"),
                 father=person("Федор", "Григорьев", last_name_orig="Романов"),
                 mother=person("Наталья", "Леонтьева"),
@@ -140,7 +140,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Матвей", "Захаров", last_name_orig="Романов"),
                 mother=person("Гликерия", "Васильева"),
                 god_parent1=person("Карп", "Васильев", last_name_orig="Мальчиков"),
-                god_parent2=person("Праскева", "Захарова", last_name_orig="Романова", comment="В МК: [Праскева] Захарова Романова"),
+                god_parent2=person("Праскева", "Захарова", last_name_orig="Романова", comment="В МК: [Праскева] Захарова Романова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -149,7 +149,7 @@ kirillovo_births_1856 = birth_records(
                 58,
                 Gender.FEMALE,
                 1,
-                1,
+                1, reviewed=False,
                 child=person("Пелагея"),
                 father=person("Яков", "Петров", last_name_orig="Тракунов"),
                 mother=person("Агрипина", "Кириллова"),
@@ -163,7 +163,7 @@ kirillovo_births_1856 = birth_records(
                 93,
                 Gender.MALE,
                 9,
-                10,
+                10, reviewed=False,
                 child=person("Иоанн"),
                 father=person("Семен", "Васильев", last_name_orig="Моргунов"),
                 mother=person("Матрена", "Никитина"),
@@ -182,7 +182,7 @@ kirillovo_births_1856 = birth_records(
                 father=person("Петр", "Акимов", last_name_orig="Мальчиков"),
                 mother=person("Марина", "Агапова"),
                 god_parent1=person("Казма", "Адрианов", last_name_orig="Мальчиков", comment="В МК: Казма Адрианов Мальчиков"),
-                god_parent2=person("?", last_name_orig="Мальчикова", status=MAIDEN, comment="В МК: Е[?] [?]рова Мальчикова — имя и отчество нечитаемы"),
+                god_parent2=person("?", last_name_orig="Мальчикова", status=MAIDEN, comment="В МК: Е[?] [?]рова Мальчикова — имя и отчество нечитаемы"), reviewed=False,
             ),
             birth(
                 73,
@@ -193,15 +193,15 @@ kirillovo_births_1856 = birth_records(
                 father=person("Павел", "Семенов", last_name_orig="Юташев"),
                 mother=person("Екатерина", "Феодорова"),
                 god_parent1=person("Григорий", "?мов", last_name_orig="Ново?шилов", comment="В МК: Григорий ?мов Ново?шилов — отчество и часть фамилии нечитаемы"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1856 (ЦГАРМ 57-6-397)», pk 1306; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1856 (ЦГАРМ 57-6-397)», pk 1306; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *birth_month(Month.JANUARY,
-                       # мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова из Гоголева Бора
+                       # ai: мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова из Гоголева Бора
                        birth(7, Gender.FEMALE, 24, 28,
                              child=person("Анна"),
                              father=person("Михаилъ", "Григорьевъ", "Тихоновъ", residence="Гоголев Бор"),
@@ -213,7 +213,7 @@ kirillovo_births_1856 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JULY,
-                       # мать — Евдокия Семеновна Мальчикова (брак 1850 №30; вторая волна, 07.11.2026)
+                       # ai: мать — Евдокия Семеновна Мальчикова (брак 1850 №30; вторая волна, 07.11.2026)
                        birth(44, Gender.FEMALE, 13, 16,
                              child=person("Марія"),
                              father=person("Николай", "Дементьевъ", "Мироновъ"),

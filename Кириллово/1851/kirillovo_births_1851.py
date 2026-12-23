@@ -23,13 +23,13 @@ kirillovo_births_1851 = birth_records(
                 father=person("Афанасий", "Игнатьев", last_name_orig="Бородин"),
                 mother=person("Степанида", "Федосеева", comment="[Назарова]"),
                 god_parent1=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
-                god_parent2=person("Анна", "Федосеева", last_name_orig="Назарова"),
+                god_parent2=person("Анна", "Федосеева", last_name_orig="Назарова"), reviewed=False,
             ),
             birth(
                 10,
                 Gender.FEMALE,
                 3,
-                4,
+                4, reviewed=False,
                 child=person("Агафья"),
                 father=person("Ион", "Сидоров", last_name_orig="Матренщин"),
                 mother=person("Праскева", "Ильина"),
@@ -45,7 +45,7 @@ kirillovo_births_1851 = birth_records(
                 father=person("Петр", "Поликарпов", last_name_orig="Макушин"),
                 mother=person("Матрена", "Романова"),
                 god_parent1=person("Казьма", "Андрианов", last_name_orig="Мальчиков"),
-                god_parent2=person("Дарья", "Иванова", last_name_orig="Сапронова"),
+                god_parent2=person("Дарья", "Иванова", last_name_orig="Сапронова"), reviewed=False,
             ),
             birth(
                 20,
@@ -56,13 +56,13 @@ kirillovo_births_1851 = birth_records(
                 father=person("Матвей", "Елисеев", last_name_orig="Сапронов"),
                 mother=person("Марина", "Васильева"),
                 god_parent1=person("Никифор", "Васильев", last_name_orig="Малахин"),
-                god_parent2=person("Акилина", "Стефанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Стефанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 19,
                 Gender.FEMALE,
                 27,
-                28,
+                28, reviewed=False,
                 child=person("Дарья"),
                 father=person("Андрей", "Алексеев", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Марфа", "Петрова"),
@@ -81,13 +81,13 @@ kirillovo_births_1851 = birth_records(
                 father=person("Иван", "Романов", last_name_orig="Спиряев"),
                 mother=person("Мария", "Степанова"),
                 god_parent1=person("Василий", "Антонов", last_name_orig="Спиряев"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
             birth(
                 18,
                 Gender.MALE,
                 13,
-                14,
+                14, reviewed=False,
                 child=person("Алексей"),
                 father=person("Даниил", "Иванов", last_name_orig="Янин", residence="д. Гоголев Бор"),
                 mother=person("Стефанида", "Антипова"),
@@ -106,7 +106,7 @@ kirillovo_births_1851 = birth_records(
                 father=person("Емельян", "Емельянов", last_name_orig="Мальчиков"),
                 mother=person("Феодора", "Иванова"),
                 god_parent1=person("Казьма", "Андрианов", last_name_orig="Мальчиков"),
-                god_parent2=person("Акилина", "Иванова", last_name_orig="Дунаева", status=MAIDEN),
+                god_parent2=person("Акилина", "Иванова", last_name_orig="Дунаева", status=MAIDEN), reviewed=False,
             ),
         ),
         *birth_month(
@@ -120,15 +120,15 @@ kirillovo_births_1851 = birth_records(
                 father=person("Илья", "Павлов", last_name_orig="Мальчиков"),
                 mother=person("Евдокия", "Платонова"),
                 god_parent1=person("Иван", "Васильев", last_name_orig="Анисимов", status="Мастеровой 10го рабочего экипажа"),
-                god_parent2=person("Мария", "Артемова", last_name_orig="Калинина", status=WIDOW),
+                god_parent2=person("Мария", "Артемова", last_name_orig="Калинина", status=WIDOW), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану Яндекс.Архива (57-1-427, каталог 3099f368-…, скан 28)
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану Яндекс.Архива (57-1-427, каталог 3099f368-…, скан 28)
     *page("?",
           *birth_month(Month.SEPTEMBER,
-                       # Егор Денисович Янин («Сырцевъ»); жена здесь «Праскева Васильева», в 1850 — «Семенова»;
-                       # восприемница — его сестра Марфа Денисовна
+                       # ai: Егор Денисович Янин («Сырцевъ»); жена здесь «Праскева Васильева», в 1850 — «Семенова»;
+                       # ai: восприемница — его сестра Марфа Денисовна
                        birth(50, Gender.MALE, 17, 20,
                              child=person("Григорій"),
                              father=person("Егоръ", "Денисовъ", "Сырцевъ", comment="так в подлиннике; Егор Денисович Янин"),
@@ -140,11 +140,11 @@ kirillovo_births_1851 = birth_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *birth_month(Month.NOVEMBER,
-                       # мать — Мелания Романовна Янина (брак 1846 №10)
+                       # ai: мать — Мелания Романовна Янина (брак 1846 №10)
                        birth(64, Gender.MALE, 21, 22,
                              child=person("Петръ"),
                              father=person("Гавріилъ", "Ивановъ", "Романовъ", residence="Гоголев Бор"),
@@ -158,8 +158,8 @@ kirillovo_births_1851 = birth_records(
           ),
     *page("?",
           *birth_month(Month.MAY,
-                       # мать — Феврония Герасимовна Мальчикова, вдова Ефима Ивановича Лапшина (брак 1843 №19), вторым браком
-                       # за Алексеем Емельяновичем (брак 1844 №18); умерла 15.08.1853
+                       # ai: мать — Феврония Герасимовна Мальчикова, вдова Ефима Ивановича Лапшина (брак 1843 №19), вторым браком
+                       # ai: за Алексеем Емельяновичем (брак 1844 №18); умерла 15.08.1853
                        birth(40, Gender.FEMALE, 17, 19,
                              child=person("Елена"),
                              father=person("Алексѣй", "Емельяновъ", "Пимкинъ", comment="в браке 1844 — «Пишкинъ»"),

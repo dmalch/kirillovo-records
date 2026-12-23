@@ -26,14 +26,14 @@ kirillovo_marriages_1854 = marriage_records(
                 witness1=person("Филимон", "Никитин", last_name_orig="Оньтиков"),
                 witness2=person("Иван", "Иванов", last_name_orig="Надежин"),
                 witness3=person("Стефан", "Евсигнеев", last_name_orig="Богачев"),
-                witness4=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
+                witness4=person("Дмитрий", "Михайлов", last_name_orig="Янин"), reviewed=False,
             ),
         ),
         *marriage_month(
             Month.MAY,
             marriage(
                 18,
-                3,
+                3, reviewed=False,
                 groom=person("Агап", "Артамонов", last_name_orig="Лапшин"),
                 groom_marriage_num=2,
                 bride=person("Праскева", "Никифорова", last_name_orig="Стрекалина", residence="с. Кирилово"),
@@ -50,7 +50,7 @@ kirillovo_marriages_1854 = marriage_records(
             Month.NOVEMBER,
             marriage(
                 25,
-                5,
+                5, reviewed=False,
                 groom=person("Игнат", "Иванов", last_name_orig="Ладыгин"),
                 groom_marriage_num=1,
                 bride=person("Пелагея", "Нестерова", last_name_orig="Мальчикова"),
@@ -70,7 +70,7 @@ kirillovo_marriages_1854 = marriage_records(
                 witness1=person("Филипп", "Андреев", last_name_orig="Калинин"),
                 witness2=person("Илья", "Павлов", last_name_orig="Мальчиков"),
                 witness3=person("Кирил", "Ефремов", last_name_orig="Зуев"),
-                witness4=person("Даниил", "Феодоров", last_name_orig="Бородин"),
+                witness4=person("Даниил", "Феодоров", last_name_orig="Бородин"), reviewed=False,
             ),
             marriage(
                 30,
@@ -82,15 +82,15 @@ kirillovo_marriages_1854 = marriage_records(
                 witness1=person("Андреян", "Григорьев", last_name_orig="Мальчиков"),
                 witness2=person("Иван", "Романов", last_name_orig="Спиряев"),
                 witness3=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
-                witness4=person("Андрей", "Ильин", last_name_orig="Позняков"),
+                witness4=person("Андрей", "Ильин", last_name_orig="Позняков"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом pk 1326; поручители — на лицевой стороне)
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом pk 1326; поручители — на лицевой стороне)
     *page("?",
           *marriage_month(Month.FEBRUARY,
-                          # невеста — Ульяна Антоновна Янина, вдова Ефрема Ивановича Ковалькова (брак 1845 №10); поручитель
-                          # по невесте — её брат Федор Антонович («Сырцовъ»)
+                          # ai: невеста — Ульяна Антоновна Янина, вдова Ефрема Ивановича Ковалькова (брак 1845 №10); поручитель
+                          # ai: по невесте — её брат Федор Антонович («Сырцовъ»)
                           marriage(9, 7,
                                    groom=person("Евдокимъ", "Зиновьевъ", "Кузинъ"), groom_marriage_num=2, groom_age=40,
                                    bride=person("Ульяна", "Антонова", "Ковалькова", status=WIDOW, comment="урожд. Янина"), bride_marriage_num=2,
@@ -101,7 +101,7 @@ kirillovo_marriages_1854 = marriage_records(
                                    priest=person("Александръ", "Григорьевъ", "Халевъ", status=HIEREUS),
                                    comment="возраст невесты читается «22», по браку 1845 ей ~29 — не внесён; кадр 54 альбома",
                                    reviewed=False),
-                          # жених — Михаил Андреянович Янин («Сырцевъ»), сын Андреяна Денисовича
+                          # ai: жених — Михаил Андреянович Янин («Сырцевъ»), сын Андреяна Денисовича
                           marriage(14, 10,
                                    groom=person("Михаилъ", "Андреяновъ", "Сырцевъ", comment="так в подлиннике; Янин"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Параскева", "Денисова", "Сапронова"), bride_marriage_num=1, bride_age=20,

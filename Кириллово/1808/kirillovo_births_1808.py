@@ -2,7 +2,7 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
                           person)
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, PRIEST, SEXTON, WIDOW
 
-# Archive: ЦГАРМ 57-6-65
+# ai: Archive: ЦГАРМ 57-6-65
 kirillovo_births_1808 = birth_records(
     "ЦГАРМ", "57", "6", "65", "Кириллово", "Успенская",
     1808,

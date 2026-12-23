@@ -2,16 +2,16 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           page, person)
 from verso.ru.dsl.statuses import HIEREUS, KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE, WIDOW
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 2 — кадры 39–60
-# альбома «1842 (ЦГАРМ 57-1-409)», кадр N = л. (660+N)об–(661+N) (кадры 53 и 54 переставлены);
-# 76 браков. Жених и невеста — на обороте, поручители — на лицевой стороне листа.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 2 — кадры 39–60
+# ai: альбома «1842 (ЦГАРМ 57-1-409)», кадр N = л. (660+N)об–(661+N) (кадры 53 и 54 переставлены);
+# ai: 76 браков. Жених и невеста — на обороте, поручители — на лицевой стороне листа.
 kirillovo_marriages_1842 = marriage_records(
     "ЦГАРМ", "57", "1", "409", "Кириллово", "Казанская",
     1842,
     *page("699об",
           *marriage_month(Month.JANUARY,
-                          # поручитель по жениху — Андрей (Андриан) Григорьевич Мальчиков; первая жена жениха —
-                          # Ирина Григорьевна (брак 1826 №31), в 1841 (смерть ж. №55) умерла «Екатерина Григорьева»
+                          # ai: поручитель по жениху — Андрей (Андриан) Григорьевич Мальчиков; первая жена жениха —
+                          # ai: Ирина Григорьевна (брак 1826 №31), в 1841 (смерть ж. №55) умерла «Екатерина Григорьева»
                           marriage(1, 21,
                                    groom=person("Григорій", "Ѳедоровъ", "Чекинъ"), groom_marriage_num=2, groom_age=34,
                                    bride=person("Марѳа", "Петрова", "Машкова", status=WIDOW), bride_marriage_num=2, bride_age=26,
@@ -25,7 +25,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("701об",
           *marriage_month(Month.JANUARY,
-                          # поручитель по жениху — Лукьян Михайлович Янин
+                          # ai: поручитель по жениху — Лукьян Михайлович Янин
                           marriage(12, 30,
                                    groom=person("Семенъ", "Дорофеевъ", "Козловъ", residence="Гоголев Бор"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Прасковья", "Стефанова", residence="Гоголев Бор"), bride_marriage_num=1, bride_age=20,
@@ -39,7 +39,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("702об",
           *marriage_month(Month.FEBRUARY,
-                          # поручитель по невесте — Денис Егорович Янин
+                          # ai: поручитель по невесте — Денис Егорович Янин
                           marriage(14, 4,
                                    groom=person("Леонтій", "Ѳедоровъ", "Живодеровъ"), groom_marriage_num=1, groom_age=20,
                                    bride=person("Васса", "Трофимова", "Глумнушина"), bride_marriage_num=1, bride_age=18,
@@ -53,7 +53,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("706об",
           *marriage_month(Month.FEBRUARY,
-                          # поручитель по невесте — Нестор Дмитриевич Мальчиков
+                          # ai: поручитель по невесте — Нестор Дмитриевич Мальчиков
                           marriage(28, 22,
                                    groom=person("Михаилъ", "Ѳедоровъ", "Егоровъ"), groom_marriage_num=1, groom_age=23,
                                    bride=person("Ульяна", "Евстафіева", "Кадаева"), bride_marriage_num=1, bride_age=20,
@@ -63,7 +63,7 @@ kirillovo_marriages_1842 = marriage_records(
                                    witness4=person("Александръ", "Петровъ", "Кадаевъ", side=Side.BRIDE),
                                    priest=person("Андрей", "Савельевъ", status=HIEREUS),
                                    reviewed=False),
-                          # поручитель по невесте — Петр Григорьевич Мальчиков
+                          # ai: поручитель по невесте — Петр Григорьевич Мальчиков
                           marriage(29, 22,
                                    groom=person("Петръ", "Поликарповъ", "Макушинъ"), groom_marriage_num=1, groom_age=22,
                                    bride=person("Евдокія", "Романова", "Селиванова"), bride_marriage_num=1, bride_age=22,
@@ -77,8 +77,8 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("709об",
           *marriage_month(Month.JUNE,
-                          # жених — вдовец Варвары Емельяновны Яниной (ум. 14.03.1842, смерть ж. №12); поручитель —
-                          # Яков Максимович «Позняковъ», Мальчиков по роду
+                          # ai: жених — вдовец Варвары Емельяновны Яниной (ум. 14.03.1842, смерть ж. №12); поручитель —
+                          # ai: Яков Максимович «Позняковъ», Мальчиков по роду
                           marriage(37, 10,
                                    groom=person("Иванъ", "Петровъ", "Позняковъ"), groom_marriage_num=2, groom_age=40,
                                    bride=person("Дарья", "Иванова", "Щетинина", status=WIDOW), bride_marriage_num=2, bride_age=41,
@@ -92,7 +92,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("713об",
           *marriage_month(Month.NOVEMBER,
-                          # поручитель по жениху — Дмитрий Михайлович Янин
+                          # ai: поручитель по жениху — Дмитрий Михайлович Янин
                           marriage(49, 1,
                                    groom=person("Илья", "Ивановъ", "Макаровъ"), groom_marriage_num=1, groom_age=21,
                                    bride=person("Анна", "Петрова", "Харитонова", residence="Сядемка"), bride_marriage_num=1, bride_age=20,
@@ -106,7 +106,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("714об",
           *marriage_month(Month.NOVEMBER,
-                          # поручитель по невесте — Андриан Григорьевич Мальчиков
+                          # ai: поручитель по невесте — Андриан Григорьевич Мальчиков
                           marriage(50, 1,
                                    groom=person("Кононъ", "Михайловъ", "Курановъ"), groom_marriage_num=2, groom_age=27,
                                    bride=person("Акилина", "Никитина", "Стухалова"), bride_marriage_num=1, bride_age=20,
@@ -116,8 +116,8 @@ kirillovo_marriages_1842 = marriage_records(
                                    witness4=person("Терентій", "Стефановъ", "Курановъ", side=Side.BRIDE),
                                    priest=person("Андрей", "Савельевъ", status=HIEREUS),
                                    reviewed=False),
-                          # поручитель по жениху «Денисъ Егоровъ Хрипуновъ» — Денис Егорович Янин (в браке №14 того
-                          # же года — «Янинъ»); по невесте — Федор Михайлович Мальчиков
+                          # ai: поручитель по жениху «Денисъ Егоровъ Хрипуновъ» — Денис Егорович Янин (в браке №14 того
+                          # ai: же года — «Янинъ»); по невесте — Федор Михайлович Мальчиков
                           marriage(52, 1,
                                    groom=person("Гавріилъ", "Сергѣевъ", "Позняковъ"), groom_marriage_num=1, groom_age=22,
                                    bride=person("Параскева", "Агапова", "Крапивникова"), bride_marriage_num=1, bride_age=19,
@@ -131,7 +131,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("717об",
           *marriage_month(Month.NOVEMBER,
-                          # жених — Андрей Васильевич Мальчиков, вероятно, сын Василия Дмитриевича
+                          # ai: жених — Андрей Васильевич Мальчиков, вероятно, сын Василия Дмитриевича
                           marriage(65, 11,
                                    groom=person("Андрей", "Васильевъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=21,
                                    bride=person("Параскева", "Ермолаева", "Панюкова"), bride_marriage_num=1, bride_age=21,
@@ -145,7 +145,7 @@ kirillovo_marriages_1842 = marriage_records(
           ),
     *page("718об",
           *marriage_month(Month.NOVEMBER,
-                          # невеста — Татьяна Несторовна Мальчикова; поручители — Иона Герасимович и Федор Павлович
+                          # ai: невеста — Татьяна Несторовна Мальчикова; поручители — Иона Герасимович и Федор Павлович
                           marriage(68, 11,
                                    groom=person("Андрей", "Ивановъ", "Сапроновъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Татіана", "Нестерова", "Мальчикова"), bride_marriage_num=1, bride_age=18,

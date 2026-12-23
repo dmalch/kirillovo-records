@@ -52,7 +52,6 @@ sex	name	bases	canonical	source	note
 	Кямай			ignore	
 	Левай			ignore	
 	Лимний		Лимний	legacy	
-	Якуш			ignore	
 	Макарий		Макарий	legacy	
 	Маскай			ignore	
 	Масквит			ignore	
@@ -91,6 +90,7 @@ sex	name	bases	canonical	source	note
 	Чядай			ignore	
 	Шиндяпа			ignore	
 	Яким		Яким	legacy	
+	Якуш			ignore	
 	Ямка			ignore	
 F	Агарь			ignore	
 F	Агафия	Агафья		legacy	
@@ -316,6 +316,7 @@ M	Дмитрий			legacy
 M	Додо	Додон		legacy	
 M	Додон			legacy	
 M	Дометий	Дементий		legacy	
+M	Домиан	Дометиан		ист. написание (Дмитриевы Горы МК 1916)	
 M	Дружина			legacy	
 M	Евдаким	Евдоким		legacy	
 M	Евиласий	Евласий		legacy	
@@ -548,6 +549,7 @@ M	Потап			legacy
 M	Савастиян	Севастьян		legacy	
 M	Савастьян	Севастьян		legacy	
 M	Саватий	Савватий		legacy	
+M	Саввелий	Савелий		ист. написание (Дмитриевы Горы МК 1914)	
 M	Савел	Савелий		legacy	
 M	Савелей	Савелий		legacy	
 M	Савелий			legacy	

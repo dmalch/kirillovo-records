@@ -2,14 +2,14 @@ from verso.ru.dsl import (Month, RecordDefaults, Relationship, marriage, marriag
                           marriage_records, page, person, relative)
 from verso.ru.dsl.statuses import ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE, HIEREUS
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 2 — лл. 438–446 (архивная
-# нумерация), 50 браков; невеста названа с отцом.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 2 — лл. 438–446 (архивная
+# ai: нумерация), 50 браков; невеста названа с отцом.
 kirillovo_marriages_1832 = marriage_records(
     "ЦГАРМ", "57", "6", "148", "Кириллово", "Казанская",
     1832,
     *page("440об",
           *marriage_month(Month.FEBRUARY,
-                          # поручитель Василий Федорович Янин (Гоголев Бор)
+                          # ai: поручитель Василий Федорович Янин (Гоголев Бор)
                           marriage(16, 7,
                                    groom=person("Макаръ", "Ильинъ", "Митиковъ", residence="Гоголев Бор", comment="фамилия читается неуверенно"), groom_marriage_num=2,
                                    bride=person("Евдокія", "Алексѣева"),
@@ -23,7 +23,7 @@ kirillovo_marriages_1832 = marriage_records(
           ),
     *page("441",
           *marriage_month(Month.FEBRUARY,
-                          # невеста — Анна Михайловна, дочь Михаила Емельяновича Янина
+                          # ai: невеста — Анна Михайловна, дочь Михаила Емельяновича Янина
                           marriage(21, 10,
                                    groom=person("Александръ", "Трофимовъ", "Лапшинъ"), groom_marriage_num=1,
                                    bride=person("Анна", "Михайлова"),
@@ -37,7 +37,7 @@ kirillovo_marriages_1832 = marriage_records(
           ),
     *page("442",
           *marriage_month(Month.MAY,
-                          # невеста — Настасья Андреевна Мальчикова (ИР 1828: 17 л.)
+                          # ai: невеста — Настасья Андреевна Мальчикова (ИР 1828: 17 л.)
                           marriage(27, 6,
                                    groom=person("Константинъ", "Кузьминъ", "Стрекалинъ"), groom_marriage_num=1,
                                    bride=person("Настасья", "Андреева"),
@@ -51,7 +51,7 @@ kirillovo_marriages_1832 = marriage_records(
           ),
     *page("443",
           *marriage_month(Month.MAY,
-                          # поручитель Герасим Федорович Мальчиков
+                          # ai: поручитель Герасим Федорович Мальчиков
                           marriage(33, 22,
                                    groom=person("Савостьянъ", "Парамоновъ", "Дурачкинъ", comment="фамилия читается неуверенно"), groom_marriage_num=1,
                                    bride=person("Васса", "Кирилова"),
@@ -65,7 +65,7 @@ kirillovo_marriages_1832 = marriage_records(
           ),
     *page("445",
           *marriage_month(Month.NOVEMBER,
-                          # жених — Прохор Федорович Янин из Гоголева Бора; поручитель Ермил Данилович Янин
+                          # ai: жених — Прохор Федорович Янин из Гоголева Бора; поручитель Ермил Данилович Янин
                           marriage(43, 2,
                                    groom=person("Прохоръ", "Ѳедоровъ", "Янинъ", residence="Гоголев Бор"), groom_marriage_num=1,
                                    bride=person("Марѳа", "Лаврентьева", residence="Гоголев Бор"),

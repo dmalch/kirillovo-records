@@ -24,7 +24,7 @@ kirillovo_births_1854 = birth_records(
                 father=person("Петр", "Акимов", last_name_orig="Мальчиков"),
                 mother=person("Марина", "Агапова"),
                 god_parent1=person("Казьма", "Андриянов", last_name_orig="Мальчиков"),
-                god_parent2=person("Елена", "Петрова", last_name_orig="Мальчикова", status=MAIDEN),
+                god_parent2=person("Елена", "Петрова", last_name_orig="Мальчикова", status=MAIDEN), reviewed=False,
             ),
         ),
         *birth_month(
@@ -56,7 +56,7 @@ kirillovo_births_1854 = birth_records(
                 mother=person("Евдокия", "Ульянова"),
                 god_parent1=person("Феодор", "Елисеев", last_name_orig="Сапронов"),
                 god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова", status=ZHONKA),
-                relatives=[relative(person("Семен", "Емельянов", last_name_orig="Мальчиков"), Relationship.HUSBAND, "восприемника №2")],
+                relatives=[relative(person("Семен", "Емельянов", last_name_orig="Мальчиков"), Relationship.HUSBAND, "восприемника №2")], reviewed=False,
             ),
         ),
         *birth_month(
@@ -71,7 +71,7 @@ kirillovo_births_1854 = birth_records(
                 mother=person("Анна", "Васильева"),
                 god_parent1=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
                 god_parent2=person("Агафья", "Ермолаева", status=ZHONKA),
-                relatives=[relative(person("Антон", "Афанасьев", last_name_orig="Егоров"), Relationship.HUSBAND, "восприемника №2")],
+                relatives=[relative(person("Антон", "Афанасьев", last_name_orig="Егоров"), Relationship.HUSBAND, "восприемника №2")], reviewed=False,
             ),
             birth(
                 63,
@@ -82,7 +82,7 @@ kirillovo_births_1854 = birth_records(
                 father=person("Ион", "Герасимов", last_name_orig="Мальчиков"),
                 mother=person("Акилина", "Романова"),
                 god_parent1=person("Сергей", "Дементьев", last_name_orig="Ладыгин"),
-                god_parent2=person("Евдокия", "Иванова", last_name_orig="Паршина"),
+                god_parent2=person("Евдокия", "Иванова", last_name_orig="Паршина"), reviewed=False,
             ),
             birth(
                 64,
@@ -93,7 +93,7 @@ kirillovo_births_1854 = birth_records(
                 father=person("Димитрий", "Емельянов", last_name_orig="Мальчиков"),
                 mother=person("Варвара", "Леонтьева", comment="В МК: должна быть Ивановна"),
                 god_parent1=person("Иван", "Романов", last_name_orig="Спиряев"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -107,7 +107,7 @@ kirillovo_births_1854 = birth_records(
                 father=person("Матвей", "Елисеев", last_name_orig="Сапронов"),
                 mother=person("Марина", "Васильева"),
                 god_parent1=person("Иван", "Афанасьев", last_name_orig="Егоров"),
-                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"),
+                god_parent2=person("Акилина", "Степанова", last_name_orig="Мальчикова"), reviewed=False,
             ),
         ),
         *birth_month(
@@ -116,7 +116,7 @@ kirillovo_births_1854 = birth_records(
                 79,
                 Gender.FEMALE,
                 8,
-                10,
+                10, reviewed=False,
                 child=person("София"),
                 father=person("Ион", "Сидоров", last_name_orig="Тихонов", comment="В МК: Тихонов?"),
                 mother=person("Праскева", "Ильина"),
@@ -135,15 +135,15 @@ kirillovo_births_1854 = birth_records(
                 father=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
                 mother=person("Анисья", "Петрова", comment="В МК: [Спаряева]"),
                 god_parent1=person("Димитрий", "Емельянов", last_name_orig="Мальчиков"),
-                god_parent2=person("Феодосия", "Андреева", last_name_orig="Мальчикова", status=MAIDEN),
+                god_parent2=person("Феодосия", "Андреева", last_name_orig="Мальчикова", status=MAIDEN), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1854 (ЦГАРМ 57-1-425)», pk 1326; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1854 (ЦГАРМ 57-1-425)», pk 1326; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *birth_month(Month.FEBRUARY,
-                       # восприемница — Елена Несторовна Мальчикова, жена Александра Трофимовича Калягина
+                       # ai: восприемница — Елена Несторовна Мальчикова, жена Александра Трофимовича Калягина
                        birth(14, Gender.MALE, 25, 26,
                              child=person("Иванъ"),
                              father=person("Алексѣй", "Емельяновъ", "Мишинъ", comment="фамилия читается неуверенно"),
@@ -152,7 +152,7 @@ kirillovo_births_1854 = birth_records(
                              god_parent2=person("Елена", "Нестерова", "Калягина"),
                              comment="кадр 9 альбома",
                              reviewed=False),
-                       # Семен Емельянович Мальчиков (брак 1848 №31 с Акилиной Стефановной)
+                       # ai: Семен Емельянович Мальчиков (брак 1848 №31 с Акилиной Стефановной)
                        birth(17, Gender.MALE, 27, 28,
                              child=person("Василій"),
                              father=person("Семенъ", "Емельяновъ", "Мальчиковъ"),
@@ -163,7 +163,7 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.MARCH,
-                       # мать — Варвара Несторовна Мальчикова (брак 1838 №52)
+                       # ai: мать — Варвара Несторовна Мальчикова (брак 1838 №52)
                        birth(14, Gender.FEMALE, 5, 7,
                              child=person("Марія"),
                              father=person("Петръ", "Лаврентьевъ", "Стрекалинъ"),
@@ -175,7 +175,7 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.APRIL,
-                       # мать — Татьяна Несторовна Мальчикова (брак 1842 №68); Никита умер 11.06.1854 (смерть м. №26)
+                       # ai: мать — Татьяна Несторовна Мальчикова (брак 1842 №68); Никита умер 11.06.1854 (смерть м. №26)
                        birth(33, Gender.MALE, 3, 5,
                              child=person("Никита"),
                              father=person("Андрей", "Ивліевъ", "Романовъ"),
@@ -187,8 +187,8 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JULY,
-                       # Даниил Иванович Янин из Гоголева Бора, здесь «Даніилъ Ивановъ Алексѣевъ»; Марфа умерла
-                       # 14.07.1854 (смерть ж. №25)
+                       # ai: Даниил Иванович Янин из Гоголева Бора, здесь «Даніилъ Ивановъ Алексѣевъ»; Марфа умерла
+                       # ai: 14.07.1854 (смерть ж. №25)
                        birth(54, Gender.FEMALE, 4, 5,
                              child=person("Марѳа"),
                              father=person("Даніилъ", "Ивановъ", "Алексѣевъ", residence="Гоголев Бор", comment="так в подлиннике; Даниил Иванович Янин"),
@@ -198,8 +198,8 @@ kirillovo_births_1854 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 26 альбома",
                              reviewed=False),
-                       # восприемница — солдатка Александра Андреевна Стюхина: вероятно, Александра Андреевна Мальчикова,
-                       # жена Михаила Денисовича Стюхина (брак 1845 №35)
+                       # ai: восприемница — солдатка Александра Андреевна Стюхина: вероятно, Александра Андреевна Мальчикова,
+                       # ai: жена Михаила Денисовича Стюхина (брак 1845 №35)
                        birth(62, Gender.MALE, 17, 18,
                              child=person("Илья"),
                              father=person("Иванъ", "Павловъ", "Стюхинъ"),
@@ -211,7 +211,7 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # Стефан Михайлович Мальчиков (families/Мальчиковы.md: отец 1850–1856, жена Анна Яковлевна)
+                       # ai: Стефан Михайлович Мальчиков (families/Мальчиковы.md: отец 1850–1856, жена Анна Яковлевна)
                        birth(101, Gender.MALE, 23, 24,
                              child=person("Димитрій"),
                              father=person("Стефанъ", "Михайловъ", "Мальчиковъ"),
@@ -223,8 +223,8 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.NOVEMBER,
-                       # мать — Ирина Несторовна Мальчикова (в 1853 — «Ирина Нестерова»), здесь «Тимоѳеева»; восприемница —
-                       # её сестра Варвара Несторовна
+                       # ai: мать — Ирина Несторовна Мальчикова (в 1853 — «Ирина Нестерова»), здесь «Тимоѳеева»; восприемница —
+                       # ai: её сестра Варвара Несторовна
                        birth(92, Gender.FEMALE, 2, 3,
                              child=person("Зиновія"),
                              father=person("Григорій", "Тимоѳеевъ", "Разореновъ"),
@@ -236,7 +236,7 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.DECEMBER,
-                       # «Михаилъ Егоровъ Хритуновъ» — вероятно, Хрипунов: сын Егора Денисовича Янина?
+                       # ai: «Михаилъ Егоровъ Хритуновъ» — вероятно, Хрипунов: сын Егора Денисовича Янина?
                        birth(124, Gender.MALE, 19, 20,
                              child=person("Петръ"),
                              father=person("Михаилъ", "Егоровъ", "Хрипуновъ", comment="в подлиннике «Хритуновъ»; вероятно, Янин"),
@@ -247,11 +247,11 @@ kirillovo_births_1854 = birth_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
-    # прочитаны по оригиналам
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены поиском фамилий мужей по OCR Яндекс.Архива и
+    # ai: прочитаны по оригиналам
     *page("?",
           *birth_month(Month.APRIL,
-                       # мать — Евдокия Семеновна Мальчикова (брак 1850 №30)
+                       # ai: мать — Евдокия Семеновна Мальчикова (брак 1850 №30)
                        birth(36, Gender.MALE, 24, 25,
                              child=person("Яковъ"),
                              father=person("Николай", "Дементьевъ", "Мироновъ"),

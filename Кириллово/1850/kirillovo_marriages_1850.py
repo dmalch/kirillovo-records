@@ -24,11 +24,11 @@ kirillovo_marriages_1850 = marriage_records(
                 witness1=person("Андреян", "Григорьев", last_name_orig="Мальчиков"),
                 witness2=person("Алексей", "Логинов", last_name_orig="Киселев"),
                 witness3=person("Казьма", "Андреянов", last_name_orig="Мальчиков"),
-                witness4=person("Дмитрий", "Емельянов", last_name_orig="Мальчиков"),
+                witness4=person("Дмитрий", "Емельянов", last_name_orig="Мальчиков"), reviewed=False,
             ),
             marriage(
                 13,
-                19,
+                19, reviewed=False,
                 groom=person("Феодор", "Антонов", last_name_orig="Сырцев"),
                 groom_marriage_num=2,
                 bride=person("Евдокия", "Николаева", last_name_orig="Желтякова"),
@@ -45,7 +45,7 @@ kirillovo_marriages_1850 = marriage_records(
             Month.JUNE,
             marriage(
                 30,
-                30,
+                30, reviewed=False,
                 groom=person("Николай", "Дементьев", last_name_orig="Миронов"),
                 groom_marriage_num=1,
                 bride=person("Евдокия", "Семенова", last_name_orig="Мальчикова"),
@@ -69,7 +69,7 @@ kirillovo_marriages_1850 = marriage_records(
                 witness1=person("Мирон", "Петров", last_name_orig="Болдырев"),
                 witness2=person("Иван", "Феодоров", last_name_orig="Болдырев"),
                 witness3=person("Михаил", "Егоров", last_name_orig="Козлов"),
-                witness4=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
+                witness4=person("Дмитрий", "Михайлов", last_name_orig="Янин"), reviewed=False,
             ),
         ),
         *marriage_month(
@@ -85,14 +85,14 @@ kirillovo_marriages_1850 = marriage_records(
                 witness1=person("Кондратий", "Ильин", last_name_orig="Позняков"),
                 witness2=person("Андрей", "Ильин", last_name_orig="Позняков"),
                 witness3=person("Дмитрий", "Михайлов", last_name_orig="Янин"),
-                witness4=person("Алексей", "Петров", last_name_orig="Каляев"),
+                witness4=person("Алексей", "Петров", last_name_orig="Каляев"), reviewed=False,
             ),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану Яндекс.Архива (57-1-425а, скан 639)
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану Яндекс.Архива (57-1-425а, скан 639)
     *page("?",
           *marriage_month(Month.JULY,
-                          # невеста — Марфа Денисовна Янина («Сырцева»), дочь Дениса Егоровича
+                          # ai: невеста — Марфа Денисовна Янина («Сырцева»), дочь Дениса Егоровича
                           marriage(29, 7,
                                    groom=person("Михаилъ", "Стефановъ", "Агейкинъ"), groom_marriage_num=1, groom_age=18,
                                    bride=person("Марѳа", "Денисова", "Сырцева", comment="так в подлиннике; Янина"), bride_marriage_num=1, bride_age=20,

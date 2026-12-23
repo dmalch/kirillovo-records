@@ -2,14 +2,14 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           page, person)
 from verso.ru.dsl.statuses import HIEREUS, KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. ЦГАРМ 57-6-440, Яндекс.Архив 2fd60b33-…,
-# ч. 2 Кириллова — сканы 646–658 (поручители — на правой странице разворота).
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. ЦГАРМ 57-6-440, Яндекс.Архив 2fd60b33-…,
+# ai: ч. 2 Кириллова — сканы 646–658 (поручители — на правой странице разворота).
 kirillovo_marriages_1860 = marriage_records(
     "ЦГАРМ", "57", "6", "440", "Кириллово", "Казанская",
     1860,
     *page("?",
           *marriage_month(Month.JANUARY,
-                          # поручитель по жениху — Семен Емельянович Мальчиков
+                          # ai: поручитель по жениху — Семен Емельянович Мальчиков
                           marriage(2, 11,
                                    groom=person("Маркъ", "Алексѣевъ", "Абашевъ"), groom_marriage_num=2, groom_age=32,
                                    bride=person("Параскева", "Евфимова", comment="фамилия не разобрана"), bride_marriage_num=1, bride_age=17,
@@ -20,7 +20,7 @@ kirillovo_marriages_1860 = marriage_records(
                                    priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                                    comment="скан 646",
                                    reviewed=False),
-                          # невеста — Евдокия, дочь Емельяна Григорьевича Мальчикова; поручитель — её брат Семен
+                          # ai: невеста — Евдокия, дочь Емельяна Григорьевича Мальчикова; поручитель — её брат Семен
                           marriage(3, 11,
                                    groom=person("Матвѣй", "Стефановъ", "Ѳетисовъ"), groom_marriage_num=1, groom_age=22,
                                    bride=person("Евдокія", "Емельянова", "Мальчикова", comment="«Емельяна Григорьева Мальчикова дочь»"),
@@ -32,7 +32,7 @@ kirillovo_marriages_1860 = marriage_records(
                                    priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                                    comment="скан 646",
                                    reviewed=False),
-                          # поручитель по жениху — Козьма Андреянович Мальчиков
+                          # ai: поручитель по жениху — Козьма Андреянович Мальчиков
                           marriage(5, 17,
                                    groom=person("Иванъ", "Петровъ", "Спиряевъ"), groom_marriage_num=1, groom_age=19,
                                    bride=person("Евдокія", "Ильина", "Левина", comment="«Ильи Леонтьева Левина дочь»"),
@@ -44,7 +44,7 @@ kirillovo_marriages_1860 = marriage_records(
                                    priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                                    comment="скан 646",
                                    reviewed=False),
-                          # невеста — Мелания, дочь покойного Дмитрия Михайловича Янина; поручитель — Самсон Наумович Янин
+                          # ai: невеста — Мелания, дочь покойного Дмитрия Михайловича Янина; поручитель — Самсон Наумович Янин
                           marriage(11, 31,
                                    groom=person("Іоакимъ", "Ѳилимоновъ", "Жариковъ", comment="в подлиннике читается «Іоаннъ Ѳила…товъ»; в 1861 (рожд. м. №31) — «Акима Ѳилимонова Жарикова жена Меланія Димитріева»"),
                                    groom_marriage_num=1, groom_age=20,
@@ -59,7 +59,7 @@ kirillovo_marriages_1860 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.MAY,
-                          # жених — Андрей, сын Константина Козьмича Мальчикова («Малахѣевъ», как отец в 1835–36 и брат в 1859)
+                          # ai: жених — Андрей, сын Константина Козьмича Мальчикова («Малахѣевъ», как отец в 1835–36 и брат в 1859)
                           marriage(19, 1,
                                    groom=person("Андрей", "Константиновъ", "Малахѣевъ", comment="он же: Андрей Константинович Мальчиков"),
                                    groom_marriage_num=1, groom_age=20,
@@ -73,7 +73,7 @@ kirillovo_marriages_1860 = marriage_records(
                                    reviewed=False),
                           ),
           *marriage_month(Month.NOVEMBER,
-                          # поручитель по жениху — Козьма Андреянович Мальчиков
+                          # ai: поручитель по жениху — Козьма Андреянович Мальчиков
                           marriage(37, 6,
                                    groom=person("Панкратъ", "Андреевъ", "Калинкинъ"), groom_marriage_num=2, groom_age=25,
                                    bride=person("Марѳа", "Егорова", "Дарошина"), bride_marriage_num=1, bride_age=22,

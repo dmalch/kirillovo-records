@@ -3,8 +3,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (HIEREUS, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAIDEN,
                                    KAZENNYJ_PEASANT_MALE, SOLDIER, SOLDIER_SON, WIDOW)
 
-# Выборка первой волны: только записи, где есть Мальчиковы или Янины. ГАПО 182-5-732, альбом Photos
-# «1872 (ГАПО 182-5-732)» (pk 1348), ч. 2 — лл. 95об–104, 35 браков; прочитана целиком 05.10.2026. Импорта не было.
+# ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. ГАПО 182-5-732, альбом Photos
+# ai: «1872 (ГАПО 182-5-732)» (pk 1348), ч. 2 — лл. 95об–104, 35 браков; прочитана целиком 05.10.2026. Импорта не было.
 kirillovo_marriages_1872 = marriage_records(
     "ГАПО",
     "182",
@@ -14,7 +14,7 @@ kirillovo_marriages_1872 = marriage_records(
     "Казанская церковь",
     1872,
     *marriage_month(Month.JANUARY,
-                    # Иван Климентович Мальчиков (сын Климента Антоновича)
+                    # ai: Иван Климентович Мальчиков (сын Климента Антоновича)
                     marriage(2, 7,
                              groom=person("Иванъ", "Климентовъ", "Мальчиковъ"), groom_marriage_num=1, groom_age=18,
                              bride=person("Параскева", "Максимова", "Романова"), bride_marriage_num=1, bride_age=19,
@@ -25,7 +25,7 @@ kirillovo_marriages_1872 = marriage_records(
                              priest=person("Павелъ", "Ѳеофановъ", "Кротковъ", status=HIEREUS),
                              page="95об",
                              reviewed=False),
-                    # поручитель по жениху — Константин Яковлевич Поздняков (= Мальчиков)
+                    # ai: поручитель по жениху — Константин Яковлевич Поздняков (= Мальчиков)
                     marriage(8, 23,
                              groom=person("Григорій", "Трофимовъ", "Поздняковъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Матрена", "Иванова", "Ваткина", comment="«села Кирилловскихъ выселокъ»"),
@@ -39,7 +39,7 @@ kirillovo_marriages_1872 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.FEBRUARY,
-                    # поручитель по жениху — Самсон Наумович Янин
+                    # ai: поручитель по жениху — Самсон Наумович Янин
                     marriage(11, 6,
                              groom=person("Леонтій", "Ильинъ", "Семакинъ"), groom_marriage_num=2, groom_age=26,
                              bride=person("Марія", "Лаврентьева", "Пуздакова", status=WIDOW, comment="«села Кѣдемки(?) Спасскаго уѣзда»; фамилия читается неуверенно"),
@@ -53,7 +53,7 @@ kirillovo_marriages_1872 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.OCTOBER,
-                    # поручитель по жениху — Семен Емельянович Мальчиков
+                    # ai: поручитель по жениху — Семен Емельянович Мальчиков
                     marriage(24, 8,
                              groom=person("Ѳеодоръ", "Яковлевъ", "Кининъ", status=SOLDIER_SON, comment="«Тамбовской губерніи Моршанскаго уѣзда села В…»; фамилия читается неуверенно"),
                              groom_marriage_num=1, groom_age=25,
@@ -68,8 +68,8 @@ kirillovo_marriages_1872 = marriage_records(
                              reviewed=False),
                     ),
     *marriage_month(Month.NOVEMBER,
-                    # поручитель по жениху — Василий Григорьевич «Юлинъ» (= Мальчиков); жених — сын Сергея Дементьевича
-                    # Ладыгина и Пелагии Семеновны Мальчиковой (брак 1852)? не установлено
+                    # ai: поручитель по жениху — Василий Григорьевич «Юлинъ» (= Мальчиков); жених — сын Сергея Дементьевича
+                    # ai: Ладыгина и Пелагии Семеновны Мальчиковой (брак 1852)? не установлено
                     marriage(31, 8,
                              groom=person("Андрей", "Сергѣевъ", "Ладыгинъ"), groom_marriage_num=1, groom_age=19,
                              bride=person("Домна", "Яковлева", "Абдюмасова", comment="фамилия читается неуверенно"),

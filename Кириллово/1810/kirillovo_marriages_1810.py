@@ -161,7 +161,7 @@ kirillovo_marriages_1810 = marriage_records(
                           marriage(23, 3,
                                    groom=person("Петръ", "Парфеновъ"),
                                    groom_marriage_num=1,
-                                   bride=person("Ирина", "Архипова"),  # вдова из с. Красного
+                                   bride=person("Ирина", "Архипова"),  # ai: вдова из с. Красного
                                    witness1=person("Иванъ", "Афонасьевъ"),
                                    witness2=person("Иванъ", "Агафоновъ")),
                           ),

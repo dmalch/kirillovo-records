@@ -4,11 +4,11 @@ from verso.ru.dsl.statuses import (HIEREUS, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PE
                                    KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE,
                                    KAZENNYJ_PEASANT_WIDOW, MAIDEN, SOLDIER, STATE_PEASANT_MALE)
 
-# SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
-# Archive reference unknown for this period; using placeholder.
-# No page numbers available in source extract.
-# No clergy names recorded in source extract.
-# Record without a number (3rd birth) — assigned None.
+# ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
+# ai: Archive reference unknown for this period; using placeholder.
+# ai: No page numbers available in source extract.
+# ai: No clergy names recorded in source extract.
+# ai: Record without a number (3rd birth) — assigned None.
 
 kirillovo_births_1863 = birth_records(
     "ГАПО",
@@ -44,7 +44,7 @@ kirillovo_births_1863 = birth_records(
             child=person("Гликерия"),
             father=person("Самсон", "Наумов", last_name_orig="Янин", comment="Семеон [или Самсон?]"),
             mother=person("Ксения", "Лукьянова"),
-            comment="восприемник: Иван Пубырев?; восприемница: Марья Назарова? Галубева?",
+            comment="восприемник: Иван Пубырев?; восприемница: Марья Назарова? Галубева?", reviewed=False,
         ),
     ),
     *birth_month(
@@ -92,11 +92,11 @@ kirillovo_births_1863 = birth_records(
             god_parent2=person("?рена", "Леонтьева", last_name_orig="Шевмя?", status=KAZENNYJ_PEASANT_MAIDEN, comment="Имя частично неразборчиво: «?рена»; фамилия неточна: «Шевмя?»"),
         ),
     ),
-    # Дописано при сплошном проходе (02.10.2026) по скану (альбом «1863 (ЦГАРМ 57-6-468а)», pk 1276; кадры альбома
-    # в comment) — записи первой волны, которых не было в импорте из таблицы
+    # ai: Дописано при сплошном проходе (02.10.2026) по скану (альбом «1863 (ЦГАРМ 57-6-468а)», pk 1276; кадры альбома
+    # ai: в comment) — записи первой волны, которых не было в импорте из таблицы
     *page("?",
           *birth_month(Month.JANUARY,
-                       # мать — Ксения Карповна Янина (брак 1858 №7); восприемник — её брат Ермолай Карпович «Сырцевъ»
+                       # ai: мать — Ксения Карповна Янина (брак 1858 №7); восприемник — её брат Ермолай Карпович «Сырцевъ»
                        birth(16, Gender.MALE, 22, 23,
                              child=person("Петръ"),
                              father=person("Андрей", "Никитинъ", "Бѣловъ"),
@@ -108,7 +108,7 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.APRIL,
-                       # мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина
+                       # ai: мать — Пелагия Несторовна Мальчикова, жена Игната Ивановича Ладыгина
                        birth(29, Gender.FEMALE, 1, 2,
                              child=person("Марія"),
                              father=person("Игнатъ", "Ивановъ", "Ладыгинъ"),
@@ -118,7 +118,7 @@ kirillovo_births_1863 = birth_records(
                              priest=person("Іоаннъ", "Васильевъ", "Ремезовъ", status=HIEREUS),
                              comment="кадр 17 альбома",
                              reviewed=False),
-                       # Константин Яковлевич — сын Якова Максимовича (здесь «Поздняковъ», в 1859 «Мальчиковъ»)
+                       # ai: Константин Яковлевич — сын Якова Максимовича (здесь «Поздняковъ», в 1859 «Мальчиковъ»)
                        birth(50, Gender.MALE, 27, None,
                              child=person("Симеонъ"),
                              father=person("Константинъ", "Яковлевъ", "Поздняковъ", comment="он же: Константин Яковлевич Мальчиков (1859)"),
@@ -130,7 +130,7 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.MAY,
-                       # мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова
+                       # ai: мать — Варвара Андреевна Янина, жена Михаила Григорьевича Тихонова
                        birth(54, Gender.MALE, 5, 7,
                              child=person("Николай"),
                              father=person("Михаилъ", "Григорьевъ", "Тихоновъ", residence="Гоголев Бор"),
@@ -140,8 +140,8 @@ kirillovo_births_1863 = birth_records(
                              priest=person("Василій", "Іоакимовъ", "Бѣльскій", status=HIEREUS),
                              comment="кадр 22 альбома; даты в подлиннике прочерком — как у предыдущей записи",
                              reviewed=False),
-                       # Сергей Карпович Янин («Хрипуновъ»; брак 1861 №38); восприемники — его дядя Ѳедор Антонович и сестра
-                       # Ксения Карповна; Петр умер 20.05.1863 (смерть м. №40)
+                       # ai: Сергей Карпович Янин («Хрипуновъ»; брак 1861 №38); восприемники — его дядя Ѳедор Антонович и сестра
+                       # ai: Ксения Карповна; Петр умер 20.05.1863 (смерть м. №40)
                        birth(57, Gender.MALE, 18, 20,
                              child=person("Петръ"),
                              father=person("Сергѣй", "Карповъ", "Хрипуновъ", comment="он же: Сергей Карпович Янин"),
@@ -151,7 +151,7 @@ kirillovo_births_1863 = birth_records(
                              priest=person("Андрей", last_name_orig="Глазуновъ", status=HIEREUS),
                              comment="кадр 24 альбома",
                              reviewed=False),
-                       # Михаил Андреянович Янин («Сырцовъ»); восприемница — жена Ѳедора Антоновича Янина
+                       # ai: Михаил Андреянович Янин («Сырцовъ»); восприемница — жена Ѳедора Антоновича Янина
                        birth(54, Gender.FEMALE, 28, 29,
                              child=person("Ѳеодора"),
                              father=person("Михаилъ", "Андреяновъ", "Сырцовъ", comment="он же: Михаил Андреянович Янин"),
@@ -163,7 +163,7 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JULY,
-                       # мать — Васса Ионовна Мальчикова (брак 1859 №29)
+                       # ai: мать — Васса Ионовна Мальчикова (брак 1859 №29)
                        birth(83, Gender.MALE, 26, 28,
                              child=person("Макарій"),
                              father=person("Григорій", "Меркурьевъ", "Чекмуринъ"),
@@ -175,7 +175,7 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.OCTOBER,
-                       # восприемник у корешка — «Самсонъ Наумовъ Я…» — Самсон Наумович Янин (поручитель на свадьбе матери, 1862 №29)
+                       # ai: восприемник у корешка — «Самсонъ Наумовъ Я…» — Самсон Наумович Янин (поручитель на свадьбе матери, 1862 №29)
                        birth(107, Gender.MALE, 15, 17,
                              child=person("Іоаннъ"),
                              father=person("Антонъ", "Михайловъ", "Булановъ", status=SOLDIER, comment="«отставной рядовый»"),
@@ -187,7 +187,7 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.DECEMBER,
-                       # Карп Васильевич Мальчиков; восприемница — Дария Ионовна Мальчикова
+                       # ai: Карп Васильевич Мальчиков; восприемница — Дария Ионовна Мальчикова
                        birth(110, Gender.FEMALE, 8, 9,
                              child=person("Варвара"),
                              father=person("Карпъ", "Васильевъ", "Мальчиковъ"),
@@ -199,10 +199,10 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           ),
-    # Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1276)
+    # ai: Вторая волна (07.11.2026): дети дочерей Мальчиковых и Яниных, найдены чтением книги по скану (альбом pk 1276)
     *page("?",
           *birth_month(Month.JANUARY,
-                       # мать — Евдокия Емельяновна Мальчикова (брак 1860 №3); Филипп умер 25.03.1863 (смерть м. №27)
+                       # ai: мать — Евдокия Емельяновна Мальчикова (брак 1860 №3); Филипп умер 25.03.1863 (смерть м. №27)
                        birth(11, Gender.MALE, 14, 15,
                              child=person("Филиппъ"),
                              father=person("Матвѣй", "Стефановъ", "Ѳетисовъ"),
@@ -214,8 +214,8 @@ kirillovo_births_1863 = birth_records(
                              reviewed=False),
                        ),
           *birth_month(Month.JULY,
-                       # мать — Акилина Ивановна; отец — Андрей Григорьевич Мальчиков («Юлинъ»). Семен умер 28.07.1863
-                       # (смерть м. №58)
+                       # ai: мать — Акилина Ивановна; отец — Андрей Григорьевич Мальчиков («Юлинъ»). Семен умер 28.07.1863
+                       # ai: (смерть м. №58)
                        birth(77, Gender.MALE, 12, 14,
                              child=person("Симеонъ"),
                              father=person("Андрей", "Григорьевъ", "Юлинъ"),
