@@ -234,7 +234,8 @@ kirillovo_births_1775 = birth_records(
                              father=person("Григорий", "Митриев", status=DYACHOK),
                              god_parent1=person("Филип", "Карпов"),
                              god_parent2=person("Феврония", "Герасимова", status="крестьянская дочь-девица"),
-                             relatives=[relative(person("Герасим", "Федоров"), Relationship.FATHER, "восприемника №2")]),
+                             relatives=[relative(person("Герасим", "Федоров"), Relationship.FATHER, "восприемника №2")],
+                             tag="нояб"),
                        ),
           ),
     defaults=RecordDefaults(

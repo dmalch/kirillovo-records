@@ -92,7 +92,8 @@ kirillovo_deaths_1775 = death_records(
                        death(1, Gender.MALE, 2, 2,
                              deceased=person("Архип", status=SEXTON_SON), age=1,
                              relatives=[relative(person("Василий", "Артемьев", status=SEXTON), Relationship.FATHER)],
-                             witness1=person("Григорий", "Дмитриев")),
+                             witness1=person("Григорий", "Дмитриев"),
+                             tag="июль"),
                        ),
           ),
     defaults=RecordDefaults(

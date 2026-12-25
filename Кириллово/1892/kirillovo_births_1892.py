@@ -172,6 +172,7 @@ kirillovo_births_1892 = birth_records(
                        god_parent2=person(None, "Петрова", "Щипкова", status=MAIDEN, comment="имя не разобрано («Пр…»?)"),
                        comment="запись на позднем подклеенном бланке; номер повторяет №61 на л. 19об",
                        page="20об",
+                       tag="b",
                        reviewed=False),
                  ),
     *birth_month(Month.NOVEMBER,

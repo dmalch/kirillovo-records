@@ -2225,4 +2225,5 @@ kirillovo_marriages_1926_volost = marriage_records(
                                  page="573", reviewed=False, bride_birth_date=EventDate(1905, Month.JANUARY, 20)),
                      ),
     civil=True,
+    tag="b",
 )

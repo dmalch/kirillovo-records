@@ -68,6 +68,7 @@ kirillovo_deaths_1873 = death_records(
                        priest=person("Павелъ", "Ѳеофановъ", "Кротковъ", status=HIEREUS),
                        comment="возраст «4 м.» исправлен по другой цифре; по рождению — 5 мес",
                        page="178об",
+                       tag="b",
                        reviewed=False),
                  ),
     *death_month(Month.DECEMBER,

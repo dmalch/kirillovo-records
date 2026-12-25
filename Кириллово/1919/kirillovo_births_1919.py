@@ -127,6 +127,6 @@ kirillovo_births_1919 = birth_records(
                        child=person("Пелагея", None, "Брончукова"),
                        father=person("Михаил", None, "Брончуков"),
                        mother=person("Татьяна", "Евдокимовна", "Брончукова"),
-                       case="д.10", page="л.274", reviewed=False),
+                       case="д.10", page="л.274", tag="сент", reviewed=False),
                  ),
 )

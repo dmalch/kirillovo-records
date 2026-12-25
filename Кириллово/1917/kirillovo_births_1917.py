@@ -100,6 +100,7 @@ kirillovo_births_1917 = birth_records(
                        god_parent2=person("Ксенія", "Ѳеодорова", "Позднякова", status=MAIDEN),
                        comment="номер не вписан",
                        page="333об",
+                       tag="авг",
                        reviewed=False),
                  ),
     *birth_month(Month.OCTOBER,
@@ -142,6 +143,7 @@ kirillovo_births_1917 = birth_records(
                        god_parent2=person("Акилина", "Иванова", "Денисова", status=MAIDEN),
                        comment="номер исправлен, не читается",
                        page="341об",
+                       tag="дек",
                        reviewed=False),
                  # ai: Егор Семенович «Юлинъ» и Матрона Михайловна
                  birth(57, Gender.MALE, 27, 30,

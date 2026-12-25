@@ -24,7 +24,7 @@ kirillovo_divorces_1923 = divorce_records(
           ),
     *page("034",
           *divorce_month(Month.JUNE,
-                         divorce(None, 3, reviewed=False,
+                         divorce(None, 3, tag="июнь", reviewed=False,
                                  husband=person("Петр", "Герасимов", last_name_orig="Мальчиков"),
                                  husband_age=29,
                                  wife=person("Марфа", "Михайлова", last_name_orig="Мальчикова"),

@@ -79,6 +79,6 @@ kirillovo_births_1921 = birth_records(
                        child=person("Алексей"),
                        father=person("Егор", None, "Плешаков"),
                        mother=person("Степанида", None, "Плешакова"),
-                       case="д.10", page="л.284", reviewed=False),
+                       case="д.10", page="л.284", tag="дек", reviewed=False),
                  ),
 )

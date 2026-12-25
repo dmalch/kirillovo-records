@@ -451,7 +451,7 @@ kirillovo_births_1804 = birth_records(
                              god_parent1=person("Митрий", "Максимовъ")),
                        birth(48, Gender.FEMALE, 5, 8,
                              child=person("Анна"), father=person("Матфей", "Васильевъ"),
-                             god_parent1=person("Стефанида", "Иванова")),
+                             god_parent1=person("Стефанида", "Иванова", gender=Gender.FEMALE)),
                        birth(49, Gender.FEMALE, 10, 15,
                              child=person("Анна"), father=person("Антонъ", "Григорьевъ"),
                              god_parent1=person("Иванъ", "Никитинъ"), god_parent2=person("Татьяна", "Григорьева")),
