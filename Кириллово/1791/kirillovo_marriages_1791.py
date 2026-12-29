@@ -123,7 +123,7 @@ kirillovo_marriages_1791 = marriage_records(
                                    witness2=person("Василий", "Иванов"),
                                    tag="июль"),
                           ),
-          *marriage_month(Month.NOVEMBER,
+          *marriage_month(Month.OCTOBER,
                           marriage(8, 23,
                                    groom=person("Василий", "Семенов"), groom_marriage_num=1,
                                    bride=person("Марья", "Михайлова", residence="Выша"),
