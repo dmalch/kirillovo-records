@@ -5,16 +5,16 @@ from verso.ru.dsl.statuses import (HIEREUS, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PE
                                    KAZENNYJ_PEASANT_WIDOW, MAIDEN, SOLDIER, STATE_PEASANT_MALE)
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-468а (сверен по кадрам альбома 29.12.2026; до того стоял временный, ГАПО 182-5-710).
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 # ai: Record without a number (3rd birth) — assigned None.
 
 kirillovo_births_1863 = birth_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "468а",
     "Кириллово",
     "Казанская церковь",
     1863,

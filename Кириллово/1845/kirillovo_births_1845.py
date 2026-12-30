@@ -3,7 +3,7 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, RETIRED_SOLDIER,
                                    SOLDIER, SOLDIER_WIFE)
 
-kirillovo_births_1845 = birth_records("ЦГАРМ", "57", "1", "415", "Кириллово", "Казанская церковь", 1845,
+kirillovo_births_1845 = birth_records("ЦГАРМ", "57", "1", "415а", "Кириллово", "Казанская церковь", 1845,
     *page(
         "?",
         *birth_month(Month.JANUARY,

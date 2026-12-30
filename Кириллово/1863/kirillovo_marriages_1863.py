@@ -2,7 +2,7 @@ from verso.ru.dsl import Month, RecordDefaults, marriage, marriage_month, marria
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON_PEASANT_MALE
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1863 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-468а (сверен по кадрам альбома 29.12.2026; до того стоял временный, ГАПО 182-5-710).
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 # ai: Records 11 and 32 have Мальчиков as поручитель (witness); record 40 has Мальчиков as groom.
@@ -10,10 +10,10 @@ from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECON
 # ai: bride ages are omitted in source, not the wedding day.
 
 kirillovo_marriages_1863 = marriage_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "468а",
     "Кириллово",
     "Казанская церковь",
     1863,

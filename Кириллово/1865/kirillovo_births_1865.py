@@ -3,17 +3,18 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, MAIDEN, ZHONKA
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-488, по названию альбома и Яндекс.Архиву (обложки среди кадров нет); записи выборочно сверены
+# ai: с кадрами альбома 29.12.2026. До того стоял временный шифр, ГАПО 182-5-710.
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 # ai: Record #9 (male): незаконнорождённый (illegitimate) — no father; godparent2"Екатерина Алексеевна?" uncertain.
 # ai: Record #48 (male): Леонтий — father name uncertain (Мишанков?).
 
 kirillovo_births_1865 = birth_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "488",
     "Кириллово",
     "Казанская церковь",
     1865,

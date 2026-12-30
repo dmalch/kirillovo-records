@@ -3,15 +3,16 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECO
                                    RETIRED_SOLDIER)
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-488, по названию альбома и Яндекс.Архиву (обложки среди кадров нет); записи выборочно сверены
+# ai: с кадрами альбома 29.12.2026. До того стоял временный шифр, ГАПО 182-5-710.
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 
 kirillovo_marriages_1865 = marriage_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "488",
     "Кириллово",
     "Казанская церковь",
     1865,
@@ -46,13 +47,13 @@ kirillovo_marriages_1865 = marriage_records(
         ),
     ),
     *marriage_month(
-        Month.JUNE,
+        Month.MAY,
         marriage(
             33,
             26,
             groom=person("Иван", "Леонтьев", last_name_orig="Абомласов", status=RETIRED_SOLDIER),
             groom_marriage_num=1,
-            bride=person("?", "Зотова", comment="Имя невесты: «Марва» — нестандартное написание, возможно Марфа", residence="Пензенская губ. Керенского с. Чернышева"),
+            bride=person("Марфа", "Зотова", comment="в подлиннике «Марѳа»", residence="Пензенская губ. Керенского с. Чернышева"),
             bride_marriage_num=2,
             witness1=person("Семен", "Емельянов", last_name_orig="Мальчиков"),
             witness2=person("Василий", "Степанов", last_name_orig="Широков"),

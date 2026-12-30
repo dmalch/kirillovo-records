@@ -4,18 +4,19 @@ from verso.ru.dsl.causes_of_death import COLIC, CONSUMPTION, NATURAL
 from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREUS, PEASANT_SON
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1865 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-488, по названию альбома и Яндекс.Архиву (обложки среди кадров нет); записи выборочно сверены
+# ai: с кадрами альбома 29.12.2026. До того стоял временный шифр, ГАПО 182-5-710.
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 # ai: Death #68 (female, Праскева): relative is «вдова солдатка Анисия Петрова Мальчикова» — no relationship type stated.
 # ai: Since Анисия is the one reporting and she is a widow, she could be mother; relationship inferred as MOTHER.
-# ai: Death #89 (male, Иона): no relative listed.
+# ai: Death #82 (male, Иона): no relative listed. Номер по скану (л. 508об); в импорте стоял № 89.
 
 kirillovo_deaths_1865 = death_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "488",
     "Кириллово",
     "Казанская церковь",
     1865,
@@ -36,14 +37,14 @@ kirillovo_deaths_1865 = death_records(
     *death_month(
         Month.DECEMBER,
         death(
-            89,
+            82,
             Gender.MALE,
             1,
             None,
-            deceased=person("Иона", "Герасимов", last_name_orig="Мальчиков"),
+            deceased=person("Іона", "Герасимовъ", "Мальчиковъ"),
             age=45,
             cause_of_death=CONSUMPTION,
-            comment="Родственник не указан в источнике; дата погребения не указана в источнике", reviewed=False,
+            comment="Родственник не указан в источнике; дата погребения не указана в источнике",
         ),
     ),
     # ai: Дописано при сплошном проходе (03.10.2026) по оригиналу Яндекс.Архива (сводное дело cffbc917-…)

@@ -7,8 +7,8 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, PEASA
 kirillovo_deaths_1854 = death_records(
     "ЦГАРМ",
     "57",
-    "6",
-    "378",
+    "1",
+    "425",
     "Кириллово",
     "Казанская церковь",
     1854,

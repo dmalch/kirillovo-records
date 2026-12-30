@@ -1,48 +1,13 @@
 from verso.ru.dsl import (EventDate, Month, RecordDefaults, marriage, marriage_month,
-                          marriage_records, page, person)
+                          marriage_records, person)
 
 kirillovo_marriages_1920 = marriage_records(
-    "ГАПО", "2854", "17", "15", "Кириллово", "",
+    "ГАПО", "2854", "17", "14", "Кириллово", "",
     1920,
-    *page("?",
-          *marriage_month(Month.NOVEMBER,
-                          marriage(14, 4, reviewed=False,
-                                   groom=person("Петр", "Дмитриев", last_name_orig="Ванюков", residence="Гоголев Бор"),
-                                   groom_marriage_num=1,
-                                   groom_age=19,
-                                   bride=person("Дарья", "Стефанова", last_name_orig="Янина", residence="Гоголев Бор"),
-                                   bride_marriage_num=1,
-                                   bride_age=18,
-                                   comment="Гражданская регистрация (ЗАГС)"),
-                          marriage(44, 24, reviewed=False,
-                                   groom=person("Гаврил?", "Андреев"),
-                                   groom_marriage_num=1,
-                                   groom_age=18,
-                                   bride=person("Мария", "Степанова", last_name_orig="Мальчикова"),
-                                   bride_marriage_num=1,
-                                   bride_age=17,
-                                   comment="Гражданская регистрация (ЗАГС). Имя жениха неразборчиво"),
-                          ),
-          ),
     defaults=RecordDefaults(
         residence="Кириллово",
     ),
     civil=True,
-    # ai: --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
-    # ai: kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
-    # ai: фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
-    *marriage_month(Month.JANUARY,
-                    marriage(None, 1,
-                             groom=person("Иван", "Михайлович", "Коровин"), groom_marriage_num=1,
-                             bride=person("Матрена", "Афанасьевна", "Поручикова"), bride_marriage_num=1,
-                             case="д.15", page="л.496", reviewed=False),
-                 ),
-    *marriage_month(Month.NOVEMBER,
-                    marriage(None, 24,
-                             groom=person("Дмитрий", "Данилович", "Кузнецов"), groom_marriage_num=1,
-                             bride=person("Евфросиния", None, "Липатова"), bride_marriage_num=1,
-                             case="д.15", page="л.330", tag="нояб", reviewed=False),
-                 ),
     # ai: --- ГАПО Р-2854-17-14 (второй экземпляр книги браков Кирилловского ВИКа 1919–1921), акты с жителями
     # ai: Кириллова, прочитанные по скану 07.12.2026 (reviewed=False до вычитки владельцем). Год — год регистрации;
     # ai: дата церковного брака при поздней регистрации — в comment=. Прежний OCR-импорт д.14 заменён этим чтением.

@@ -4,16 +4,17 @@ from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_MAIDEN, ECO
                                    HIEREUS, WIDOW)
 
 # ai: SELECTIVE EXTRACT: Only Мальчиков-family related entries from 1864 metric book.
-# ai: Archive reference unknown for this period; using placeholder.
+# ai: Шифр — ЦГАРМ 57-6-477, по названию альбома и описи дел (обложки среди кадров нет); записи выборочно сверены
+# ai: с кадрами альбома 29.12.2026. До того стоял временный шифр, ГАПО 182-5-710.
 # ai: No page numbers available in source extract.
 # ai: No clergy names recorded in source extract.
 # ai: Record 1 (January): no record number in source — assigned None.
 
 kirillovo_marriages_1864 = marriage_records(
-    "ГАПО",
-    "182",
-    "5",
-    "710",
+    "ЦГАРМ",
+    "57",
+    "6",
+    "477",
     "Кириллово",
     "Казанская церковь",
     1864,

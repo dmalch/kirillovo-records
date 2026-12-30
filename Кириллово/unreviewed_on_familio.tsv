@@ -73,18 +73,18 @@
 1844/kirillovo_marriages_1844.py	8476ee7a9bbfda2c	marriage 28, л. ?
 1844/kirillovo_marriages_1844.py	9164628cfc59209f	marriage 35, л. ?
 1844/kirillovo_marriages_1844.py	cf6568e8b2b12d0a	marriage 51, л. ?
-1845/kirillovo_births_1845.py	4c47c6bded3e9f65	birth 4 ж, л. ?
-1845/kirillovo_births_1845.py	4425d48070862088	birth 20 м, л. ?
-1845/kirillovo_births_1845.py	5815b54057c1520d	birth 21 м, л. ?
-1845/kirillovo_births_1845.py	e9de70c425fadbd5	birth 38 м, л. ?
-1845/kirillovo_births_1845.py	97ff8c9cc3bf5f0d	birth 26 ж, л. ?
-1845/kirillovo_births_1845.py	51e5215033344988	birth 42 ж, л. ?
-1845/kirillovo_births_1845.py	aaf099abc0990966	birth 73 м, л. ?
-1845/kirillovo_births_1845.py	069aad92c37d15af	birth 76 м, л. ?
-1845/kirillovo_births_1845.py	f869c8188c21de77	birth 83 м, л. ?
-1845/kirillovo_births_1845.py	e9439d8311bdc3f6	birth 65 ж, л. ?
-1845/kirillovo_marriages_1845.py	7337babc2496a8a7	marriage 8, л. ?
-1845/kirillovo_marriages_1845.py	d1a7e1181843deb7	marriage 12, л. ?
+1845/kirillovo_births_1845.py	940af7bae13ecc3a	birth 4 ж, л. ?
+1845/kirillovo_births_1845.py	d1aba5e4727f8211	birth 20 м, л. ?
+1845/kirillovo_births_1845.py	4bbf9a5cbd1ae38f	birth 21 м, л. ?
+1845/kirillovo_births_1845.py	6a9ab36b7067c0ac	birth 38 м, л. ?
+1845/kirillovo_births_1845.py	da50af4dff836548	birth 26 ж, л. ?
+1845/kirillovo_births_1845.py	3dd98a83840da744	birth 42 ж, л. ?
+1845/kirillovo_births_1845.py	0e0913198a0d6748	birth 73 м, л. ?
+1845/kirillovo_births_1845.py	fa415e2300b44988	birth 76 м, л. ?
+1845/kirillovo_births_1845.py	35152ce763d9b9cc	birth 83 м, л. ?
+1845/kirillovo_births_1845.py	201536a23fb82b58	birth 65 ж, л. ?
+1845/kirillovo_marriages_1845.py	0aad94a24c5f3ea9	marriage 8, л. ?
+1845/kirillovo_marriages_1845.py	ce2c07e63ed5b7e2	marriage 12, л. ?
 1846/kirillovo_births_1846.py	39e511320b7f36b1	birth 42 м, л. ?
 1846/kirillovo_births_1846.py	1a3ecabe6c8f3dab	birth 56 м, л. ?
 1846/kirillovo_births_1846.py	cfd74768a666005c	birth 59 м, л. ?
@@ -138,35 +138,35 @@
 1852/kirillovo_marriages_1852.py	2d353f8f5a235313	marriage 32, л. ?
 1852/kirillovo_marriages_1852.py	541947d2a2c26d09	marriage 36, л. ?
 1852/kirillovo_marriages_1852.py	6e0353d52172b637	marriage 52, л. ?
-1853/kirillovo_births_1853.py	03fcd2c9322d9de9	birth 11 ж, л. ?
-1853/kirillovo_births_1853.py	e59f6f883494f5b6	birth 19 ж, л. ?
-1853/kirillovo_births_1853.py	5d8eaa1dddb6fbf0	birth 21 м, л. ?
-1853/kirillovo_births_1853.py	655c540b14902794	birth 30 м, л. ?
-1853/kirillovo_births_1853.py	1b10d22fc2b173e3	birth 34 м, л. ?
-1853/kirillovo_births_1853.py	c6610f23a88d81ad	birth 79 ж, л. ?
-1853/kirillovo_births_1853.py	e140910a7706ca16	birth 62 м, л. ?
-1853/kirillovo_births_1853.py	a20d3d3055eec6c5	birth 90 ж, л. ?
-1853/kirillovo_births_1853.py	61bf01111645420d	birth 90 м, л. ?
-1853/kirillovo_births_1853.py	4136e2a59530f786	birth 111 ж, л. ?
-1853/kirillovo_births_1853.py	97f351edf6c988c0	birth 113 ж, л. ?
-1853/kirillovo_births_1853.py	057922a490ad8ceb	birth 105 м, л. ?
-1853/kirillovo_births_1853.py	3e3cbdcc6ae52173	birth 108 м, л. ?
-1853/kirillovo_deaths_1853.py	c860349ccdb97956	death 22 ж, л. ?
-1853/kirillovo_deaths_1853.py	437a9595349e8769	death 35 м, л. ?
-1853/kirillovo_marriages_1853.py	fc80b18f1f5401e0	marriage 1, л. ?
-1853/kirillovo_marriages_1853.py	22f85ae8eb61bd3d	marriage 2, л. ?
-1853/kirillovo_marriages_1853.py	a859bb0894cac1a7	marriage 25, л. ?
-1854/kirillovo_births_1854.py	1bf1f7c4e63cf05c	birth 10 ж, л. ?
-1854/kirillovo_births_1854.py	6ad82d51be4f1404	birth 34 ж, л. ?
-1854/kirillovo_births_1854.py	fbf2189dabcf5429	birth 59 м, л. ?
-1854/kirillovo_births_1854.py	7c2f06817f420bbd	birth 63 ж, л. ?
-1854/kirillovo_births_1854.py	78e3bb42cbdf6e48	birth 64 ж, л. ?
-1854/kirillovo_births_1854.py	c22aa101e60c2bcf	birth 78 м, л. ?
-1854/kirillovo_births_1854.py	a22c0f3c5b423730	birth 94 ж, л. ?
-1854/kirillovo_deaths_1854.py	38f5846019808ad1	death 25 м, л. ?
-1854/kirillovo_marriages_1854.py	6418e10e8e2b27ad	marriage 15, л. ?
-1854/kirillovo_marriages_1854.py	74dbefb7af376a81	marriage 28, л. ?
-1854/kirillovo_marriages_1854.py	ade62ca38f0a9e64	marriage 30, л. ?
+1853/kirillovo_births_1853.py	88b92f58a5ab31de	birth 11 ж, л. ?
+1853/kirillovo_births_1853.py	2af6f8e7b24ba4bf	birth 19 ж, л. ?
+1853/kirillovo_births_1853.py	c5d955a3def94e53	birth 21 м, л. ?
+1853/kirillovo_births_1853.py	513df3af4aa8f520	birth 30 м, л. ?
+1853/kirillovo_births_1853.py	db14c03c2094a7a7	birth 34 м, л. ?
+1853/kirillovo_births_1853.py	a19c08f34b78ce36	birth 79 ж, л. ?
+1853/kirillovo_births_1853.py	8809062dfeba83a4	birth 62 м, л. ?
+1853/kirillovo_births_1853.py	a8358ab3f502ae36	birth 90 ж, л. ?
+1853/kirillovo_births_1853.py	536d557b48f75404	birth 90 м, л. ?
+1853/kirillovo_births_1853.py	e8f833a8a20ffd30	birth 111 ж, л. ?
+1853/kirillovo_births_1853.py	5be2642ac0c03e50	birth 113 ж, л. ?
+1853/kirillovo_births_1853.py	1d9a3bd4d0eec149	birth 105 м, л. ?
+1853/kirillovo_births_1853.py	7ba8bd8237ffa8b5	birth 108 м, л. ?
+1853/kirillovo_deaths_1853.py	f2d8825c56dcbf6c	death 22 ж, л. ?
+1853/kirillovo_deaths_1853.py	147fa1a70071dbf7	death 35 м, л. ?
+1853/kirillovo_marriages_1853.py	01b840124de16282	marriage 1, л. ?
+1853/kirillovo_marriages_1853.py	3f37644b0d73dbc0	marriage 2, л. ?
+1853/kirillovo_marriages_1853.py	359d8033aa3ebbca	marriage 25, л. ?
+1854/kirillovo_births_1854.py	2a77d0738f9cdd64	birth 10 ж, л. ?
+1854/kirillovo_births_1854.py	036c4b195e843646	birth 34 ж, л. ?
+1854/kirillovo_births_1854.py	c7fe2d149923541e	birth 59 м, л. ?
+1854/kirillovo_births_1854.py	7e6c94ee9123cacd	birth 63 ж, л. ?
+1854/kirillovo_births_1854.py	5ef9514dc168de92	birth 64 ж, л. ?
+1854/kirillovo_births_1854.py	f0682ecd44024628	birth 78 м, л. ?
+1854/kirillovo_births_1854.py	fa1fa724cc921ef8	birth 94 ж, л. ?
+1854/kirillovo_deaths_1854.py	fd9d02619ab6aa36	death 25 м, л. ?
+1854/kirillovo_marriages_1854.py	b08283e9ea6edeba	marriage 15, л. ?
+1854/kirillovo_marriages_1854.py	af6e2759d0df4151	marriage 28, л. ?
+1854/kirillovo_marriages_1854.py	92464009641c4630	marriage 30, л. ?
 1856/kirillovo_births_1856.py	fb2a4710adb516f6	birth 14 ж, л. ?
 1856/kirillovo_births_1856.py	f1547632b1775cdd	birth 14 м, л. ?
 1856/kirillovo_births_1856.py	fbbdd21165fbeb49	birth 33 м, л. ?
@@ -185,41 +185,40 @@
 1856/kirillovo_marriages_1856.py	bb7c4af5393e8deb	marriage 16, л. ?
 1856/kirillovo_marriages_1856.py	08722289fd278bfa	marriage 28, л. ?
 1856/kirillovo_marriages_1856.py	a3768520f33acdc1	marriage 50, л. ?
-1858/kirillovo_births_1858.py	e5a75a69f58ab539	birth 8 ж, л. ?
-1858/kirillovo_births_1858.py	b9ac07e2b8e6e58e	birth 74 м, л. ?
-1858/kirillovo_births_1858.py	c4bb51474152dece	birth 101 м, л. ?
-1858/kirillovo_deaths_1858.py	462ac4efa3979edf	death 7 ж, л. ?
-1858/kirillovo_deaths_1858.py	576ca3f95643ba55	death 55 ж, л. ?
-1858/kirillovo_marriages_1858.py	c37f2943e8199074	marriage 18, л. ?
-1858/kirillovo_marriages_1858.py	4e2557e669b17e0d	marriage 20, л. ?
-1858/kirillovo_marriages_1858.py	a66caa758c26b6d9	marriage 26, л. ?
-1858/kirillovo_marriages_1858.py	8b8f6e91b8cb8ee9	marriage 34, л. ?
+1858/kirillovo_births_1858.py	ee52f5ffec24b793	birth 8 ж, л. ?
+1858/kirillovo_births_1858.py	91563d692e37aed3	birth 74 м, л. ?
+1858/kirillovo_births_1858.py	68a0240f4b29ba5f	birth 101 м, л. ?
+1858/kirillovo_deaths_1858.py	76b0efa8e3f57938	death 7 ж, л. ?
+1858/kirillovo_deaths_1858.py	0bfcf74d891c56fd	death 55 ж, л. ?
+1858/kirillovo_marriages_1858.py	80c90bd6e54ae7af	marriage 18, л. ?
+1858/kirillovo_marriages_1858.py	0ab5ba1b6fb9f5ab	marriage 20, л. ?
+1858/kirillovo_marriages_1858.py	44cb1e1f699218d2	marriage 26, л. ?
+1858/kirillovo_marriages_1858.py	8a9a92707edda755	marriage 34, л. ?
 1862/kirillovo_births_1862.py	813b44a5acf5b0d3	birth 57 ж
 1862/kirillovo_births_1862.py	39fb1bc3347dec51	birth 89 ж
 1862/kirillovo_marriages_1862.py	5b8387d7cf99cbf8	marriage 2
 1862/kirillovo_marriages_1862.py	19e1e9e4f5c902b0	marriage 17
-1863/kirillovo_births_1863.py	84bd753a6e9251e0	birth 46 ж
-1863/kirillovo_marriages_1863.py	d7d213a505db5371	marriage 11
-1863/kirillovo_marriages_1863.py	db4e35970fb5d1a2	marriage 32
-1863/kirillovo_marriages_1863.py	e8772b18b51a92df	marriage 40
-1864/kirillovo_births_1864.py	4a44f64ff59a582f	birth 37 ж
-1864/kirillovo_births_1864.py	894e192f50755cec	birth 58 ж
-1864/kirillovo_births_1864.py	e2d44628e7cb2e4d	birth 121 м
-1864/kirillovo_deaths_1864.py	09a5c19e4999a78d	death 60 ж
-1864/kirillovo_deaths_1864.py	b3e3d1adb825e9cc	death 73 м
-1864/kirillovo_marriages_1864.py	baf766e661510cdc	marriage
-1864/kirillovo_marriages_1864.py	1c88aa551fe81ac6	marriage 20
-1865/kirillovo_births_1865.py	19147dedd69116e0	birth 9 м
-1865/kirillovo_births_1865.py	ed0dfa011bc0742d	birth 41 ж
-1865/kirillovo_births_1865.py	9200a7b7e8c20494	birth 48 м
-1865/kirillovo_births_1865.py	6615c0b07daedce3	birth 100 м
-1865/kirillovo_births_1865.py	f94955c64b8d2d23	birth 113 м
-1865/kirillovo_deaths_1865.py	f6ebaa74cf7f6cb0	death 68 ж
-1865/kirillovo_deaths_1865.py	c749cdb3df15b456	death 89 м
-1865/kirillovo_marriages_1865.py	314235095bbcc72f	marriage 12
-1865/kirillovo_marriages_1865.py	1b53fa2c92ee6e76	marriage 33
-1865/kirillovo_marriages_1865.py	0fb13b973c2d4a6f	marriage 46
-1865/kirillovo_marriages_1865.py	d9ffdac60ea5812d	marriage 47
+1863/kirillovo_births_1863.py	af3dc5dd0f2b2a75	birth 46 ж
+1863/kirillovo_marriages_1863.py	2d25154dbbc921d6	marriage 11
+1863/kirillovo_marriages_1863.py	1eeeabcafef91c0d	marriage 32
+1863/kirillovo_marriages_1863.py	76273bc08a99531e	marriage 40
+1864/kirillovo_births_1864.py	4d66b4fe05c0d55a	birth 37 ж
+1864/kirillovo_births_1864.py	384005802f13a19f	birth 58 ж
+1864/kirillovo_births_1864.py	0db44b7263932404	birth 121 м
+1864/kirillovo_deaths_1864.py	bfbb7550ee750405	death 60 ж
+1864/kirillovo_deaths_1864.py	e32adba33515e9a4	death 73 м
+1864/kirillovo_marriages_1864.py	9c146c71aec65427	marriage
+1864/kirillovo_marriages_1864.py	0bdbf303cae5ee33	marriage 20
+1865/kirillovo_births_1865.py	d563fb42094d1a11	birth 9 м
+1865/kirillovo_births_1865.py	56cb6a183c3d2c05	birth 41 ж
+1865/kirillovo_births_1865.py	dc1d678c252b3cfe	birth 48 м
+1865/kirillovo_births_1865.py	1130439c71c242b2	birth 100 м
+1865/kirillovo_births_1865.py	88dfdd4af39a66ec	birth 113 м
+1865/kirillovo_deaths_1865.py	8b0864e554ad2cac	death 68 ж
+1865/kirillovo_marriages_1865.py	25b86b33bebedd90	marriage 12
+1865/kirillovo_marriages_1865.py	31b6f9038a24d41e	marriage 33
+1865/kirillovo_marriages_1865.py	9d1b5fefc7e0d4f9	marriage 46
+1865/kirillovo_marriages_1865.py	a60ab807c6f61476	marriage 47
 1866/kirillovo_marriages_1866.py	2887ea98f064e77d	marriage 7
 1866/kirillovo_marriages_1866.py	11e13d2eb26a8000	marriage 8
 1866/kirillovo_marriages_1866.py	f1c588bcbf8a01f8	marriage 9

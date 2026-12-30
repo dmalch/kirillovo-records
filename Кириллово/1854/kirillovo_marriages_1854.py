@@ -5,8 +5,8 @@ from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, HIEREU
 kirillovo_marriages_1854 = marriage_records(
     "ЦГАРМ",
     "57",
-    "6",
-    "378",
+    "1",
+    "425",
     "Кириллово",
     "Казанская церковь",
     1854,

@@ -28,7 +28,7 @@ person("emeljan_grigorevich_malchikov",
        mention("r1:Кириллово/57-6-192/1839/marriage/17/relative2", "emeljan_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/marriage/1/witness4", "emeljan_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/marriage/37/witness3", "emeljan_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/marriage/33/witness3", "emeljan_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/marriage/33/witness3", "emeljan_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/marriage/5/witness2", "emeljan_grigorevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member2", "emeljan_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/11/witness3", "emeljan_grigorevich_malchikov"))
@@ -48,25 +48,25 @@ person("adrian_grigorevich_malchikov",
        mention("r1:Кириллово/57-6-261/1844/marriage/29/witness1", "adrian_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/marriage/14/witness1", "adrian_grigorevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member8", "adrian_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/marriage/2/witness3", "adrian_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/marriage/30/witness1", "adrian_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/marriage/2/witness3", "adrian_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/marriage/30/witness1", "adrian_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/marriage/28/witness1", "adrian_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/death/f7/relative1", "adrian_grigorevich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/marriage/_1/witness1", "adrian_grigorevich_malchikov"))
+       mention("r1:Кириллово/57-6-421б/1858/death/f7/relative1", "adrian_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/marriage/_1/witness1", "adrian_grigorevich_malchikov"))
 
 person("petr_grigorevich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/534/member3", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-172/1837/death/f49/relative1", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-181/1838/birth/f42/father", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-181/1838/birth/m88/godfather", "petr_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/marriage/33/witness2", "petr_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/marriage/33/witness2", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/marriage/13/witness1", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member16", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m107/father", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/marriage/15/witness3", "petr_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/15/witness2", "petr_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m30/father", "petr_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/death/m25/deceased", "petr_grigorevich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m30/father", "petr_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/death/m25/deceased", "petr_grigorevich_malchikov"))
 
 person("semen_emeljanovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/532/member5", "semen_emeljanovich_malchikov"),
@@ -75,22 +75,22 @@ person("semen_emeljanovich_malchikov",
        mention("r1:Кириллово/57-1-425а/1850/birth/m107/godfather", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/birth/f9/godfather", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/28/witness3", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/marriage/1/witness1", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m30/godfather", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/marriage/25/witness1", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f113/godfather", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f34/relative1", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/m59/godfather", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/marriage/30/witness3", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/marriage/1/witness1", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m30/godfather", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/marriage/25/witness1", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f113/godfather", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f34/relative1", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/m59/godfather", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/marriage/30/witness3", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/f14/father", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/death/f69/relative1", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/marriage/34/witness1", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/marriage/34/witness1", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-457/1862/birth/f57/relative1", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1863/birth/m95/father", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/marriage/_1/witness2", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/birth/m121/father", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/birth/m9/godfather", "semen_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/marriage/33/witness1", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-468а/1863/birth/m95/father", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/marriage/_1/witness2", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/birth/m121/father", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/birth/m9/godfather", "semen_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/marriage/33/witness1", "semen_emeljanovich_malchikov"),
        mention("r1:Кириллово/182-5-710/1867/marriage/47/witness2", "semen_emeljanovich_malchikov"))
 
 person("emeljan_emeljanovich_malchikov",
@@ -99,34 +99,34 @@ person("emeljan_emeljanovich_malchikov",
        mention("r1:Кириллово/57-6-192/1839/marriage/18/groom", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-200/1840/birth/m15/godfather", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/birth/f3/father", "emeljan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/f4/godfather", "emeljan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m76/father", "emeljan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m83/godfather", "emeljan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/f4/godfather", "emeljan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m76/father", "emeljan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m83/godfather", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/birth/m42/godfather", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/marriage/14/groom", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member3", "emeljan_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/birth/m41/father", "emeljan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f19/father", "emeljan_emeljanovich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/f19/father", "emeljan_emeljanovich_malchikov"))
 
 person("dmitrij_emeljanovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/532/member4", "dmitrij_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/marriage/29/groom", "dmitrij_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/birth/f29/godfather", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/f26/father", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/f65/godfather", "dmitrij_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/f26/father", "dmitrij_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/f65/godfather", "dmitrij_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/marriage/14/witness4", "dmitrij_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f46/father", "dmitrij_emeljanovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member5", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m62/father", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/death/m35/relative1", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f64/father", "dmitrij_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f94/godfather", "dmitrij_emeljanovich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m62/father", "dmitrij_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/death/m35/relative1", "dmitrij_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f64/father", "dmitrij_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f94/godfather", "dmitrij_emeljanovich_malchikov"))
 
 person("evdokim_emeljanovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/532/member6", "evdokim_emeljanovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member7", "evdokim_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f79/godfather", "evdokim_emeljanovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/marriage/30/groom", "evdokim_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f79/godfather", "evdokim_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/marriage/30/groom", "evdokim_emeljanovich_malchikov"),
        mention("r1:Кириллово/57-6-457/1862/birth/f89/father", "evdokim_emeljanovich_malchikov"))
 
 person("spiridon_emeljanovich_malchikov",
@@ -140,10 +140,10 @@ person("evdokija_semenovna_malchikova",
        mention("r1:Кириллово/57-6-397/1856/death/f69/deceased", "evdokija_semenovna_malchikova"))
 
 person("matvej_semenovich_malchikov",
-       mention("r1:Кириллово/182-5-710/1863/birth/m95/child", "matvej_semenovich_malchikov"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/m95/child", "matvej_semenovich_malchikov"))
 
 person("andrej_semenovich_malchikov",
-       mention("r1:Кириллово/182-5-710/1864/birth/m121/child", "andrej_semenovich_malchikov"))
+       mention("r1:Кириллово/57-6-477/1864/birth/m121/child", "andrej_semenovich_malchikov"))
 
 person("nikolaj_vasilevich_malchikov",
        mention("r1:Кириллово/182-5-305/1890/birth/m69/child", "nikolaj_vasilevich_malchikov"),
@@ -176,19 +176,19 @@ person("akilina_stepanovna_malchikova",
        mention("r1:Кириллово/57-1-427а/1852/birth/m47/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-1-427а/1852/birth/m98/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-1-427а/1852/birth/m124/godmother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f79/godmother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f34/godmother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f64/godmother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/m78/godmother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f79/godmother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f34/godmother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f64/godmother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1854/birth/m78/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/f14/mother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/m33/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/m44/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/f73/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-457/1862/birth/f57/godmother", "akilina_stepanovna_malchikova"),
        mention("r1:Кириллово/57-6-457/1862/birth/m90/godmother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1863/birth/m95/mother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1864/birth/m121/mother", "akilina_stepanovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1865/birth/m48/godmother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-6-468а/1863/birth/m95/mother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-6-477/1864/birth/m121/mother", "akilina_stepanovna_malchikova"),
+       mention("r1:Кириллово/57-6-488/1865/birth/m48/godmother", "akilina_stepanovna_malchikova"),
        name=Name(patronymic="Степановна", aliases=["Семеновна"]))
 
 person("anna_florovna_malchikova",
@@ -256,7 +256,7 @@ person("ivan_vasilevich_malchikov",
 
 person("andrej_konstantinovich_malchikov",
        mention("r1:Кириллово/57-6-217/1841/birth/m64/child", "andrej_konstantinovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1863/birth/f101/father", "andrej_konstantinovich_malchikov"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/f101/father", "andrej_konstantinovich_malchikov"))
 
 person("andrej_mihajlovich_malchikov",
        mention("r1:Кириллово/57-6-217/1841/birth/m50/child", "andrej_mihajlovich_malchikov"))
@@ -275,18 +275,18 @@ person("marfa_andreevna_malchikova",
        mention("r1:Кириллово/57-1-425а/1850/birth/f86/child", "marfa_andreevna_malchikova"),
        mention("r1:Кириллово/182-5-732/1872/birth/f12/mother", "marfa_andreevna_malchikova"),
        mention("r1:Кириллово/182-5-732/1875/birth/m6/mother", "marfa_andreevna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1864/marriage/_1/bride", "marfa_andreevna_burlina"))
+       mention("r1:Кириллово/57-6-477/1864/marriage/_1/bride", "marfa_andreevna_burlina"))
 
 person("ermolaj_kuzmich_malchikov",
-       mention("r1:Кириллово/57-1-415/1845/birth/m73/child", "ermolaj_kuzmich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m73/child", "ermolaj_kuzmich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/death/m10/deceased", "ermolaj_kuzmich_malchikov"))
 
 person("vasilij_nikolaevich_malchikov",
-       mention("r1:Кириллово/57-1-415/1845/birth/m38/child", "vasilij_nikolaevich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m38/child", "vasilij_nikolaevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/412/member7", "vasilij_nikolaevich_malchikov"))
 
 person("ivan_ionovich_malchikov",
-       mention("r1:Кириллово/57-1-415/1845/birth/m20/child", "ivan_ionovich_malchikov"))
+       mention("r1:Кириллово/57-1-415а/1845/birth/m20/child", "ivan_ionovich_malchikov"))
 
 person("prokopij_fedorovich_malchikov",
        mention("r1:Кириллово/57-1-418/1846/birth/m56/child", "prokopij_fedorovich_malchikov"))
@@ -307,23 +307,23 @@ person("georgij_stepanovich_malchikov",
        mention("r1:Кириллово/57-1-427а/1852/birth/m115/child", "georgij_stepanovich_malchikov"))
 
 person("ivan_dmitrievich_malchikov",
-       mention("r1:Кириллово/57-6-430/1853/birth/m62/child", "ivan_dmitrievich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/death/m35/deceased", "ivan_dmitrievich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m62/child", "ivan_dmitrievich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/death/m35/deceased", "ivan_dmitrievich_malchikov"))
 
 person("vasilij_petrovich_malchikov",
-       mention("r1:Кириллово/57-6-430/1853/birth/m30/child", "vasilij_petrovich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m30/child", "vasilij_petrovich_malchikov"))
 
 person("prokopij_andreevich_malchikov",
-       mention("r1:Кириллово/57-6-430/1853/birth/m21/child", "prokopij_andreevich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m21/child", "prokopij_andreevich_malchikov"))
 
 person("david_stepanovich_malchikov",
        mention("r1:Кириллово/57-6-397/1856/birth/m47/child", "david_stepanovich_malchikov"))
 
 person("mihail_vasilevich_malchikov",
-       mention("r1:Кириллово/57-6-421/1858/birth/m101/child", "mihail_vasilevich_malchikov"))
+       mention("r1:Кириллово/57-6-421б/1858/birth/m101/child", "mihail_vasilevich_malchikov"))
 
 person("pavel_egorovich_malchikov",
-       mention("r1:Кириллово/182-5-710/1865/birth/m100/child", "pavel_egorovich_malchikov"))
+       mention("r1:Кириллово/57-6-488/1865/birth/m100/child", "pavel_egorovich_malchikov"))
 
 person("georgij_nikitich_malchikov",
        mention("r1:Кириллово/182-5-300/1882/birth/m38/child", "georgij_nikitich_malchikov"))
@@ -358,7 +358,7 @@ person("mihail_adrianovich_malchikov",
        mention("r1:Кириллово/12-1-1768/1850/household/420/member13", "mihail_adrianovich_malchikov"))
 
 person("nikolaj_stepanovich_malchikov",
-       mention("r1:Кириллово/182-5-710/1865/birth/m113/child", "nikolaj_stepanovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/birth/m113/child", "nikolaj_stepanovich_malchikov"),
        mention("r1:Кириллово/182-5-305/1889/death/m21/deceased", "nikolaj_stepanovich_malchikov"))
 
 person("nestor_dmitrievich_malchikov",
@@ -386,7 +386,7 @@ person("vasilij_gerasimovich_malchikov",
        mention("r1:Кириллово/57-6-261/1844/marriage/2/witness1", "vasilij_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/marriage/35/groom", "vasilij_gerasimovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/431/member2", "vasilij_gerasimovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/marriage/46/witness3", "vasilij_gerasimovich_malchikov"))
+       mention("r1:Кириллово/57-6-488/1865/marriage/46/witness3", "vasilij_gerasimovich_malchikov"))
 
 person("vasilij_dmitrievich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/523/member2", "vasilij_dmitrievich_malchikov"),
@@ -406,26 +406,26 @@ person("fedor_pavlovich_malchikov",
 
 person("iona_gerasimovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/553/member6", "iona_gerasimovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/birth/m101/relative1", "iona_gerasimovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/birth/m101/relative1", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-172/1837/birth/f3/father", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-181/1838/birth/f65/father", "iona_gerasimovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m20/father", "iona_gerasimovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m20/father", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f49/father", "iona_gerasimovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f63/father", "iona_gerasimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f63/father", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-217/1841/death/m38/relative1", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/death/m47/relative1", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/death/f46/relative1", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/marriage/2/witness2", "iona_gerasimovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/431/member5", "iona_gerasimovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/death/m89/deceased", "iona_gerasimovich_malchikov"))
+       mention("r1:Кириллово/57-6-488/1865/death/m82/deceased", "iona_gerasimovich_malchikov"))
 
 person("andrej_vasilevich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/553/member3", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/birth/m37/father", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f86/father", "andrej_vasilevich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/death/f60/relative1", "andrej_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/death/f60/relative1", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/marriage/2/witness4", "andrej_vasilevich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/f42/godfather", "andrej_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/f42/godfather", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/birth/m59/godfather", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f1/godfather", "andrej_vasilevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/marriage/16/witness3", "andrej_vasilevich_malchikov"),
@@ -433,52 +433,52 @@ person("andrej_vasilevich_malchikov",
 
 person("ilja_pavlovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/524/member5", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m108/relative1", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m108/relative1", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/birth/f81/father", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-6-200/1840/marriage/35/groom", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/marriage/5/witness2", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/birth/f38/godfather", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/marriage/51/witness2", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m21/godfather", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/marriage/8/witness2", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m21/godfather", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/marriage/8/witness2", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/birth/f73/godfather", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m25/godfather", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m116/godfather", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/36/witness2", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/marriage/28/witness2", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/marriage/28/witness2", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/m43/godfather", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1863/marriage/11/witness1", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1863/marriage/32/witness1", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/birth/m100/godfather", "ilja_pavlovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/marriage/12/witness1", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-6-468а/1863/marriage/11/witness1", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-6-468а/1863/marriage/32/witness1", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/birth/m100/godfather", "ilja_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/marriage/12/witness1", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/182-5-710/1866/marriage/9/witness4", "ilja_pavlovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/412/member5", "ilja_pavlovich_malchikov"))
 
 person("kuzma_adrianovich_malchikov_1823",
        mention("r1:Кириллово/12-1-1377/1834/household/533/member2", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/birth/m25/father", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m73/father", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m73/father", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m86/father", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m12/father", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m12/father", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-457/1862/birth/f35/father", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/birth/f37/father", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/birth/f37/father", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-418/1846/death/m10/relative1", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/death/m47/relative1", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/death/f55/relative1", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/death/f55/relative1", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-217/1841/marriage/17/groom", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m76/godfather", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m76/godfather", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-425а/1850/marriage/14/witness3", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/birth/f13/godfather", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/birth/m41/godfather", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/32/witness3", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/20/witness4", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/52/witness4", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f11/godfather", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m90/godfather", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f10/godfather", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f11/godfather", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m90/godfather", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f10/godfather", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/m100/godfather", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/marriage/26/witness2", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/marriage/20/witness3", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/marriage/26/witness2", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/marriage/20/witness3", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-6-457/1862/marriage/17/witness1", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member9", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/birth/f3/godfather", "kuzma_adrianovich_malchikov"))
@@ -491,7 +491,7 @@ person("stepan_ivanovich_malchikov",
 
 person("nikolaj_pavlovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/524/member6", "nikolaj_pavlovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m38/father", "nikolaj_pavlovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m38/father", "nikolaj_pavlovich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/marriage/4/groom", "nikolaj_pavlovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/412/member6", "nikolaj_pavlovich_malchikov"))
 
@@ -505,25 +505,25 @@ person("konstantin_ivanovich_malchikov",
 
 person("andrej_grigorevich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/525/member6", "andrej_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m21/father", "andrej_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m21/father", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/m55/father", "andrej_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/birth/f20/father", "andrej_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/birth/f20/father", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/death/m46/relative1", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-427/1851/marriage/15/witness1", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/11/groom", "andrej_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/birth/m74/godfather", "andrej_grigorevich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/birth/m74/godfather", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/182-5-710/1866/marriage/7/witness1", "andrej_grigorevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/413/member5", "andrej_grigorevich_malchikov"))
 
 person("karp_vasilevich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/553/member4", "karp_vasilevich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/birth/f45/godfather", "karp_vasilevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m34/godfather", "karp_vasilevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f111/godfather", "karp_vasilevich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m105/godfather", "karp_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m34/godfather", "karp_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f111/godfather", "karp_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m105/godfather", "karp_vasilevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/m74/godfather", "karp_vasilevich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/431/member4", "karp_vasilevich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/death/m73/deceased", "karp_vasilevich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/death/m73/deceased", "karp_vasilevich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/marriage/16/groom", "karp_vasilevich_malchikov"))
 
 person("nikita_grigorevich_malchikov",
@@ -532,15 +532,15 @@ person("nikita_grigorevich_malchikov",
 
 person("petr_iakimovich_malchikov",
        mention("r1:Кириллово/12-1-1377/1834/household/534/member2", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f11/father", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f10/father", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f11/father", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f10/father", "petr_iakimovich_malchikov"),
        mention("r1:Кириллово/57-6-397/1856/birth/m100/father", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/birth/f58/father", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/birth/f41/father", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/death/f22/relative1", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m108/godfather", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-430/1853/marriage/1/groom", "petr_iakimovich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/marriage/18/witness3", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/birth/f58/father", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/birth/f41/father", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/death/f22/relative1", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m108/godfather", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-1-425/1853/marriage/1/groom", "petr_iakimovich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/marriage/18/witness3", "petr_iakimovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member15", "petr_iakimovich_malchikov"))
 
 person("grigorij_ivanovich_malchikov_1813",
@@ -552,7 +552,7 @@ person("nikita_kuzmich_malchikov",
        mention("r1:Кириллово/57-6-261/1844/birth/m25/child", "nikita_kuzmich_malchikov"),
        mention("r1:Кириллово/182-5-300/1882/birth/m38/father", "nikita_kuzmich_malchikov"),
        mention("r1:Кириллово/182-5-305/1889/birth/m33/father", "nikita_kuzmich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1863/marriage/40/groom", "nikita_kuzmich_malchikov"),
+       mention("r1:Кириллово/57-6-468а/1863/marriage/40/groom", "nikita_kuzmich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member10", "nikita_kuzmich_malchikov"))
 
 person("matvej_kuzmich_malchikov",
@@ -562,9 +562,9 @@ person("matvej_kuzmich_malchikov",
        mention("r1:Кириллово/1068-1-1195/1917/listed/1138/person", "matvej_kuzmich_malchikov"))
 
 person("stepan_emeljanovich_malchikov",
-       mention("r1:Кириллово/57-1-415/1845/birth/m76/child", "stepan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/birth/m113/father", "stepan_emeljanovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1864/marriage/_1/groom", "stepan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m76/child", "stepan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-488/1865/birth/m113/father", "stepan_emeljanovich_malchikov"),
+       mention("r1:Кириллово/57-6-477/1864/marriage/_1/groom", "stepan_emeljanovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member4", "stepan_emeljanovich_malchikov"))
 
 person("vasilij_stepanovich_malchikov",
@@ -649,7 +649,7 @@ person("ksenija_vasilevna_malchikova",
        mention("r1:Кириллово/12-1-1377/1834/household/534/member5", "ksenija_malchikova"),
        mention("r1:Кириллово/57-6-181/1838/birth/f42/mother", "ksenija_vasilevna_malchikova"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m107/mother", "ksenija_vasilevna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m30/mother", "ksenija_vasilevna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m30/mother", "ksenija_vasilevna_malchikova"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member33", "ksenija_vasilevna_malchikova"))
 
 person("praskovja_jakovlevna_malchikova",
@@ -659,14 +659,14 @@ person("akilina_romanovna_malchikova",
        mention("r1:Кириллово/12-1-1768/1850/household/431/member10", "akilina_romanovna_malchikova"),
        mention("r1:Кириллово/57-6-172/1837/birth/f3/mother", "akilina_romanovna_malchikova"),
        mention("r1:Кириллово/57-6-181/1838/birth/f65/mother", "akilina_romanovna_malchikova"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m20/mother", "akilina_romanovna_malchikova"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m20/mother", "akilina_romanovna_malchikova"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f49/mother", "akilina_romanovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f63/mother", "akilina_romanovna_malchikova"))
+       mention("r1:Кириллово/57-1-425/1854/birth/f63/mother", "akilina_romanovna_malchikova"))
 
 person("irina_grigorevna_malchikova",
        mention("r1:Кириллово/57-6-192/1839/marriage/18/bride", "irina_grigorevna_ragozhihina"),
        mention("r1:Кириллово/57-1-411/1843/birth/f3/mother", "irina_grigorevna_malchikova"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m76/mother", "irina_grigorevna_malchikova"))
+       mention("r1:Кириллово/57-1-415а/1845/birth/m76/mother", "irina_grigorevna_malchikova"))
 
 person("pelageja_ivanovna_malchikova",
        mention("r1:Кириллово/57-6-200/1840/birth/f4/mother", "pelageja_ivanovna_malchikova"),
@@ -680,29 +680,29 @@ person("praskovja_ermolaevna_malchikova",
 person("pelageja_mihajlovna_malchikova",
        mention("r1:Кириллово/57-6-217/1841/marriage/17/bride", "pelageja_mihajlovna_kuranova"),
        mention("r1:Кириллово/57-6-261/1844/birth/m25/mother", "pelageja_mihajlovna_malchikova"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m73/mother", "pelageja_mihajlovna_malchikova"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/m73/mother", "pelageja_mihajlovna_malchikova"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m86/mother", "pelageja_mihajlovna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m12/mother", "pelageja_mihajlovna_malchikova"),
-       mention("r1:Кириллово/57-6-421/1858/death/f55/deceased", "pelageja_mihajlovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m12/mother", "pelageja_mihajlovna_malchikova"),
+       mention("r1:Кириллово/57-6-421б/1858/death/f55/deceased", "pelageja_mihajlovna_malchikova"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member29", "pelageja_mihajlovna_malchikova"))
 
 person("feodora_ivanovna_malchikova",
        mention("r1:Кириллово/57-1-425а/1850/marriage/14/bride", "feodora_ivanovna_bubenchikova"),
        mention("r1:Кириллово/57-1-427/1851/birth/m41/mother", "feodora_ivanovna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f19/mother", "feodora_ivanovna_malchikova"))
+       mention("r1:Кириллово/57-1-425/1853/birth/f19/mother", "feodora_ivanovna_malchikova"))
 
 person("anisja_petrovna_malchikova",
-       mention("r1:Кириллово/57-1-415/1845/marriage/33/bride", "anisja_petrovna_spirjaeva"),
+       mention("r1:Кириллово/57-1-415а/1845/marriage/33/bride", "anisja_petrovna_spirjaeva"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member31", "anisja_petrovna_malchikova"),
        mention("r1:Кириллово/57-1-427а/1852/birth/m69/mother", "anisja_petrovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f94/mother", "anisja_petrovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1865/death/f68/relative1", "anisja_petrovna_malchikova"))
+       mention("r1:Кириллово/57-1-425/1854/birth/f94/mother", "anisja_petrovna_malchikova"),
+       mention("r1:Кириллово/57-6-488/1865/death/f68/relative1", "anisja_petrovna_malchikova"))
 
 person("akilina_ivanovna_malchikova",
        mention("r1:Кириллово/57-1-427а/1852/marriage/11/bride", "akilina_ivanovna_dunaeva"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m21/mother", "akilina_ivanovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/birth/m21/mother", "akilina_ivanovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/m55/mother", "akilina_ivanovna_malchikova"),
-       mention("r1:Кириллово/57-6-421/1858/birth/f20/mother", "akilina_ivanovna_malchikova"))
+       mention("r1:Кириллово/57-6-421б/1858/birth/f20/mother", "akilina_ivanovna_malchikova"))
 
 person("anna_jakovlevna_malchikova",
        mention("r1:Кириллово/57-1-427а/1852/birth/m115/mother", "anna_jakovlevna_malchikova"),
@@ -710,10 +710,10 @@ person("anna_jakovlevna_malchikova",
 
 person("pelageja_andreevna_malchikova",
        mention("r1:Кириллово/57-6-457/1862/birth/f35/mother", "pelageja_andreevna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1864/birth/f37/mother", "pelageja_andreevna_malchikova"))
+       mention("r1:Кириллово/57-6-477/1864/birth/f37/mother", "pelageja_andreevna_malchikova"))
 
 person("aleksandra_petrovna_malchikova",
-       mention("r1:Кириллово/57-6-421/1858/birth/m101/mother", "aleksandra_petrovna_malchikova"))
+       mention("r1:Кириллово/57-6-421б/1858/birth/m101/mother", "aleksandra_petrovna_malchikova"))
 
 person("ksenija_zinovevna_malchikova",
        mention("r1:Кириллово/57-6-457/1862/birth/f89/mother", "ksenija_zinovevna_malchikova"))
@@ -803,21 +803,21 @@ person("glikerija_stepanovna_malchikova",
        mention("r1:Кириллово/1068-1-1195/1917/listed/1139/person", "glikerija_stepanovna_malchikova"))
 
 person("anastasija_leontievna_malchikova",
-       mention("r1:Кириллово/182-5-710/1863/birth/f101/mother", "anastasija_leontievna_malchikova"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/f101/mother", "anastasija_leontievna_malchikova"))
 
 person("marina_agapitovna_malchikova",
-       mention("r1:Кириллово/57-6-430/1853/marriage/1/bride", "marina_agapitovna_lapshina"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f11/mother", "marina_agapitovna_malchikova"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f10/mother", "marina_agapitovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/marriage/1/bride", "marina_agapitovna_lapshina"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f11/mother", "marina_agapitovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f10/mother", "marina_agapitovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/birth/m100/mother", "marina_agapitovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1864/birth/f58/mother", "marina_agapitovna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1865/birth/f41/mother", "marina_agapitovna_malchikova"))
+       mention("r1:Кириллово/57-6-477/1864/birth/f58/mother", "marina_agapitovna_malchikova"),
+       mention("r1:Кириллово/57-6-488/1865/birth/f41/mother", "marina_agapitovna_malchikova"))
 
 person("varvara_ivanovna_malchikova",
        mention("r1:Кириллово/57-6-261/1844/marriage/29/bride", "varvara_ivanovna_parshikova"),
-       mention("r1:Кириллово/57-1-415/1845/birth/f26/mother", "varvara_ivanovna_malchikova"),
+       mention("r1:Кириллово/57-1-415а/1845/birth/f26/mother", "varvara_ivanovna_malchikova"),
        mention("r1:Кириллово/57-1-425а/1850/birth/f46/mother", "varvara_ivanovna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m62/mother", "varvara_ivanovna_malchikova"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m62/mother", "varvara_ivanovna_malchikova"))
 
 person("praskovja_malchikova",
        mention("r1:Кириллово/12-1-1377/1834/household/524/member7", "praskovja_malchikova"))
@@ -840,16 +840,16 @@ person("gerasim_fedorovich_malchikov",
 person("vasilij_grigorevich_malchikov_1837",
        mention("r1:Кириллово/12-1-1768/1850/household/413/member7", "vasilij_grigorevich_malchikov"),
        mention("r1:Кириллово/57-6-172/1837/birth/m8/child", "vasilij_grigorevich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/birth/m101/father", "vasilij_grigorevich_malchikov"))
+       mention("r1:Кириллово/57-6-421б/1858/birth/m101/father", "vasilij_grigorevich_malchikov"))
 
 person("fedor_grigorevich_malchikov",
-       mention("r1:Кириллово/57-1-415/1845/marriage/12/witness3", "fedor_grigorevich_malchikov"))
+       mention("r1:Кириллово/57-1-415а/1845/marriage/12/witness3", "fedor_grigorevich_malchikov"))
 
 person("sofron_dmitrievich_malchikov",
        mention("r1:Кириллово/57-1-425а/1850/birth/m95/father", "sofron_dmitrievich_malchikov"))
 
 person("jakov_stepanovich_malchikov",
-       mention("r1:Кириллово/182-5-710/1864/marriage/20/groom", "jakov_stepanovich_malchikov"))
+       mention("r1:Кириллово/57-6-477/1864/marriage/20/groom", "jakov_stepanovich_malchikov"))
 
 person("petr_nikitich_malchikov",
        mention("r1:Кириллово/182-5-307/1902/marriage/35/groom", "petr_nikitich_malchikov"),
@@ -875,12 +875,12 @@ person("ekaterina_grigorevna_malchikova",
        mention("r1:Кириллово/12-1-1377/1834/household/534/member4", "ekaterina_malchikova"),
        mention("r1:Кириллово/57-6-181/1838/birth/m88/mother", "ekaterina_grigorevna_malchikova"),
        mention("r1:Кириллово/57-1-411/1843/birth/f3/godmother", "ekaterina_grigorevna_malchikova"),
-       mention("r1:Кириллово/57-1-415/1845/birth/m76/godmother", "ekaterina_grigorevna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f19/godmother", "ekaterina_grigorevna_malchikova"))
+       mention("r1:Кириллово/57-1-415а/1845/birth/m76/godmother", "ekaterina_grigorevna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f19/godmother", "ekaterina_grigorevna_malchikova"))
 
 person("konstantin_kuzmich_malchikov",
        mention("r1:Кириллово/57-6-217/1841/birth/m64/father", "konstantin_kuzmich_malchikov"),
-       mention("r1:Кириллово/57-6-421/1858/birth/f8/relative1", "konstantin_kuzmich_malchikov"),
+       mention("r1:Кириллово/57-6-421б/1858/birth/f8/relative1", "konstantin_kuzmich_malchikov"),
        mention("r1:Кириллово/57-6-261/1844/birth/m40/father", "konstantin_kuzmich_malchikov"),
        mention("r1:Кириллово/57-6-181/1838/birth/f40/godfather", "konstantin_kuzmich_malchikov"),
        mention("r1:Кириллово/57-1-411/1843/birth/m29/godfather", "konstantin_kuzmich_malchikov"),
@@ -889,17 +889,17 @@ person("konstantin_kuzmich_malchikov",
 
 person("kuzma_adrianovich_malchikov_1825",
        mention("r1:Кириллово/12-1-1377/1834/household/533/member3", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-1-415/1845/marriage/33/groom", "kuzma_adrianovich_malchikov"),
+       mention("r1:Кириллово/57-1-415а/1845/marriage/33/groom", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/12-1-1768/1850/household/420/member12", "kuzma_adrianovich_malchikov"),
        mention("r1:Кириллово/57-1-427а/1852/birth/m69/father", "kuzma_adrianovich_malchikov"),
-       mention("r1:Кириллово/57-6-378/1854/birth/f94/father", "kuzma_adrianovich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1854/birth/f94/father", "kuzma_adrianovich_malchikov"))
 
 person("egor_konstantinovich_malchikov",
        mention("r1:Кириллово/57-6-397/1856/marriage/28/groom", "egor_konstantinovich_malchikov"),
-       mention("r1:Кириллово/182-5-710/1865/birth/m100/father", "egor_konstantinovich_malchikov"))
+       mention("r1:Кириллово/57-6-488/1865/birth/m100/father", "egor_konstantinovich_malchikov"))
 
 person("ivan_kuzmich_malchikov",
-       mention("r1:Кириллово/57-6-430/1853/birth/m12/child", "ivan_kuzmich_malchikov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m12/child", "ivan_kuzmich_malchikov"))
 
 person("nikolaj_petrovich_malchikov",
        mention("r1:Кириллово/57-6-397/1856/birth/m100/child", "nikolaj_petrovich_malchikov"),
@@ -912,14 +912,14 @@ person("feodosija_ionovna_malchikova",
 
 person("evdokija_andreevna_malchikova",
        mention("r1:Кириллово/12-1-1768/1850/household/431/member8", "evdokija_andreevna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1864/death/f60/deceased", "evdokija_andreevna_malchikova"))
+       mention("r1:Кириллово/57-6-477/1864/death/f60/deceased", "evdokija_andreevna_malchikova"))
 
 person("tatjana_petrovna_malchikova",
-       mention("r1:Кириллово/57-6-430/1853/birth/f11/child", "tatjana_petrovna_malchikova"),
-       mention("r1:Кириллово/57-6-430/1853/death/f22/deceased", "tatjana_petrovna_malchikova"))
+       mention("r1:Кириллово/57-1-425/1853/birth/f11/child", "tatjana_petrovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1853/death/f22/deceased", "tatjana_petrovna_malchikova"))
 
 person("marina_ionovna_malchikova",
-       mention("r1:Кириллово/57-6-378/1854/birth/f63/child", "marina_ionovna_malchikova"),
+       mention("r1:Кириллово/57-1-425/1854/birth/f63/child", "marina_ionovna_malchikova"),
        mention("r1:Кириллово/57-6-397/1856/death/f46/deceased", "marina_ionovna_malchikova"))
 
 person("aleksandra_mihajlovna_malchikova",
@@ -948,4 +948,4 @@ person("evdokija_emeljanovna_malchikova",
 
 person("praskovja_kuzminichna_malchikova",
        mention("r1:Кириллово/12-1-1768/1850/household/420/member32", "praskovja_kuzminichna_malchikova"),
-       mention("r1:Кириллово/182-5-710/1865/death/f68/deceased", "praskovja"))
+       mention("r1:Кириллово/57-6-488/1865/death/f68/deceased", "praskovja"))

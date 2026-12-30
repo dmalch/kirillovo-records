@@ -8,4 +8,4 @@ person("evdokija_platonovna_kuranova",
 person("konon_mihajlovich_kuranov",
        mention("r1:Кириллово/57-6-261/1844/birth/m25/godfather", "konon_mihajlovich_kuranov"),
        mention("r1:Кириллово/57-1-425а/1850/birth/m86/godfather", "konon_mihajlovich_kuranov"),
-       mention("r1:Кириллово/57-6-430/1853/birth/m12/godfather", "konon_mihajlovich_kuranov"))
+       mention("r1:Кириллово/57-1-425/1853/birth/m12/godfather", "konon_mihajlovich_kuranov"))

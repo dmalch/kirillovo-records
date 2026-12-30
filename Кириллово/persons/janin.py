@@ -33,21 +33,21 @@ person("dmitrij_mihajlovich_janin",
        mention("r1:Кириллово/57-1-427/1851/death/f54/relative1", "dmitrij_mihajlovich_janin"),
        mention("r1:Кириллово/57-1-427а/1852/marriage/26/witness3", "dmitrij_mihajlovich_janin"),
        mention("r1:Кириллово/57-1-427а/1852/birth/m99/father", "dmitrij_mihajlovich_janin"),
-       mention("r1:Кириллово/57-6-378/1854/marriage/15/witness4", "dmitrij_mihajlovich_janin"),
+       mention("r1:Кириллово/57-1-425/1854/marriage/15/witness4", "dmitrij_mihajlovich_janin"),
        mention("r1:Кириллово/57-6-397/1856/death/m49/deceased", "dmitrij_mihajlovich_janin"))
 
 person("samson_naumovich_janin",
-       mention("r1:Кириллово/57-6-430/1853/birth/f90/father", "samson_naumovich_janin"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f90/father", "samson_naumovich_janin"),
        mention("r1:Кириллово/57-6-397/1856/birth/m14/father", "samson_naumovich_janin"),
        mention("r1:Кириллово/57-6-457/1862/birth/f94/godfather", "samson_naumovich_janin"),
-       mention("r1:Кириллово/182-5-710/1863/birth/f46/father", "samson_naumovich_janin"),
-       mention("r1:Кириллово/182-5-710/1865/marriage/47/witness1", "samson_naumovich_janin"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/f46/father", "samson_naumovich_janin"),
+       mention("r1:Кириллово/57-6-488/1865/marriage/47/witness1", "samson_naumovich_janin"))
 
 person("ksenija_lukjanovna_janina",
        mention("r1:Кириллово/57-1-425а/1850/birth/f12/godmother", "ksenija_lukjanovna_janina"),
-       mention("r1:Кириллово/57-6-430/1853/birth/f90/mother", "ksenija_lukjanovna_janina"),
+       mention("r1:Кириллово/57-1-425/1853/birth/f90/mother", "ksenija_lukjanovna_janina"),
        mention("r1:Кириллово/57-6-397/1856/birth/m14/mother", "ksenija_lukjanovna_janina"),
-       mention("r1:Кириллово/182-5-710/1863/birth/f46/mother", "ksenija_lukjanovna_janina"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/f46/mother", "ksenija_lukjanovna_janina"))
 
 person("fedor_samsonovich_janin",
        mention("r1:Кириллово/57-6-397/1856/birth/m14/child", "fedor_samsonovich_janin"),
@@ -62,10 +62,10 @@ person("varvara_emeljanovna_janina",
        mention("r1:Кириллово/57-6-217/1841/birth/f10/godmother", "varvara_emeljanovna_janina"))
 
 person("glikerija_samsonovna_janina",
-       mention("r1:Кириллово/182-5-710/1863/birth/f46/child", "glikerija_samsonovna_janina"))
+       mention("r1:Кириллово/57-6-468а/1863/birth/f46/child", "glikerija_samsonovna_janina"))
 
 person("natalja_samsonovna_janina",
-       mention("r1:Кириллово/57-6-430/1853/birth/f90/child", "natalja_samsonovna_janina"))
+       mention("r1:Кириллово/57-1-425/1853/birth/f90/child", "natalja_samsonovna_janina"))
 
 person("ekaterina_fedorovna_janina",
        mention("r1:Кириллово/182-5-305/1888/birth/f69/child", "ekaterina_fedorovna_janina"),
