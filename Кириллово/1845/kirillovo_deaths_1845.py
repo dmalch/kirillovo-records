@@ -4,7 +4,7 @@ from verso.ru.dsl.causes_of_death import NATURAL, PLEURISY
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, PEASANT_SON
 
 # ai: Выборка первой волны: только записи, где есть Мальчиковы или Янины. Ч. 3 — кадры 59–73 альбома
-# ai: «1845 (ЦГАРМ 57-1-415)», pk 1329; номера листов на кадрах не видны. Кадры 74–75 — обложка дела 415А.
+# ai: «1845 (ЦГАРМ 57-1-415а)», pk 1329; номера листов на кадрах не видны. Кадры 74–75 — обложка дела 415А.
 kirillovo_deaths_1845 = death_records(
     "ЦГАРМ", "57", "1", "415а", "Кириллово", "Казанская",
     1845,
